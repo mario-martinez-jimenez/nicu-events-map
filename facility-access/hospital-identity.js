@@ -1,12 +1,14 @@
 'use strict';
 globalThis.NICUHospitalIdentity=(()=>{
   const normal=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
-  const abbreviations={avenue:'ave',boulevard:'blvd',road:'rd',street:'st',drive:'dr',lane:'ln',court:'ct',parkway:'pkwy',highway:'hwy',place:'pl',circle:'cir',terrace:'ter',north:'n',south:'s',east:'e',west:'w',one:'1'};
+  const abbreviations={avenue:'ave',boulevard:'blvd',road:'rd',street:'st',drive:'dr',lane:'ln',court:'ct',parkway:'pkwy',highway:'hwy',place:'pl',circle:'cir',terrace:'ter',north:'n',south:'s',east:'e',west:'w',expressway:'expy',freeway:'fwy',turnpike:'tpke',mount:'mt',saint:'st',first:'1',second:'2',third:'3',fourth:'4',fifth:'5',sixth:'6',seventh:'7',eighth:'8',ninth:'9',tenth:'10',eleventh:'11',twelfth:'12',thirteenth:'13',thirteen:'13',one:'1'};
   function address(value){
-    let text=normal(String(value||'').split(',')[0]);
+    let text=normal(String(value||'').split(',')[0].replace(/\b([NSEW])\.\s*([NSEW])\.?/gi,'$1$2'));
     text=text.replace(/\b\d+(?:st|nd|rd|th) floor\b.*$/,'').replace(/\b(?:suite|ste|floor|fl|room|rm|unit|dept|department|building|bldg|tower)\b.*$/,'').trim();
-    const words=text.split(/\s+/).map(w=>abbreviations[w]||w);
+    const words=text.split(/\s+/).map(w=>abbreviations[w]||w.replace(/^(\d+)(?:st|nd|rd|th)$/,'$1'));
     if(/^[nsew]$/.test(words[0]) && /^\d+$/.test(words[1]))[words[0],words[1]]=[words[1],words[0]];
+    // Postal suffix directions and prefix directions describe the same street.
+    if(/^[nsew]{1,2}$/.test(words.at(-1)) && /^\d+[a-z]?$/.test(words[0]) && !/^[nsew]{1,2}$/.test(words[1]))words.splice(1,0,words.pop());
     return /^\d+[a-z]?\s/.test(words.join(' '))?words.join(' '):'';
   }
   const zip=s=>/^\d{5}/.exec(String(s||''))?.[0]||'';
@@ -28,7 +30,7 @@ globalThis.NICUHospitalIdentity=(()=>{
     }));
   }
   function eventKey(e){
-    return JSON.stringify([e.kind,e.date,e.documented,e.title,e.note,[...e.links.map(l=>l.url)].sort(),e.milestones,e.capacity?.beds,e.capacity?.level,e.capacity?.note]);
+    return JSON.stringify([e.kind,e.date,e.documented,e.title,e.note,e.capacity?.beds,e.capacity?.level,e.capacity?.note]);
   }
   class HospitalInventory extends Map{
     constructor(){super();this.sourceToHospital=new Map();this.sourceToHospitals=new Map();this.matches=[];}
@@ -55,16 +57,18 @@ globalThis.NICUHospitalIdentity=(()=>{
     const parents=rows.map((_,i)=>i),edges=[];
     const root=i=>parents[i]===i?i:(parents[i]=root(parents[i]));
     const join=(a,b,basis)=>{const x=root(a),y=root(b);if(x!==y){parents[y]=x;edges.push({left:rows[a].sourceId,right:rows[b].sourceId,basis});}};
-    const byAddress=new Map(),byHospitalPoint=new Map(),nearby=new Map();
+    const byAddress=new Map(),byHospitalPoint=new Map(),byNamedCampus=new Map(),nearby=new Map();
     function keyed(index,key,map,basis){
       if(!key)return;if(map.has(key))join(index,map.get(key),basis);else map.set(key,index);
     }
     for(const [i,s] of rows.entries()){
-      const st=normal(s.state),street=address(s.address),city=normal(s.city),postal=zip(s.zip);
+      const st=normal(s.state),street=address(s.address),city=normal(s.city),postal=zip(s.zip)||zip(s.location?.matched_zip)||zip(s.id.split('|').at(-1));
       if(st && street){
         if(city)keyed(i,[st,city,street].join('|'),byAddress,'Same standardized hospital street address and city');
         if(postal)keyed(i,[st,postal,street].join('|'),byAddress,'Same standardized hospital street address and ZIP');
       }
+      // A matching full hospital name supplies identity; a ZIP point alone does not.
+      if(st && city && postal && normal(s.name))keyed(i,[st,city,postal,normal(s.name)].join('|'),byNamedCampus,'Same full hospital name, city, state and ZIP; source addresses retained in history');
       if(s.location?.method!=='zip'){
         const point=/^https:\/\/services2\.arcgis\.com\/[^/]+\/arcgis\/rest\/services\/US_Hospitals\/FeatureServer\/0\/\d+$/.test(s.location?.source||'')?s.location.source:'';
         keyed(i,point,byHospitalPoint,'Same identified hospital feature in the public hospital layer');
@@ -102,7 +106,7 @@ globalThis.NICUHospitalIdentity=(()=>{
         for(const e of m.events){
           const key=eventKey(e);
           if(!events.has(key))events.set(key,{...e,sourceRecords:new Set()});
-          const copy=events.get(key);if(e.record)copy.sourceRecords.add(e.record);
+          const copy=events.get(key);copy.links=[...new Map([...copy.links,...e.links].map(l=>[l.url,l])).values()];copy.milestones=[...new Map([...copy.milestones,...e.milestones].map(m=>[JSON.stringify(m),m])).values()];if(copy.capacity)copy.capacity={...copy.capacity,sources:[...new Set([...(copy.capacity.sources||[]),...(e.capacity?.sources||[])])]};if(e.record)copy.sourceRecords.add(e.record);
           for(const record of e.sourceRecords||[])copy.sourceRecords.add(record);
         }
         s.reviews.push(...m.reviews);s.observations.push(...m.observations||[]);s.annualRows.push(...m.annualRows||[]);
@@ -113,6 +117,7 @@ globalThis.NICUHospitalIdentity=(()=>{
         if(m.location?.identity_source && !refs.has(m.location.identity_source))refs.set(m.location.identity_source,{url:m.location.identity_source,label:'Hospital / address evidence · '+m.name});
       }
       s.references=[...refs.values()];s.events=[...events.values()].sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
+      s.displayObservations=NICUSourceEvidence.deduplicate(s.observations);
       s.sourceHistory=[...histories.values()];s.sourceNotes=[...notes];
       s.primary=s.events.find(e=>e.documented)||s.events[0];s.kind=s.primary?.kind||'inventory';s.survey=Boolean(s.primary&&!s.primary.documented);
       s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases,...s.names].join(' '));

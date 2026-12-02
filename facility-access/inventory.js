@@ -160,7 +160,7 @@
     map.createPane('stateBackground').style.zIndex=150;
     map.getPane('stateBackground').style.pointerEvents='none';
     for(const state of Object.values(data.map_geography.states))L.geoJSON(state.geometry,{pane:'stateBackground',interactive:false,style:{color:'#9eb6a9',weight:1,fillColor:'#e4ede7',fillOpacity:1}}).addTo(map);
-    const tiles=L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',{minZoom:0,maxNativeZoom:19,maxZoom:19,attribution:'<a href="https://www.usgs.gov/programs/national-geospatial-program/national-map">USGS</a>'}).addTo(map);
+    const streetZoom=12,tiles=L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',{minZoom:0,maxNativeZoom:19,maxZoom:19,attribution:'<a href="https://www.usgs.gov/programs/national-geospatial-program/national-map">USGS</a>'});
     const localRoads=L.layerGroup().addTo(map);let roadData,roadRequest,tilesUnavailable=false;
     function drawFallbackRoads(){
       localRoads.clearLayers();if(!tilesUnavailable || map.getZoom()<14)return;
@@ -176,8 +176,13 @@
         }
       }
     }
-    tiles.on('tileerror',()=>{tilesUnavailable=true;el('map-help').hidden=false;drawFallbackRoads();});
+    tiles.on('tileerror',()=>{if(map.getZoom()<streetZoom)return;tilesUnavailable=true;el('map-help').hidden=false;drawFallbackRoads();});
     tiles.on('tileload',()=>{tilesUnavailable=false;el('map-help').hidden=true;localRoads.clearLayers();});
+    function syncBasemap(){
+      if(map.getZoom()>=streetZoom){if(!map.hasLayer(tiles))tiles.addTo(map);}
+      else{if(map.hasLayer(tiles))map.removeLayer(tiles);tilesUnavailable=false;localRoads.clearLayers();el('map-help').hidden=true;}
+    }
+    map.on('zoomend',syncBasemap);syncBasemap();
     map.on('moveend',drawFallbackRoads);
     map.attributionControl.setPrefix(false);map.attributionControl.addAttribution('<a href="https://www.census.gov/geographies/mapping-files.html">U.S. Census Bureau</a>');
     L.control.scale({imperial:true,metric:true}).addTo(map);
@@ -277,8 +282,6 @@
       }
       for(const note of s.sourceNotes||[])detail.append(node('p',note,'meta'));
       NICUSourceEvidence.section(detail,s,{node,link});
-      if(s.levels.size || s.beds.size){const snap=node('details');snap.append(node('summary','Directory snapshots'));
-        for(const text of [...s.levels,...s.beds])snap.append(node('p',text,'meta'));detail.append(snap);}
       if(s.reviews.length){
         const reviews=node('details');reviews.append(node('summary','AHA survey opening and closure reviews ('+s.reviews.length+')'));
         for(const r of s.reviews.sort((a,b)=>a.year-b.year)){

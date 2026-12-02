@@ -20,3 +20,6 @@ The access key stays in the URL fragment and is not sent to the hosting server. 
 
 
 Hospital/source consolidation, 2 December 2026: 3,439 source listings are displayed as 2,803 hospital locations. All 56,083 source observations, 37,968 distinct hospital-year rows and 871 AHA survey reviews are retained. Hospital profiles include source-specific beds and care levels, dates, definitions and source links, plus the 2011–2024 source/year selector. One hospital has one point; its events, aliases and source records remain together. Download hospital-source-crosswalk.csv and hospital-identity-audit.json for the display mapping and conservation audit.
+
+
+Duplicate display correction: 2,589 mapped hospital locations; 214 additional duplicate profiles consolidated through equivalent street addresses. Within profiles, 4,974 repeated observation copies are combined, preserving all original source observations, references, hospital-years, bed definitions and conflicting values. National/regional overview is plain; streets appear at zoom 12 and closer, then disappear when zooming back out.
