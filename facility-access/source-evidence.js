@@ -64,7 +64,19 @@ globalThis.NICUSourceEvidence=(()=>{
     }
     return r.value.trim();
   }
-  function observationKey(r){return JSON.stringify([r.start,r.end,r.measure,normal(measureValue(r)),normal(r.definition)]);}
+  function observationKey(r){return JSON.stringify([r.start,r.end,r.measure,normal(measureValue(r)),normal(r.definition),r.periodBasis||'']);}
+  function historyObservations(s){
+    const rows=[...(s.observations||[])];
+    for(const year of s.annualRows||[])for(const [i,group] of year.groups.entries()){
+      for(const [field,value,basis,urls] of group){
+        if(!['beds','level'].includes(field)||!present(value))continue;
+        rows.push({record:year.record,name:year.name,source:['NICU Data','Neonatology Solutions','Other public sources'][i],
+          start:String(year.year),end:String(year.year),measure:field==='beds'?'Beds':'Care level',value:String(value),
+          definition:'',basis,urls,periodBasis:'Panel year'});
+      }
+    }
+    return deduplicate(rows);
+  }
   function deduplicate(observations){
     const groups=new Map();
     for(const r of observations){
@@ -78,20 +90,20 @@ globalThis.NICUSourceEvidence=(()=>{
   }
   function section(detail,s,{node,link}){
     const section=node('section',undefined,'source-evidence');section.append(node('h3','Beds & care levels by source'));
-    const observations=s.displayObservations||deduplicate(s.observations||[]);
-    if(!observations.length && !s.annualRows?.length)section.append(node('p','No source-linked bed count or care level is recorded for this hospital.','meta'));
-    else section.append(node('p','Each observation appears once. Matching values share their references; distinct dates, bed definitions and conflicting values remain separate.','meta'));
+    const observations=historyObservations(s);
+    section.append(node('p','All available source years are included below. Matching values share their references; distinct dates, bed definitions and conflicting values remain separate. Panel years retain their original observed, assumed, carried or backfilled basis; an assigned year is not a clinical observation date.','meta'));
+    for(const measure of ['Beds','Care level'])if(!observations.some(r=>r.measure===measure))section.append(node('p',measure+': Not reported in the linked public records for this hospital.','meta'));
     const byMeasure=new Map();
     for(const r of observations){if(!byMeasure.has(r.measure))byMeasure.set(r.measure,[]);byMeasure.get(r.measure).push(r);}
-    for(const [measure,rows] of byMeasure){
+    for(const [measure,rows] of [...byMeasure].sort(([a],[b])=>['Beds','Care level','Admissions'].indexOf(a)-['Beds','Care level','Admissions'].indexOf(b))){
       const group=node('details');group.open=['Beds','Care level'].includes(measure);group.append(node('summary',measure));
       // Repeated monthly copies of the same evidence form one dated history row.
       // Keep every actual period and each source's original fields in the details.
       const combined=new Map();
       for(const r of rows){
-        const key=JSON.stringify([r.measure,r.value,normal(r.definition),[...new Set(r.contributors.map(c=>c.basis))].sort(),r.urls.slice().sort()]);
+        const key=JSON.stringify([r.measure,r.value,normal(r.definition),r.periodBasis||'',[...new Set(r.contributors.map(c=>c.basis))].sort(),r.urls.slice().sort()]);
         if(!combined.has(key))combined.set(key,{...r,contributors:[],periods:new Set()});
-        const row=combined.get(key);row.periods.add(r.start===r.end?r.start:r.start+'–'+r.end);row.contributors.push(...r.contributors);
+        const row=combined.get(key);row.periods.add((r.periodBasis?r.periodBasis+' ':'')+(r.start===r.end?r.start:r.start+'–'+r.end));row.contributors.push(...r.contributors);
       }
       for(const r of [...combined.values()].sort((a,b)=>b.start.localeCompare(a.start)||a.value.localeCompare(b.value))){
         const row=node('article',undefined,'source-observation');
@@ -101,7 +113,7 @@ globalThis.NICUSourceEvidence=(()=>{
         for(const basis of new Set(r.contributors.map(c=>c.basis).filter(Boolean)))row.append(node('p',basis,'meta'));
         for(const url of r.urls)link(row,{url,label:'Source · '+new URL(url).hostname.replace(/^www\./,'')});
         const original=node('details');original.append(node('summary','Original source observations'));
-        for(const c of r.contributors)original.append(node('p',[c.source,c.name,c.start===c.end?c.start:c.start+'–'+c.end,c.measure+': '+c.value,c.definition,c.basis].filter(Boolean).join(' · '),'meta'));
+        for(const c of r.contributors)original.append(node('p',[c.source,c.name,(c.periodBasis?c.periodBasis+' ':'')+(c.start===c.end?c.start:c.start+'–'+c.end),c.measure+': '+c.value,c.definition,c.basis].filter(Boolean).join(' · '),'meta'));
         row.append(original);group.append(row);
       }
       section.append(group);
@@ -109,5 +121,5 @@ globalThis.NICUSourceEvidence=(()=>{
     detail.append(section);
     if(s.annualRows?.length)NICUAnnual.section(section,s.annualRows,undefined,Math.max(...s.annualRows.map(r=>r.year)));
   }
-  return {attach,section,deduplicate,observationKey};
+  return {attach,section,deduplicate,observationKey,historyObservations};
 })();

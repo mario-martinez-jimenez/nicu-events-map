@@ -113,7 +113,7 @@ globalThis.NICUAnnual = (() => {
       }
       body.append(node('p',[r.name,r.address,r.city,r.state,r.zip,r.county?'County '+r.county:''].filter(Boolean).join(' · '),'geo-card-meta'));
       const sources=node('details');sources.open=true;sources.append(node('summary','Sources for '+r.year));
-      const aha=node('div');aha.append(node('strong','AHA survey'),node('p',r.signals.length?'Annual survey classification · '+r.signals.map(s=>change(...s)).join(', '):'No separate survey change recorded for this year.'),node('small',r.ahaBasis||'No survey basis recorded.'),node('br'));citations(aha,[surveyLink]);sources.append(aha);
+      const aha=node('div');aha.append(node('strong','AHA survey'),node('p',r.signals.length?'Annual survey classification · '+r.signals.map(s=>change(...s)).join(', '):'No separate survey change recorded for this year.'),node('small',r.ahaBasis||'No survey basis recorded.'),node('br'));aha.append(node('p','The published AHA survey record contains reporting basis and change signals. Numeric survey bed counts and NICU levels are not included in this public export.'));citations(aha,[surveyLink]);sources.append(aha);
       ['NICU Data','Neonatology Solutions','Other public sources'].forEach((label,i)=>{
         const block=node('div');block.append(node('strong',label));
         if(!r.groups[i].length)block.append(node('p','No publicly linked level, beds or staffing value for this year.'));
