@@ -1,0 +1,241 @@
+'use strict';
+(() => {
+  const colors = {inventory:'#a7cdb5',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
+  const labels = {inventory:'No recorded event',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
+  const surveyURL = 'https://www.ahadata.com/aha-annual-survey-database';
+  const normal = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const urlOK = s => {try{return ['https:','http:'].includes(new URL(s).protocol);}catch{return false;}};
+  const levelOK = s => /^(2|3|4|II[A-C]?|III[A-C]?|IV|Intermediate|Community|Regional)$/i.test(String(s||'').trim());
+  const category = s => /closure|interruption|admissions suspended|transfer out/i.test(s) ? 'closure' :
+    /capacity|expansion|expanded|replacement unit/i.test(s) ? 'capacity' :
+    /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
+  // These are proposals, unrelated service changes or unreviewed claims, not NICU events.
+  const excluded = /announcement|under review|proposed|scheduled|obstetric|hospital reopening|campus opening|announced effective/i;
+  function unpack(payload){
+    const data = {...payload.map};
+    for(const [name,[columns,values,rows]] of Object.entries(payload.tables))
+      data[name] = rows.map(row => Object.fromEntries(columns.map((key,i) => [key,values[i][row[i]]])));
+    return data;
+  }
+  function prepare(data,annual,extraLocations={}){
+    const sites = new Map(), catalogue = data.map_campuses;
+    const canonical = id => catalogue[id]?.campus_id || id;
+    const directory = new Map(data.facility_directory.map(r=>[r.site_id,r]));
+    const eligible = new Set(Object.keys(data.map_overview_evidence).map(canonical));
+    for(const r of [...data.ca_tx_facility_month_evidence,...data.additional_states_facility_month_evidence]){
+      if([r.level,r.clinical_level_in_month].some(levelOK) && (r.source_url || r.clinical_url))eligible.add(canonical(r.site_id || [r.state,r.roster_key || r.hospital_name].join('|')));
+    }
+    for(const r of data.dated_service_events){
+      if(r.site_id && category(r.kind) && !excluded.test(r.kind) && urlOK(r.source_url_1))eligible.add(canonical(r.site_id));
+    }
+    function ensure(id,r={}){
+      if(!sites.has(id)){
+        const c = catalogue[id], anchor = c?.point_site_id || id;
+        const base = directory.get(id) || r;
+        sites.set(id,{id,name:c?.campus_name || base.hospital_name || r.name || id,state:base.state || r.state || '',
+          address:base.street_address || r.address || '',city:base.city || r.city || '',zip:base.zip_code || r.zip || '',
+          county:base.county || r.county || '',location:data.map_geography.locations[anchor] || annual?.points[id],
+          aliases:new Set(),events:[],reviews:[],references:[],levels:new Set(),beds:new Set(),records:new Set()});
+      }
+      return sites.get(id);
+    }
+    const reference = (site,url,label) => {if(urlOK(url) && !site.references.some(r=>r.url===url))site.references.push({url,label});};
+    for(const r of data.facility_directory){
+      const id=canonical(r.site_id);if(!eligible.has(id))continue;
+      const s=ensure(id,r);s.records.add(r.site_id);s.aliases.add([r.hospital_name,r.street_address,r.city,r.zip_code].join(' '));
+      reference(s,r.directory_url,'Directory record');
+      if(r.directory_level_snapshot)s.levels.add('Level '+r.directory_level_snapshot+(r.directory_observed_date?' · '+r.directory_observed_date:' · directory snapshot'));
+      if(r.directory_beds_snapshot)s.beds.add(r.directory_beds_snapshot+' beds'+(r.directory_observed_date?' · '+r.directory_observed_date:' · directory snapshot'));
+    }
+    // Historical NICUs outside the current directory retain their source identity.
+    for(const r of [...data.ca_tx_facility_month_evidence,...data.additional_states_facility_month_evidence]){
+      const id=canonical(r.site_id || [r.state,r.roster_key || r.hospital_name].join('|'));
+      if(eligible.has(id)){
+        const s=ensure(id,r);
+        reference(s,r.clinical_url,'Dated hospital evidence');reference(s,r.source_url,'Historical roster');
+        reference(s,r.beds_url,'Capacity source');
+      }
+    }
+    for(const h of annual?.hospitals || []){
+      const latest=h.years.at(-1),[name,state,address,zip,county,city]=annual.locations[latest[0]];
+      const id=h.campus || 'annual-'+h.id,s=ensure(id,{name,state,address,zip,county,city});
+      s.records.add(h.id);
+      for(const [i,row] of h.years.entries()){
+        const [loc,event,basis,direction,date,precision,signals,milestones,urls,note]=row;
+        s.aliases.add(annual.locations[loc].join(' '));
+        if(basis==='Reviewed AHA signal')s.reviews.push({year:annual.start+i,note,urls});
+        const kind=category(event),documented=basis.startsWith('Documented');
+        if(!kind || (!documented && basis!=='AHA inference'))continue;
+        s.events.push({kind,title:event+(direction?' · '+direction:''),date:date || String(annual.start+i),
+          documented,precision:precision || 'Survey year only',note:note || '',
+          links:[...new Set([...urls,...milestones.flatMap(m=>m[3])])].filter(urlOK).map(url=>({url,label:new URL(url).hostname.replace(/^www\./,'')})),
+          milestones,record:h.id,origin:'annual',year:annual.start+i});
+        if(!documented)s.events.at(-1).links=[{url:surveyURL,label:'AHA Annual Survey'}];
+      }
+      reference(s,surveyURL,'AHA Annual Survey');
+    }
+    const seen=new Set();
+    for(const r of [...data.dated_service_events,...data.service_history_events]){
+      const kind=category(r.kind);if(!kind || excluded.test(r.kind) || !r.site_id || !urlOK(r.source_url_1))continue;
+      const id=canonical(r.site_id),s=ensure(id,r),key=[id,r.date,r.kind,r.statement].join('|');
+      if(seen.has(key))continue;seen.add(key);
+      const links=[1,2,3].filter(i=>urlOK(r['source_url_'+i])).map(i=>({url:r['source_url_'+i],label:r['source_label_'+i] || 'Source '+i}));
+      // Annual reviews refine older dates. Attach the older source to that review.
+      const reviewed=s.events.find(e=>e.documented && e.kind===kind && (e.year===Number(r.date.slice(0,4)) || links.some(l=>e.links.some(x=>x.url===l.url))));
+      if(reviewed){
+        for(const l of links)if(!reviewed.links.some(x=>x.url===l.url))reviewed.links.push(l);
+        const milestone=[r.date,r.kind,r.statement,links.map(l=>l.url)];
+        if(!reviewed.milestones.some(m=>m[0]===r.date && m[2]===r.statement))reviewed.milestones.push(milestone);
+      }else s.events.push({kind,title:r.kind,date:r.date,documented:true,
+        precision:/documented by/i.test(r.kind)?'Documented by this date; effective date unresolved':r.date.length===4?'Year precision':r.date.length===7?'Month precision':'Source date',
+        note:r.statement,links,milestones:[],origin:'ledger'});
+    }
+    for(const r of data.hospital_source_links){
+      const s=sites.get(canonical(r.site_id));if(s)reference(s,r.url,r.label || r.kind || 'Hospital source');
+    }
+    for(const [id,s] of sites){
+      s.location ||= extraLocations[id];
+      if(!s.state && s.location?.state)s.state=s.location.state;
+      for(const r of data.map_overview_evidence[id]?.sources || [])reference(s,r.url,r.basis);
+      s.events.sort((a,b)=>b.date.localeCompare(a.date) || Number(b.documented)-Number(a.documented));
+      const primary=s.events.find(e=>e.documented) || s.events[0];
+      s.kind=primary?.kind || 'inventory';s.survey=Boolean(primary && !primary.documented);s.primary=primary;
+      s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases].join(' '));
+      if(s.location && (!Number.isFinite(s.location.latitude) || !Number.isFinite(s.location.longitude)))s.location=undefined;
+    }
+    return sites;
+  }
+  function filter(sites,state='',query=''){
+    const terms=normal(query).trim().split(/\s+/).filter(Boolean);
+    return [...sites.values()].filter(s=>(!state || s.state===state) && terms.every(t=>s.search.includes(t)))
+      .sort((a,b)=>a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
+  }
+  globalThis.NICUInventory={prepare,unpack,filter,colors,labels};
+  if(typeof document==='undefined')return;
+  const el=id=>document.getElementById(id);
+  const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
+  const link=(parent,r)=>{if(!urlOK(r.url))return;const a=node('a',r.label);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';parent.append(a);};
+  const dot=kind=>node('i',undefined,'dot '+kind);
+  const number=n=>n.toLocaleString('en-US');
+  async function read(url){const response=await fetch(url);if(!response.ok)throw Error(url+' · '+response.status);return response.json();}
+  async function start(){
+    // Do not quietly present a partial inventory if an input fails.
+    const [payload,annual,extraLocations]=await Promise.all([read('campuses.json'),read('annual.json'),read('inventory-locations.json')]);
+    const data=unpack(payload),sites=prepare(data,annual,extraLocations);
+    globalThis.NICUInventory.sites=sites;
+    const states=new Map(Object.entries(data.map_geography.states).map(([key,value])=>[key,value.name]));
+    for(const s of sites.values())if(s.state && !states.has(s.state))states.set(s.state,s.state==='PR'?'Puerto Rico':s.state);
+    for(const [value,label] of [...states].sort((a,b)=>a[1].localeCompare(b[1])))el('state').add(new Option(label,value));
+    const map=L.map('map',{minZoom:2,maxZoom:19,zoomSnap:.25,preferCanvas:true});
+    globalThis.NICUInventory.map=map;
+    const usBounds=[[24.4,-125.2],[49.7,-66.6]],markers=L.layerGroup().addTo(map);
+    map.fitBounds(usBounds,{animate:false});
+    for(const state of Object.values(data.map_geography.states))L.geoJSON(state.geometry,{interactive:false,style:{color:'#9eb6a9',weight:1,fillColor:'#e4ede7',fillOpacity:1}}).addTo(map);
+    L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',{minZoom:12,maxNativeZoom:16,maxZoom:19,attribution:'<a href="https://www.usgs.gov/programs/national-geospatial-program/national-map">USGS</a>'}).addTo(map);
+    map.attributionControl.setPrefix(false);map.attributionControl.addAttribution('<a href="https://www.census.gov/geographies/mapping-files.html">U.S. Census Bureau</a>');
+    L.control.scale({imperial:true,metric:true}).addTo(map);
+    let matches=[],page=0,active='',atPoint=null;
+    const pageSize=12,positions=rows=>rows.filter(s=>s.location).map(s=>[s.location.latitude,s.location.longitude]);
+    function fit(){
+      const points=positions(matches),state=el('state').value;
+      if(points.length && (state || el('search').value.trim()))map.fitBounds(points,{padding:[35,35],maxZoom:11,animate:false});
+      else if(state && data.map_geography.states[state])map.fitBounds(L.geoJSON(data.map_geography.states[state].geometry).getBounds(),{animate:false});
+      else map.fitBounds(usBounds,{animate:false});
+    }
+    function description(s){return s.primary?labels[s.kind]+' · '+s.primary.date+(s.survey?' · survey signal':' · documented'):labels.inventory;}
+    function paint(){
+      markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
+      for(const s of matches){
+        const p=s.location;if(!p || !bounds.contains([p.latitude,p.longitude]))continue;
+        const xy=map.project([p.latitude,p.longitude],zoom),key=zoom<13?[Math.floor(xy.x/44),Math.floor(xy.y/44)].join('/'):[p.latitude,p.longitude].join('/');
+        if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s);
+      }
+      for(const rows of groups.values()){
+        const points=positions(rows),same=points.every(p=>p[0]===points[0][0] && p[1]===points[0][1]),multiple=rows.length>1;
+        const face=node('span',undefined,'marker-face');
+        const counts=Object.keys(colors).map(kind=>[kind,rows.filter(s=>s.kind===kind).length]).filter(x=>x[1]);
+        if(multiple){
+          let offset=0;const stops=counts.map(([kind,count])=>{const from=offset;offset+=count/rows.length*100;return colors[kind]+' '+from+'% '+offset+'%';});
+          face.style.background=stops.length===1?colors[counts[0][0]]:'conic-gradient('+stops.join(',')+')';
+          face.append(node('span',number(rows.length),'cluster-center'));
+        }else face.style.background=colors[rows[0].kind];
+        if(rows.every(s=>s.survey))face.classList.add('survey');
+        if(rows.some(s=>s.id===active))face.classList.add('selected');
+        const title=multiple?number(rows.length)+' NICUs · '+counts.map(([kind,count])=>labels[kind]+': '+count).join(' · '):rows[0].name+' · '+description(rows[0]);
+        const size=multiple?36:18,point=same?points[0]:L.latLngBounds(points).getCenter();
+        const marker=L.marker(point,{title,alt:title,keyboard:true,icon:L.divIcon({html:face,className:'nicu-marker',iconSize:[size,size],iconAnchor:[size/2,size/2]})}).addTo(markers);
+        marker.bindTooltip(node('span',title));
+        marker.on('click',()=>{
+          if(!multiple)show(rows[0]);
+          else if(!same)map.fitBounds(points,{padding:[40,40],maxZoom:17,animate:false});
+          else{atPoint=rows;page=0;showList();}
+        });
+      }
+    }
+    function showList(){
+      el('detail').hidden=true;el('browse').hidden=false;el('list').replaceChildren();
+      const rows=atPoint || matches;
+      if(atPoint){const back=node('button','← All results','back');back.onclick=()=>{atPoint=null;page=0;showList();};el('list').append(back);}
+      for(const s of rows.slice(page*pageSize,(page+1)*pageSize)){
+        const button=node('button',s.name);button.type='button';
+        button.append(node('small',[s.city,s.state,s.zip].filter(Boolean).join(' · ')));
+        const label=node('span',undefined,'event-label');label.append(dot(s.kind),document.createTextNode(description(s)));button.append(label);
+        if(!s.location)button.append(node('small','Location unresolved · available in inventory'));
+        button.onclick=()=>show(s);el('list').append(button);
+      }
+      if(!rows.length)el('list').append(node('p','No matching hospitals. Clear the search or reset the map.'));
+      const pages=Math.max(1,Math.ceil(rows.length/pageSize));el('page').textContent=(page+1)+' / '+pages;
+      el('prev').disabled=page===0;el('next').disabled=page+1>=pages;
+    }
+    function show(s){
+      active=s.id;el('browse').hidden=true;const detail=el('detail');detail.hidden=false;detail.replaceChildren();
+      const back=node('button','← Hospital inventory','back');back.onclick=()=>{active='';showList();paint();};
+      detail.append(back,node('h2',s.name),node('p',[s.address,s.city,s.state,s.zip].filter(Boolean).join(', '),'meta'));
+      const p=s.location;
+      if(p){
+        map.setView([p.latitude,p.longitude],p.method==='zip'?11:16,{animate:false});
+        detail.append(node('p',p.method==='zip'?'Approximate ZIP-area location':p.method==='street'?'Estimated street location':'Facility location','meta'));
+        link(detail,{url:p.source,label:'Location reference'});
+      }else detail.append(node('p','A reliable campus location has not yet been linked. This hospital remains in the inventory.','meta'));
+      if(s.levels.size || s.beds.size){const snap=node('details');snap.append(node('summary','Directory snapshots'));
+        for(const text of [...s.levels,...s.beds])snap.append(node('p',text,'meta'));detail.append(snap);}
+      detail.append(node('h3','Openings, closures & capacity changes'));
+      if(!s.events.length)detail.append(node('p','No opening, closure or capacity change is recorded for this NICU.','meta'));
+      for(const e of s.events){
+        const box=node('article',undefined,'event');box.style.setProperty('--event-color',colors[e.kind]);
+        box.append(node('strong',e.date+' · '+e.title),node('small',e.documented?'Documented source · '+e.precision:'Survey signal only · clinical date unverified'));
+        if(e.note)box.append(node('p',e.note));
+        if(!e.documented)box.append(node('p','This is an annual survey classification. It does not establish that the clinical event occurred in this year.'));
+        for(const r of e.links)link(box,r);
+        if(e.milestones.length){const notes=node('details');notes.append(node('summary','Source details and date qualifications'));
+          for(const [date,title,note,urls] of e.milestones){const item=node('div');item.append(node('p',[date,title].filter(Boolean).join(' · ')),node('p',note));
+            for(const url of urls)link(item,{url,label:urlOK(url)?new URL(url).hostname:'Reference'});notes.append(item);}
+          box.append(notes);}
+        detail.append(box);
+      }
+      if(s.reviews.length){
+        const reviews=node('details');reviews.append(node('summary','Reviewed survey dates'));
+        for(const r of s.reviews){reviews.append(node('p',r.year+' · '+r.note,'meta'));
+          for(const url of r.urls)link(reviews,{url,label:'Date review source'});}
+        detail.append(reviews);
+      }
+      const refs=node('details',undefined,'references');refs.append(node('summary','Inventory references ('+s.references.length+')'));
+      for(const r of s.references){const line=node('div');link(line,r);refs.append(line);}detail.append(refs);
+      el('sidebar').scrollTop=0;paint();
+    }
+    function refresh(){
+      matches=filter(sites,el('state').value,el('search').value);page=0;active='';atPoint=null;
+      const mapped=positions(matches).length,without=matches.filter(s=>s.kind==='inventory').length;
+      el('status').textContent=number(matches.length)+' NICU listings · '+number(mapped)+' mapped · '+number(matches.length-mapped)+' locations unresolved · '+number(without)+' without a recorded event';
+      showList();fit();paint();
+    }
+    el('search').oninput=refresh;el('state').onchange=refresh;
+    el('reset').onclick=()=>{el('search').value='';el('state').value='';refresh();};el('fit').onclick=fit;
+    el('prev').onclick=()=>{page--;showList();};el('next').onclick=()=>{page++;showList();};
+    for(const [id,state] of [['alaska','AK'],['hawaii','HI']])el(id).onclick=()=>{el('search').value='';el('state').value=state;refresh();};
+    map.on('moveend',paint);
+    if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>map.invalidateSize()).observe(el('map'));
+    refresh();
+  }
+  start().catch(error=>{console.error(error);el('status').textContent='The complete inventory could not load. Refresh the page to try again.';el('status').id='error';});
+})();

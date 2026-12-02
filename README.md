@@ -1,12 +1,14 @@
 # U.S. neonatal care maps
 
-[Open the public U.S. NICU facility and access map](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/) to explore the 2011–2024 hospital-year panel and the 2009–2025 monthly evidence.
+[Open the U.S. NICU inventory and events map](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/).
 
-The annual panel covers 2,712 reporting hospital records and 37,968 hospital-years. Among 2,729 hospital-years classified as an opening, closure or capacity change, 130 have independent documentation and 2,599 have a survey inference only. For the 130 documented hospital-years, 44 dates have day precision, 41 have month precision and 45 have year precision. A license effective date or source milestone can differ from the first or last day of clinical operation.
+The map shows the full project inventory continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. The most recent independently documented event determines the marker color; dashed markers identify survey signals only. Select a hospital for its event history, dates, references and qualifications. Search and state are the only filters. Marker colors describe historical records, not current operating status.
 
-The default view shows independently documented hospital-years. Choose **All evidence** to search the full panel. Each linked campus has one point, with its reporting records and years available in the profile. Records without a reliable campus location remain searchable. A filled red marker refers to a documented closure classification in the selected period, which can include a temporary interruption or transfer. The sources in the hospital profile specify what happened. Established means no qualifying change was recorded for that year.
+The combined release contains 3,439 source listings: 3,036 mapped and 403 with unresolved locations. It includes 2,188 listings without a recorded event. These are source listings, not a deduplicated national facility census. Existing campus identity links combine records; unresolved source identities remain separate. Unmapped hospitals stay searchable. Unique street matches and state-checked Census ZCTA points supply supplementary display locations, labeled by precision and linked to their reference.
 
-The public annual release contains derived AHA signals, public-source observations and estimates, source links and date reviews. The hospital profiles distinguish observed values from directory assumptions, backfills and carry-forwards. The monthly view uses dated monthly evidence. Raw survey responses are held in the research workbook.
+The underlying annual panel covers 2,712 reporting records and 37,968 hospital-years (2011–2024), alongside the directory and dated monthly service evidence. Annual survey signals do not establish clinical event dates. Source details preserve closure bounds, temporary interruptions, source milestones and reviews that supersede a survey year. The inventory is a research compilation with ongoing national coverage and identity review. Raw survey responses remain in the research workbook.
+
+Public UI: `facility-access/index.html`, `inventory.css`, `inventory.js` and `inventory-locations.json`. Earlier source assets and evidence files remain available.
 
 ## Earlier shared map
 
