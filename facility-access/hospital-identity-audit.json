@@ -1,11 +1,11 @@
 {
   "source_listings": 3439,
-  "hospital_locations": 2589,
-  "mapped": 2589,
+  "hospital_locations": 2314,
+  "mapped": 2314,
   "source_observations_before": 56083,
   "source_observations_after": 56083,
-  "display_observations": 51109,
-  "repeated_observation_copies_combined": 4974,
+  "display_observations": 50953,
+  "repeated_observation_copies_combined": 5130,
   "hospital_years_before": 37968,
   "hospital_years_after": 37968,
   "review_entries_before": 887,
@@ -13,6 +13,1371 @@
   "aha_survey_reviews_before": 871,
   "aha_survey_reviews_after": 871,
   "identity_matches": [
+    {
+      "left": "annual-point-1328",
+      "right": "SITE_738774ed9ed3c7f5",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_6de97fa0a603885a",
+      "right": "annual-point-1304",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_04fd9a886c3541b5",
+      "right": "annual-point-1220",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d94fdd29ca40f92c",
+      "right": "annual-19fe5da2671fc66f",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_074abc041e24ad83",
+      "right": "annual-point-1529",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f4820d374ada2523",
+      "right": "annual-be08823a78120990",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5aabbbd6585266cc",
+      "right": "SITE_87408f7204da3a39",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_31d21a92fa0b635a",
+      "right": "annual-point-1481",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d56361249e851116",
+      "right": "SITE_3b87a260ac3d8eab",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d56361249e851116",
+      "right": "SITE_9e0a23f5bb643f69",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_11c04eb673d30f6a",
+      "right": "SITE_35ddd9e7ea64a7a3",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_35ddd9e7ea64a7a3",
+      "right": "SITE_63f2ac9e8d6f05b3",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_00529e32431870fe",
+      "right": "SITE_6a5044d3415f1d28",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ce5b2d8e2758f85a",
+      "right": "SITE_322c1c4df77489d4",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f9481dde472baa33",
+      "right": "SITE_66d86d54dbc877df",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_7faa2828b76f9fc9",
+      "right": "SITE_47336a3c572c2996",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_faf1b2dfbd8de188",
+      "right": "SITE_a65501df11d500fe",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_14c1efd7622397be",
+      "right": "annual-13102b14e1a1ce2f",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_14c1efd7622397be",
+      "right": "annual-99daf5a4a586d994",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_b5c623ddec26e9bb",
+      "right": "SITE_7e68abfaa2eedbc9",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_de92588b6bee7f0c",
+      "right": "SITE_67baee552492a454",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_a47a5322380dc4ec",
+      "right": "annual-048b4494aa0e6d75",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_45eae1b58194f7bd",
+      "right": "annual-3e0cc83cc3870eb6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_235a1e06c7aac233",
+      "right": "annual-3e0cc83cc3870eb6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_70446e2649945a17",
+      "right": "SITE_68b720db9a1f32db",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_70446e2649945a17",
+      "right": "SITE_09b1106a3bdb9287",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5fb2b2d72c07f06e",
+      "right": "SITE_380df5d3482ed182",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5ccbc696cab2fe1a",
+      "right": "SITE_886d8e3bca2673c6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1731e24cc4e18f4e",
+      "right": "SITE_8a5a072c54e63986",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_660e19fe98b40238",
+      "right": "SITE_b25ec0b66a866c24",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ff6c579ab240e082",
+      "right": "SITE_340f65c1e5a74c77",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d8296a8e3bdfa99c",
+      "right": "SITE_839dcd21c4045ecf",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_4eb6a7242bd08795",
+      "right": "SITE_5cb7cc97b264b45b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1b879607b017da5d",
+      "right": "SITE_fabe53b8e54742c3",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d617222b9b8ffcda",
+      "right": "SITE_ffc0e033c461094b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_bd15f99484ee9b7a",
+      "right": "SITE_bd6367ef8c449706",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9f7de7b046ef90f1",
+      "right": "SITE_85303c3a16480543",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9f7de7b046ef90f1",
+      "right": "SITE_89c5c7a6bed1a9d1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ea4e4018668f817d",
+      "right": "annual-40c7dc32c61f8144",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_961a60dfc8322f16",
+      "right": "annual-e9a245c8b202a67d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_957ff2126048d70c",
+      "right": "annual-18205d7e98ae838b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_72b8e17e689228b1",
+      "right": "SITE_f8ccef6e2492410c",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_6b470f2e31f24465",
+      "right": "SITE_fc4af080cc9a8b46",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8e4905c1d6c0e452",
+      "right": "annual-0f8337954b51ace9",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_fb947e0c0d9e7b05",
+      "right": "annual-b6bb23cf816f4730",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_85dd11f6baf3a961",
+      "right": "annual-point-1865",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_2d35d44d71dd346e",
+      "right": "annual-e813638e60555465",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3402a3426578f060",
+      "right": "annual-2ecf4c81ff79b2e2",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_97e51eb77d02099e",
+      "right": "SITE_20f23a2c40cb0070",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d525b9a8e528d408",
+      "right": "annual-point-499",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_dac630f01f4c8de9",
+      "right": "SITE_8ee751d1b1eca98a",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-b3ab4469a9e75d1b",
+      "right": "SITE_f44be8b989998427",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_78308f48249a8b17",
+      "right": "annual-point-639",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3b33b9335635bb95",
+      "right": "annual-point-587",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_a19ce9a7c7bb594e",
+      "right": "annual-point-649",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1ddd83dad9e1294e",
+      "right": "annual-a9d6150353999768",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e591fa97876fc9f5",
+      "right": "SITE_f667a901bfe517a5",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_0b4a7549c24f9b7b",
+      "right": "SITE_6a79d5c82a83d197",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9aaeff6116421215",
+      "right": "SITE_9cdeccdcde00b6da",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5435b52d05ac2e34",
+      "right": "annual-db3b229b1568a304",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3acf3820e6514bc1",
+      "right": "SITE_09c4bc4057c5f1ca",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c96049cd3c304de0",
+      "right": "SITE_246c7f6ea78ead36",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_eb37b8f3c7465427",
+      "right": "annual-e39f1280078216eb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_cdb787a0d0e18aad",
+      "right": "annual-15bb98562d1e9eb4",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c616eb2c61b0f6fa",
+      "right": "SITE_db29b0d14522180b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_a13556ad04a4ddc6",
+      "right": "annual-674f0938bac6fe80",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3d85544fa37a9e19",
+      "right": "annual-point-976",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_12364c94c443b7cd",
+      "right": "annual-0825b9286367d8c0",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5026e556e7553d33",
+      "right": "SITE_a85eae0bc05b5393",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3c033b357ccf4e38",
+      "right": "annual-point-8225",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8a4a11b3a03a8951",
+      "right": "annual-89428c7f30e7280b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_66d5f397e9bc3507",
+      "right": "SITE_cd7803699056d2f9",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_65aab0b9984bcb51",
+      "right": "annual-70868a5af6ba7086",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_b2b4b9ec120531cc",
+      "right": "annual-b53fc3441add282d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_dd8cd0bc1854be77",
+      "right": "SITE_416ebbe33dc2def8",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_a5361a21cca0fa3f",
+      "right": "annual-point-3066",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c0dbeedee7cfc22a",
+      "right": "annual-point-3005",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_7787c63264196b8d",
+      "right": "annual-point-3304",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_98ebe0d3645a09cd",
+      "right": "annual-e64ea168bcf2eb57",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_b64c50ac9038e08d",
+      "right": "SITE_b74f662bb2aceb60",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_38dbf0b2b38ffec8",
+      "right": "SITE_e7cddf04b235b89d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ae0e1b8b2baeb795",
+      "right": "SITE_23f0daa4111fbdf6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_836c7ab2d268b3ae",
+      "right": "annual-7de12db28b6d04f6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_6cdcacf2c4b6e1da",
+      "right": "annual-72a0681dbb8bc7f7",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_aaa56037584bc62c",
+      "right": "annual-0ef45c3703148b0c",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_099005997292407d",
+      "right": "SITE_67c8e493a1783d68",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3acf36a231074539",
+      "right": "annual-point-2870",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f33de22d48091b0b",
+      "right": "SITE_6769065410cf9e64",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c4af19447bc1a90b",
+      "right": "annual-93b825ae8e0fe2f0",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c9e6ae2bbb55e392",
+      "right": "annual-0ef45c3703148b0c",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_a0c93c228a5e4c26",
+      "right": "SITE_97a2a4c1a1537e91",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1e3a06beb3178f02",
+      "right": "annual-feb17b79c414d7c9",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ed054a53c56c0b05",
+      "right": "annual-feb17b79c414d7c9",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_0ce79c6474122b82",
+      "right": "SITE_fcf9a866ed1e4db1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_fa5c7a23e5051e68",
+      "right": "SITE_01dc25c59c4f5392",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c4b82857cba87440",
+      "right": "SITE_5dc8a182f694ed5e",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_880fd1970092a96c",
+      "right": "annual-ab7e0b8eaaf9155e",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9fd3ccdef23342c3",
+      "right": "SITE_dcde388a7734638d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_49a9b19164913285",
+      "right": "SITE_74b3e9f2f16291be",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_396585711f012665",
+      "right": "SITE_06b0fd30bc48dcf0",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8bad9866a21b1cfb",
+      "right": "SITE_9ace26edc4054d43",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_0d609a2a7aada852",
+      "right": "SITE_8d34f9ccf31989e6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_7465dc088eabfdfe",
+      "right": "annual-44c77c1503c0f9b8",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_b39e435d99d31f1d",
+      "right": "SITE_ac6998505622a297",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8a7c86fd9dfc48ed",
+      "right": "annual-9ab484ba9678acb3",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ee632c14d6fc561c",
+      "right": "SITE_539e222fd54cf652",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9fc367fee9d51cd9",
+      "right": "annual-6b2f205a2be22e10",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f6bfdd68b724b88b",
+      "right": "SITE_2e676b8e379c0332",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ab02d63c2deffb63",
+      "right": "annual-dae2491e8141f3bb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_020c2c951507e73c",
+      "right": "annual-71fea971cfde1f33",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c59e99c0345e489f",
+      "right": "SITE_c7eeec123f615ad1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e5d449a053f366da",
+      "right": "SITE_29043a363b440b65",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3835409f911197cb",
+      "right": "SITE_b3615411a5acd2f6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3835409f911197cb",
+      "right": "annual-df7d9577fb99bfe2",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f22e6a605b41c580",
+      "right": "annual-point-5316",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_24348728bbf6dbcc",
+      "right": "SITE_595e4e6922996503",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_fddab9e257cb62db",
+      "right": "annual-point-5391",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5112106b3cac088a",
+      "right": "SITE_9f456c628b89042e",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d45f9e777242df29",
+      "right": "annual-24f87281d8deca94",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9f9dae58157dadfb",
+      "right": "SITE_8b9ff4fa1d213ccd",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_029d2b02792e3696",
+      "right": "SITE_111b5c7c28c724fb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_029d2b02792e3696",
+      "right": "annual-point-5079",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_bedb660ff48703cd",
+      "right": "SITE_345bb7a539a51052",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_fe9ff46122b76328",
+      "right": "annual-point-5899",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_fc1aa85f38539792",
+      "right": "SITE_ba29104745d9f9a1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d607bbb32c050cca",
+      "right": "SITE_283ffb4c59956907",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1fa81dd33fbbe71f",
+      "right": "SITE_2fc9427937ffe94f",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e9052d72414bad29",
+      "right": "SITE_54c64a3e75d8319a",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e0f25e0fc55e6444",
+      "right": "annual-19f00c31ab3a9feb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8d7bd12e848f78e0",
+      "right": "SITE_1149f59cbb8b4ee2",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ccaec10a3d64389e",
+      "right": "annual-2b6887f0ba361abb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e4a4469b3f0dc0ee",
+      "right": "annual-point-4375",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_55f0eefdc3714c32",
+      "right": "annual-133a019b3c88cdbc",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_3dc3345839e8ea8e",
+      "right": "TX|TX_BSAHOSPITALLLC|AMARILLO|79106",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_88621d8d1a070003",
+      "right": "annual-0cf4bbf48fc8ae7e",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_0f6cd86b02c39d3f",
+      "right": "TX|TX_ASCENSIONSETONMEDICALCENTERAUSTIN|AUSTIN|78705",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_SETONNORTHWESTHOSPITAL|AUSTIN|78759",
+      "right": "annual-point-5419",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d4a39111a34a6983",
+      "right": "TX|TX_BAPTISTHOSPITALSOFSOUTHEASTTEXAS|BEAUMONT|77701",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1c3a85601f745349",
+      "right": "annual-f37e8713c2cccf6b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_373483b259605b2f",
+      "right": "annual-c77f70a4fa8ecf7c",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-580605faa75de321",
+      "right": "TX|TX_STJOSEPHHEALTHCOLLEGESTATIONHOSPITAL|COLLEGESTATION|77845",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_dd7080f7ebfa7198",
+      "right": "TX|TX_ASCENSIONSETONCEDARPARK|CEDARPARK|78613",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "identity-st-joseph-college-station",
+      "right": "TX|TX_COLLEGESTATIONMEDICALCENTER|COLLEGESTATION|77845",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "identity-st-joseph-college-station",
+      "right": "TX|TX_STJOSEPHHEALTHCOLLEGESTATIONHOSPITAL|COLLEGESTATION|77845",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_CONROEREGIONALMEDICALCENTER|CONROE|77304",
+      "right": "annual-b46a5c4ddddb0342",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9031afd5cd654a29",
+      "right": "annual-b46a5c4ddddb0342",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d30485cf85987d9c",
+      "right": "annual-c22035cb768eb958",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d30485cf85987d9c",
+      "right": "annual-5cf301cf8c1c2480",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_663717610cb7d719",
+      "right": "annual-1093ac7b3f82eadd",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_CITYHOSPITALATWHITEROCK|DALLAS|75218",
+      "right": "annual-15f86f03bda281e7",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_371149a550b98285",
+      "right": "TX|TX_WILLIAMPCLEMENTSUNIVERSITYHOSPITAL|DALLAS|75390",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_WISEHEALTHSYSTEM|DECATUR|76234",
+      "right": "annual-3678f92838ed2708",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f481e1281431a4c4",
+      "right": "SITE_3d62ac14bed75755",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_THEHOSPITALSOFPROVIDENCETRANSMOUNTAINCAMPUS|ELPASO|79911",
+      "right": "annual-point-6175",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_71c0cbb58f6bbf6e",
+      "right": "TX|TX_ELPASOCHILDRENSHOSPITAL|ELPASO|79907",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_THEHOSPITALSOFPROVIDENCESIERRACAMPUS|ELPASO|79902",
+      "right": "annual-point-6173",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c29105c83051c8e1",
+      "right": "TX|TX_BAYLORSCOTTANDWHITEALLSAINTSMEDICALCENTERFORTWORTH|FORTWORTH|76014",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5cd5fb5b51560f6d",
+      "right": "TX|TX_TEXASHEALTHHARRISMETHODISTHOSPITALFORTWORTH|FORTWORTH|76132",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1070b06f326a9814",
+      "right": "TX|TX_TEXASHEALTHHARRISMETHODISTHOSPITALSOUTHWESTFORTWORTH|FORTWORTH|76132",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-c3f5bedd1b58ea3c",
+      "right": "annual-fa1f0e63584404cd",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_5799d8a8027e0264",
+      "right": "TX|TX_UNIVERSITYOFTEXASMEDICALBRANCH|GALVESTON|77573",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-987f74ad362a2f70",
+      "right": "annual-ec99b84972bec854",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_WOMANSHOSPITALOFTEXAS|HOUSTON|77054",
+      "right": "annual-8b6e93117111f76b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_2f65af25289c1ef4",
+      "right": "SITE_c503da8e7eff54a2",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-6ba7baf93813efa7",
+      "right": "annual-point-7128",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_eb0b3b224e24df98",
+      "right": "SITE_1db387bbdce68f77",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-242732dbd21795a0",
+      "right": "annual-3c25c15cd04e4b94",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-242732dbd21795a0",
+      "right": "annual-316d16ea0ba5672c",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-0e00aa7dd4cc010f",
+      "right": "annual-88927c8bcb5c157d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_cd63c7f26eea5255",
+      "right": "annual-4964168497f02580",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_STLUKESHOSPITALATTHEVINTAGE|HOUSTON|77070",
+      "right": "annual-point-6108",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_4e8aa75ef7d895c4",
+      "right": "TX|TX_WOMANSHOSPITALOFTEXAS|HOUSTON|77054",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-78b054e41fb8e264",
+      "right": "annual-914be58571b0026a",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_ee992b2455b6551e",
+      "right": "annual-78b054e41fb8e264",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_887bec52c19e3f6b",
+      "right": "TX|TX_BAYLORSCOTTANDWHITEMEDICALCENTERIRVING|IRVING|75061",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_571ac7ffea5e3a09",
+      "right": "annual-36a4967837fb0e71",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_572687edafd76985",
+      "right": "annual-51f1b036a9ef9e14",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_d6eee4dae5e517a0",
+      "right": "TX|TX_KINGWOODMEDICALCENTER|KINGWOOD|77339",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_294b115029935c56",
+      "right": "TX|TX_SETONMEDICALCENTERHAYS|KYLE|78640",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "identity-laredo-medical-center",
+      "right": "TX|TX_LAREDOMEDICALCENTER|LAREDO|78044",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8fee742acc0f058d",
+      "right": "TX|TX_METHODISTMANSFIELDMEDICALCENTER|MANSFIELD|76063",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_6248350b15a52682",
+      "right": "annual-4a06fc2de8bbbc18",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_TITUSREGIONALMEDICALCENTER|MOUNTPLEASANT|75559",
+      "right": "TX|TX_TITUSREGIONALMEDICALCENTER|MOUNTPLEASANT|75455",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_bf30d79e360346df",
+      "right": "TX|TX_NACOGDOCHESMEMORIALHOSPITAL|NACOGDOCHES|75965",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_efb57d581fa6122b",
+      "right": "TX|TX_HOUSTONMETHODISTCLEARLAKEHOSPITAL|NASSAUBAY|77058",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_706c786daba33971",
+      "right": "annual-7c960e5e8d0dc0aa",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_8072cfb16e538732",
+      "right": "TX|TX_THEMEDICALCENTEROFSOUTHEASTTEXAS|PORTARTHUR|77642",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_72ec20c31851b1dd",
+      "right": "SITE_3e0cce130605818d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_27f86f0d976991ac",
+      "right": "TX|TX_BAYLORSCOTTANDWHITEMEDICALCENTERLAKEPOINTE|ROWLETT|75088",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9421faf6b1740b73",
+      "right": "annual-387b7624913a2acf",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_87d67f95074b1032",
+      "right": "TX|TX_CHRISTUSCHILDRENS|SANANTONIO|78207",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_eaaf85b1ae8f5b65",
+      "right": "annual-ad5411d402aa1b3d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e22f953ad3fe4efa",
+      "right": "annual-point-5528",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_CENTRALTEXASMEDICALCENTER|SANMARCOS|78666",
+      "right": "annual-point-5528",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c01f5195cec5b233",
+      "right": "annual-d2d21fdce3427d41",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_1acc982835a02f49",
+      "right": "TX|TX_BAYLORSCOTTANDWHITEMEDICALCENTERTEMPLE|TEMPLE|76508",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_79bd5e8e51b2d7f0",
+      "right": "annual-50496e41d4b7cee1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "TX|TX_CHRISTUSSTMICHAELHEALTHSYSTEM|TEXARKANA|75501",
+      "right": "TX|TX_CHRISTUSSTMICHAELHEALTHSYSTEM|TEXARKANA|75503",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_e70184f1da82fb7b",
+      "right": "TX|TX_CHRISTUSSTMICHAELHEALTHSYSTEM|TEXARKANA|75501",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_413491fbc027906d",
+      "right": "TX|TX_WADLEYREGIONALMEDICALCENTER|TEXARKANA|75501",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_6482d8674c754142",
+      "right": "annual-5cf00baed00109fb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-7bc5a46d9166bbaa",
+      "right": "TX|TX_STLUKESTHEWOODLANDSHOSPITAL|THEWOODLANDS|77384",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_7c76dee547094ad8",
+      "right": "SITE_f52cea85e1197cfc",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_313993589bdf0b8a",
+      "right": "annual-4b014de1fc8786e7",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_bd8a0aff3f33f5f4",
+      "right": "annual-06abf2b19b9f09c7",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "identity-citizens-victoria",
+      "right": "annual-point-5544",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f1356e0ccd4871d4",
+      "right": "TX|TX_PROVIDENCEHEALTHCENTER|WACO|76712",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9c93039203643a4f",
+      "right": "TX|TX_BAYLORSCOTTANDWHITEMEDICALCENTERHILLCREST|WACO|76712",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9c93039203643a4f",
+      "right": "SITE_e1a28ee6f14f77a1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_2347dfb08c1e3a7e",
+      "right": "TX|TX_CLEARLAKEREGIONALMEDICALCENTER|WEBSTER|77598",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_a5f4d3ee6434b979",
+      "right": "SITE_6482d8674c754142",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_bab670e85fbd15c6",
+      "right": "SITE_ab107570608f6ced",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_7bd1faae1b8ace94",
+      "right": "annual-point-6325",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_0d735d0230f3f027",
+      "right": "SITE_0e3de415615cda6b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f79162e3e3bfd841",
+      "right": "annual-27aae70465121d1d",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_56953471c839d96c",
+      "right": "annual-point-6597",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_837d955530f35003",
+      "right": "SITE_8005eea6c85f22f6",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_fd8d6eb03b1fe1eb",
+      "right": "SITE_7cfe3e29e6dc84aa",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_756fc61ecafffd64",
+      "right": "SITE_d732ea4ea441886a",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_4fcf8695f1f3a877",
+      "right": "annual-ba96bec093773154",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_48510494e532c6d1",
+      "right": "annual-e153b2c36774a065",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "annual-point-6715",
+      "right": "SITE_2d4650ac47f978d1",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_9272f68baec1265e",
+      "right": "SITE_2be461f565c22d95",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_4c0aedf22e143e86",
+      "right": "SITE_f5137b0fd67279a5",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_be82f7da0128e54f",
+      "right": "annual-point-7433",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_4721013c95c09215",
+      "right": "SITE_1e906b815aa2285b",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_f5e591c0065690c1",
+      "right": "annual-point-7424",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_112971e0d8e99c20",
+      "right": "annual-77e4838d206f46fb",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_c3747e27b8c5b86c",
+      "right": "annual-point-6790",
+      "basis": "Reviewed identity: Reviewed same hospital: source names, street variants, hospital-specific references or documented relocation; retain all dated source records."
+    },
+    {
+      "left": "SITE_808c10da0a47117e",
+      "right": "annual-a5fe4ed77a7fdf87",
+      "basis": "Reviewed identity: Reviewed hospital-specific directory entry shared by these named records; original reporting addresses retained."
+    },
+    {
+      "left": "SITE_d8598ff8ea173abb",
+      "right": "annual-79883173fac91b8a",
+      "basis": "Reviewed identity: Reviewed hospital-specific directory entry shared by these named records; original reporting addresses retained."
+    },
+    {
+      "left": "SITE_35b96ba2496924dd",
+      "right": "annual-f680c5e66e1ae8a0",
+      "basis": "Reviewed identity: Reviewed hospital-specific directory entry shared by these named records; original reporting addresses retained."
+    },
+    {
+      "left": "SITE_b9bbd76b195fbe88",
+      "right": "annual-9575da0e905d4eb5",
+      "basis": "Reviewed identity: Reviewed hospital-specific directory entry shared by these named records; original reporting addresses retained."
+    },
+    {
+      "left": "SITE_d3e4615b37ecaaa2",
+      "right": "SITE_0bc87f94337bb430",
+      "basis": "Reviewed identity: Reviewed hospital-specific directory entry shared by these named records; original reporting addresses retained."
+    },
+    {
+      "left": "SITE_efb57d581fa6122b",
+      "right": "annual-5d7ade546431d5c4",
+      "basis": "Reviewed identity: Reviewed hospital-specific directory entry shared by these named records; original reporting addresses retained."
+    },
+    {
+      "left": "identity-detar-north",
+      "right": "TX|TX_DETARHEALTHCARESYSTEM|VICTORIA|77904",
+      "basis": "Reviewed identity: The DeTar source record with North postal code 77904 is kept with the North hospital; Navarro remains separate. Reporting-system observations retain their original scope."
+    },
+    {
+      "left": "SITE_8a7c86fd9dfc48ed",
+      "right": "SITE_e4714a7feb30fb96",
+      "basis": "Reviewed identity: Trinity’s Burdick Expressway entry and St. Joseph reporting records are retained under the reviewed replacement-hospital identity."
+    },
+    {
+      "left": "annual-point-5587",
+      "right": "TX|TX_DETARHEALTHCARESYSTEM|VICTORIA|77901",
+      "basis": "Reviewed identity: The DeTar reporting record at Navarro postal code 77901 joins the Navarro campus; North remains a separate hospital."
+    },
+    {
+      "left": "SITE_632c08285704de6a",
+      "right": "annual-7bc5a46d9166bbaa",
+      "basis": "Reviewed identity: CHI St. Luke’s Health – The Woodlands and St. Luke’s Woodlands are the same named hospital and postal area."
+    },
+    {
+      "left": "SITE_00529e32431870fe",
+      "right": "annual-2fac46e543ec4970",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_a0fb1e1915ebc34a",
+      "right": "SITE_66da382644c27ce3",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_7297e6b063e8d2c5",
+      "right": "SITE_880e9418b9197b18",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_bfe4d63905b91ba7",
+      "right": "SITE_02a115c65e22594b",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_88b4853995a24657",
+      "right": "SITE_53d3e8d27cc821fa",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_7596298a93ad61cf",
+      "right": "annual-4608b880f0323cce",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_60df27bf60f87ee5",
+      "right": "SITE_273078873461dce6",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_4f03ac886cfb028a",
+      "right": "TX|TX_COOKCHILDRENSMEDICALCENTER|FTWORTH|76104",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_65257e2aacee765b",
+      "right": "TX|TX_BAYSHOREMEDICALCENTER|HOUSTON|77504",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_65257e2aacee765b",
+      "right": "TX|TX_HCAHOUSTONHEALTHCARESOUTHEAST|HOUSTON|77504",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_89017cac8ba769ca",
+      "right": "TX|TX_NORTHCENTRALBAPTISTHOSPITAL|SANANTONIO|78258",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_211f43f7668a43e7",
+      "right": "TX|TX_TITUSREGIONALMEDICALCENTER|MOUNTPLEASANT|75455",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_4747fcc272118e15",
+      "right": "SITE_2c77183721a13b29",
+      "basis": "Reviewed identity: Reviewed same hospital across city/ZIP variants, a mailing address or a documented replacement campus."
+    },
+    {
+      "left": "SITE_bf60115ac914c17a",
+      "right": "SITE_36065600c9e009b5",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_ce2652274dc3c3bc",
+      "right": "annual-062795a8ab32f360",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_56f2cc04cd9856fc",
+      "right": "annual-dd934f7cf95e3504",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "annual-point-499",
+      "right": "annual-9eac82d93666f12b",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_772a29fe6daecfcb",
+      "right": "SITE_ee3e9057ab34db6f",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_939eb92f4486fa6c",
+      "right": "annual-2c1c537ae7790469",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_eca852910cf473e7",
+      "right": "annual-point-1073",
+      "basis": "Reviewed identity: Javon Bea is a single licensed hospital across Rockton and Riverside; its NICU and hospital services relocated to Riverside. Historic Rockton evidence remains in the profile."
+    },
+    {
+      "left": "SITE_41ea9d2cb119c99e",
+      "right": "annual-90e988afccfd6c50",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_532f765610fb5ab6",
+      "right": "annual-773dece84e75b77f",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_e4523669aaa1e467",
+      "right": "SITE_e1c8d496fbae1ed0",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_fb547375c34a9d93",
+      "right": "annual-point-4656",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_ac85189a433ee091",
+      "right": "SITE_1e8c4fccc2bbd1e2",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_651823335c2671ae",
+      "right": "SITE_cc84f52c867661fc",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_3dc3345839e8ea8e",
+      "right": "annual-69dc3df4ae732cbb",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_2f65af25289c1ef4",
+      "right": "annual-242732dbd21795a0",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "annual-bf32490866360189",
+      "right": "annual-d4588a13f1e9ccd1",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_e4e6306d33953c4e",
+      "right": "SITE_877c59bc69d06d1a",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_40c8bd548ebc2918",
+      "right": "SITE_f14b20308a05f32a",
+      "basis": "Reviewed identity: Reviewed hospital names, source identity and campus address variants; keep the hospital evidence together."
+    },
+    {
+      "left": "SITE_47487fc901fc5361",
+      "right": "SITE_cff3632af597e45b",
+      "basis": "Reviewed identity: Egleston’s inpatient services moved to Arthur M. Blank Hospital in September 2024. Show one replacement-hospital point with the old Egleston history."
+    },
+    {
+      "left": "identity-providence-east-el-paso",
+      "right": "annual-02a628a7e70a810f",
+      "basis": "Reviewed identity: Providence East’s full-name variants describe the same El Paso hospital."
+    },
+    {
+      "left": "SITE_5e029685c8569132",
+      "right": "SITE_112971e0d8e99c20",
+      "basis": "Reviewed identity: Children’s Hospital of Wisconsin / Children’s Wisconsin entries refer to the same Milwaukee children’s hospital; Froedtert adult hospital remains separate."
+    },
     {
       "left": "SITE_acbdbe1d6bcb1910",
       "right": "SITE_7a15e62710d87468",
@@ -97,11 +1462,6 @@
       "left": "SITE_240bab447d33ae2f",
       "right": "SITE_f063a631aeb830b9",
       "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
-    },
-    {
-      "left": "SITE_3ae4d291ff2fe5aa",
-      "right": "SITE_c472407aba2cb8c2",
-      "basis": "Same standardized hospital street address and ZIP"
     },
     {
       "left": "SITE_5af1231d21e7d6f9",
@@ -494,11 +1854,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "SITE_e4714a7feb30fb96",
-      "right": "SITE_8a7c86fd9dfc48ed",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
       "left": "SITE_99a6240a95c5dae3",
       "right": "SITE_0112dc68b757132f",
       "basis": "Same standardized hospital street address and city"
@@ -747,11 +2102,6 @@
       "left": "SITE_87e23936e9a39c63",
       "right": "SITE_4cbbbd8ee846c060",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
-      "left": "SITE_d4bc89730801e73b",
-      "right": "SITE_8a47747a230a0181",
-      "basis": "Same standardized hospital street address and city"
     },
     {
       "left": "SITE_1b05f97b4d492207",
@@ -1222,6 +2572,11 @@
       "left": "TX|TX_ODESSAREGIONALMEDICALCENTER|ODESSA|79760",
       "right": "SITE_8d4dba1534bdcf16",
       "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "TX|TX_CITIZENSMEDICALCENTER|VICTORIA|77901",
+      "right": "identity-citizens-victoria",
+      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
       "left": "TX|TX_HOUSTONNORTHWESTMEDICALCENTER|HOUSTON|77090",
@@ -1984,6 +3339,11 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
+      "left": "SITE_fefba3b72c21cc5a",
+      "right": "annual-f7e1db0933ea692c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
       "left": "annual-eb80325d300d6830",
       "right": "SITE_67ae8f2148e914d8",
       "basis": "Same standardized hospital street address and city"
@@ -2449,11 +3809,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "annual-82daacb149891b7c",
-      "right": "SITE_91a156747774ded8",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
       "left": "annual-point-638",
       "right": "SITE_1548296d55c51a9d",
       "basis": "Same standardized hospital street address and city"
@@ -2491,6 +3846,16 @@
     {
       "left": "annual-a55109ba5c3e6535",
       "right": "annual-point-677",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-593962da105c96e0",
+      "right": "SITE_47487fc901fc5361",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-593962da105c96e0",
+      "right": "SITE_6cf326046007cd71",
       "basis": "Same standardized hospital street address and city"
     },
     {
@@ -2756,6 +4121,11 @@
     {
       "left": "annual-9def219090b7d1ed",
       "right": "SITE_c6fb92133e635638",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-2622",
+      "right": "SITE_38dbf0b2b38ffec8",
       "basis": "Same standardized hospital street address and city"
     },
     {
@@ -3549,11 +4919,6 @@
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
-      "left": "annual-point-5544",
-      "right": "TX|TX_CITIZENSMEDICALCENTER|VICTORIA|77901",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
       "left": "annual-5aa0a768033905d2",
       "right": "SITE_04209952c2d4f362",
       "basis": "Same standardized hospital street address and city"
@@ -3584,11 +4949,6 @@
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
-      "left": "annual-point-5587",
-      "right": "TX|TX_DETARHEALTHCARESYSTEM|VICTORIA|77901",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
       "left": "annual-5ffa8d65fcc4887b",
       "right": "TX|TX_DELSOLMEDICALCENTERACAMPUSOFLPDSHEALTHCARE|ELPASO|79925",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
@@ -3597,11 +4957,6 @@
       "left": "annual-cf7f02653dc5cf81",
       "right": "SITE_ead50c9aac96ea0f",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
-      "left": "annual-0344790dbf950996",
-      "right": "SITE_f187b67ff564aee8",
-      "basis": "Same standardized hospital street address and city"
     },
     {
       "left": "annual-fd632a1a836b6d75",
@@ -3730,7 +5085,7 @@
     },
     {
       "left": "annual-285dc7713777d68f",
-      "right": "SITE_e99fc728aa6787cc",
+      "right": "identity-laredo-medical-center",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
@@ -4019,12 +5374,7 @@
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
-      "left": "annual-f83ae6775e01e318",
-      "right": "SITE_489b5e7444bcd6a7",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "annual-f83ae6775e01e318",
+      "left": "identity-providence-east-el-paso",
       "right": "TX|TX_THEHOSPITALSOFPROVIDENCEEASTCAMPUS|ELPASO|79938",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
@@ -4180,7 +5530,7 @@
     },
     {
       "left": "SITE_2567dfdbf9a87d29",
-      "right": "SITE_0c42677ebbc47c7d",
+      "right": "identity-sentara-virginia-beach-general",
       "basis": "Same standardized hospital street address and city"
     },
     {

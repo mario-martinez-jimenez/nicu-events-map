@@ -17,7 +17,7 @@ globalThis.NICUHospitalIdentity=(()=>{
     const lat=(a.latitude-b.latitude)*111195,lon=(a.longitude-b.longitude)*111195*Math.cos((a.latitude+b.latitude)*Math.PI/360);
     return Math.hypot(lat,lon);
   };
-  const quality=s=>({reported:0,address:1,street:2,zip:3}[s.location?.method]??4)*100+(s.id.startsWith('SITE_')?0:10);
+  const quality=s=>(s.identityPreferred?-1000:0)+({reported:0,address:1,street:2,zip:3}[s.location?.method]??4)*100+(s.id.startsWith('SITE_')?0:10);
   const weak=new Set('the at of and hospital hospitals medical center centre health system foundation permanente regional campus inc llc university care community children childrens women womens memorial general saint st county city north south east west'.split(' '));
   function nameTokens(s){
     const city=new Set(normal(s.city).split(' '));
@@ -37,12 +37,13 @@ globalThis.NICUHospitalIdentity=(()=>{
     get(id){return super.get(this.sourceToHospital.get(id)||id);}
     has(id){return super.has(this.sourceToHospital.get(id)||id);}
   }
-  function consolidate(input){
+  function consolidate(input,reviews={}){
     const rows=[];
     // A composite source is attached to each real hospital it names, rather than
     // being displayed as an extra hospital at those same locations.
     for(const s of input.values()){
-      const points=s.location?[s.location,...(s.location.additional_locations||[])]:[];
+      const attachment=reviews.attach_to?.[s.id];
+      const points=attachment?attachment.hospitals.map(id=>input.get(id)).filter(Boolean).map(target=>({...target.location,matched_name:target.name,matched_address:target.address,matched_city:target.city,matched_zip:target.zip})):s.location?[s.location,...(s.location.additional_locations||[])]:[];
       for(const [i,p] of (points.length?points:[null]).entries()){
         const composite=points.length>1;
         rows.push({...s,id:composite?s.id+'@'+i:s.id,sourceId:s.id,
@@ -50,13 +51,20 @@ globalThis.NICUHospitalIdentity=(()=>{
           city:composite?p.matched_city:s.city,zip:composite?p.matched_zip:s.zip,
           location:p?{...p,additional_locations:undefined}:undefined,
           names:new Set([s.name,...(s.names||[]),...(composite?[p.matched_name]:[])]),
-          sourceHistory:s.sourceHistory||[],sourceNotes:composite?[s.location.location_note]:[],
+          sourceHistory:s.sourceHistory||[],sourceNotes:[...(s.identityNotes||[]),...(composite?[s.location.location_note]:[]),...(attachment?[attachment.note]:[])],
           aliases:new Set(s.aliases),records:new Set(s.records),levels:new Set(s.levels),beds:new Set(s.beds)});
       }
     }
     const parents=rows.map((_,i)=>i),edges=[];
     const root=i=>parents[i]===i?i:(parents[i]=root(parents[i]));
     const join=(a,b,basis)=>{const x=root(a),y=root(b);if(x!==y){parents[y]=x;edges.push({left:rows[a].sourceId,right:rows[b].sourceId,basis});}};
+    const rowById=new Map(rows.map((s,i)=>[s.id,i]));
+    const preferred=new Map();
+    for(const review of reviews.merges||[]){
+      const ids=review.source_ids.filter(id=>rowById.has(id));
+      for(const id of ids.slice(1))join(rowById.get(ids[0]),rowById.get(id),'Reviewed identity: '+review.basis);
+      if(review.preferred_source)for(const id of ids)preferred.set(id,review.preferred_source);
+    }
     const byAddress=new Map(),byHospitalPoint=new Map(),byNamedCampus=new Map(),nearby=new Map();
     function keyed(index,key,map,basis){
       if(!key)return;if(map.has(key))join(index,map.get(key),basis);else map.set(key,index);
@@ -91,7 +99,8 @@ globalThis.NICUHospitalIdentity=(()=>{
     for(const [i,s] of rows.entries()){const key=root(i);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s);}
     const result=new HospitalInventory();result.sourceCount=input.size;result.matches=edges;
     for(const members of groups.values()){
-      members.sort((a,b)=>quality(a)-quality(b)||a.id.localeCompare(b.id));
+      const selected=members.map(m=>preferred.get(m.id)).find(id=>members.some(m=>m.id===id));
+      members.sort((a,b)=>(Number(b.id===selected)-Number(a.id===selected))||quality(a)-quality(b)||a.id.localeCompare(b.id));
       const first=members[0];
       // Composite source IDs are aliases; each of their campuses gets its own ID
       // only when no ordinary hospital record exists at that campus.
@@ -114,7 +123,13 @@ globalThis.NICUHospitalIdentity=(()=>{
         for(const h of m.sourceHistory)histories.set(JSON.stringify(h),h);
         for(const note of [...m.sourceNotes,m.location?.location_note,m.location?.correction_note].filter(Boolean))notes.add(note);
         if(m.location?.source && !refs.has(m.location.source))refs.set(m.location.source,{url:m.location.source,label:'Location source · '+m.name});
+        for(const url of reviews.attach_to?.[m.sourceId]?.sources||[])if(!refs.has(url))refs.set(url,{url,label:'Reporting scope evidence'});
         if(m.location?.identity_source && !refs.has(m.location.identity_source))refs.set(m.location.identity_source,{url:m.location.identity_source,label:'Hospital / address evidence · '+m.name});
+      }
+      for(const review of reviews.merges||[]){
+        if(!review.source_ids.some(id=>members.some(m=>m.id===id)))continue;
+        notes.add(review.basis);
+        for(const url of review.sources||[])if(!refs.has(url))refs.set(url,{url,label:'Hospital identity review'});
       }
       s.references=[...refs.values()];s.events=[...events.values()].sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
       s.displayObservations=NICUSourceEvidence.deduplicate(s.observations);
@@ -127,6 +142,11 @@ globalThis.NICUHospitalIdentity=(()=>{
         if(!result.sourceToHospitals.has(m.sourceId))result.sourceToHospitals.set(m.sourceId,[]);
         const aliases=result.sourceToHospitals.get(m.sourceId);if(!aliases.includes(canonical))aliases.push(canonical);
         result.sourceToHospital.set(m.id,canonical);
+        for(const record of m.records){
+          if(!result.sourceToHospital.has(record))result.sourceToHospital.set(record,canonical);
+          if(!result.sourceToHospitals.has(record))result.sourceToHospitals.set(record,[]);
+          if(!result.sourceToHospitals.get(record).includes(canonical))result.sourceToHospitals.get(record).push(canonical);
+        }
       }
     }
     return result;

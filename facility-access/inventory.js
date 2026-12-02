@@ -17,9 +17,9 @@
       data[name] = rows.map(row => Object.fromEntries(columns.map((key,i) => [key,values[i][row[i]]])));
     return data;
   }
-  function prepare(data,annual,extraLocations={},capacityDetails={},combine=true){
+  function prepare(data,annual,extraLocations={},capacityDetails={},combine=true,identityReviews=globalThis.NICUHospitalReviews||{}){
     const sites = new Map(), catalogue = data.map_campuses;
-    const canonical = id => catalogue[id]?.campus_id || id;
+    const canonical = id => identityReviews.site_assignments?.[id] || catalogue[id]?.campus_id || id;
     const directory = new Map(data.facility_directory.map(r=>[r.site_id,r]));
     const eligible = new Set(Object.keys(data.map_overview_evidence).map(canonical));
     for(const r of [...data.ca_tx_facility_month_evidence,...data.additional_states_facility_month_evidence]){
@@ -58,7 +58,7 @@
     }
     for(const h of annual?.hospitals || []){
       const latest=h.years.at(-1),[name,state,address,zip,county,city]=annual.locations[latest[0]];
-      const id=h.campus || 'annual-'+h.id,s=ensure(id,{name,state,address,zip,county,city});
+      const id=identityReviews.annual_assignments?.[h.id] || (h.campus?canonical(h.campus):'annual-'+h.id),s=ensure(id,{name,state,address,zip,county,city});
       s.records.add(h.id);
       for(const [i,row] of h.years.entries()){
         const [loc,event,basis,direction,date,precision,signals,milestones,urls,note]=row;
@@ -72,7 +72,7 @@
         s.events.push({kind,title:event+(direction?' · '+direction:''),date:date || String(annual.start+i),
           documented,precision:precision || 'Survey year only',note:note || '',
           links:[...new Set([...urls,...milestones.flatMap(m=>m[3])])].filter(urlOK).map(url=>({url,label:new URL(url).hostname.replace(/^www\./,'')})),
-          milestones,record:h.id,origin:'annual',year:annual.start+i});
+          milestones:milestones.map(m=>m.map(value=>Array.isArray(value)?[...value]:value)),record:h.id,origin:'annual',year:annual.start+i});
         if(documented && kind==='closure'){
           for(const [when,title,explanation,sources,group] of milestones){
             if(!(group==='Opening' || (when>date && /^(resumption|reopening)/i.test(title))) || !sources.some(urlOK))continue;
@@ -126,8 +126,24 @@
       s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases,...(s.location?.additional_locations || []).flatMap(p=>[p.matched_name,p.matched_city,p.matched_address,p.matched_zip])].join(' '));
       if(s.location && (!Number.isFinite(s.location.latitude) || !Number.isFinite(s.location.longitude)))s.location=undefined;
     }
-    NICUSourceEvidence.attach(data,annual,sites,canonical);
-    return combine?NICUHospitalIdentity.consolidate(sites):sites;
+    NICUSourceEvidence.attach(data,annual,sites,canonical,identityReviews);
+    for(const [id,profile] of Object.entries(identityReviews.profiles||{})){
+      const s=sites.get(id);if(!s)continue;
+      reference(s,s.location?.source,'Original location reference');reference(s,s.location?.identity_source,'Original hospital / address evidence');
+      s.names.add(s.name);s.aliases.add([s.name,s.address,s.city,s.state,s.zip].join(' '));
+      s.originalLocation||=[s.address,s.city,s.state,s.zip].filter(Boolean).join(', ');
+      for(const field of ['name','state','city','address','zip','location'])if(profile[field])s[field]=profile[field];
+      s.identityNotes=profile.note?[profile.note]:[];s.identityPreferred=true;
+      for(const url of profile.sources||[])reference(s,url,'Reviewed hospital identity');
+      s.search=normal([s.name,s.address,s.city,s.state,s.zip,...s.aliases].join(' '));
+    }
+    if(!combine)return sites;
+    const result=NICUHospitalIdentity.consolidate(sites,identityReviews);
+    for(const h of annual?.hospitals||[]){
+      const target=identityReviews.annual_assignments?.[h.id]||(h.campus?canonical(h.campus):'annual-'+h.id),hospital=result.get(target);
+      if(hospital){result.sourceToHospital.set('annual-'+h.id,hospital.id);result.sourceToHospitals.set('annual-'+h.id,[...new Set([...(result.sourceToHospitals.get('annual-'+h.id)||[]),hospital.id])]);}
+    }
+    return result;
   }
   function filter(sites,state='',query=''){
     const terms=normal(query).trim().split(/\s+/).filter(Boolean);
@@ -145,7 +161,8 @@
   async function read(url){const response=await fetch(url+(release?'?v='+encodeURIComponent(release):''));if(!response.ok)throw Error(url+' · '+response.status);return response.json();}
   async function start(){
     // Do not quietly present a partial inventory if an input fails.
-    const [payload,annual,extraLocations,capacityDetails]=await Promise.all([read('campuses.json'),read('annual.json'),read('inventory-locations.json'),read('capacity-details.json')]);
+    const [payload,annual,extraLocations,capacityDetails,identityReviews]=await Promise.all([read('campuses.json'),read('annual.json'),read('inventory-locations.json'),read('capacity-details.json'),read('hospital-identities.json')]);
+    globalThis.NICUHospitalReviews=identityReviews;
     const data=unpack(payload),sites=prepare(data,annual,extraLocations,capacityDetails);
     globalThis.NICUInventory.sites=sites;
     const states=new Map(Object.entries(data.map_geography.states).map(([key,value])=>[key,value.name]));
@@ -280,7 +297,7 @@
         for(const h of groups.values()){const dates=[...h.dates].sort();history.append(node('p',[h.name,h.address,h.city,h.state,h.zip,h.source,dates.length>1?dates[0]+'–'+dates.at(-1):dates[0]].filter(Boolean).join(' · '),'meta'));}
         history.append(node('p','Reporting addresses retain their source dates; an address change alone does not establish a clinical relocation date.','meta'));detail.append(history);
       }
-      for(const note of s.sourceNotes||[])detail.append(node('p',note,'meta'));
+      if(s.sourceNotes?.length){const identity=node('details');identity.append(node('summary','Hospital identity and source matching'));for(const note of s.sourceNotes){identity.append(node('p',note,'meta'));if(/system-level values|not allocated to either campus/i.test(note))detail.append(node('p',note,'meta'));}detail.append(identity);}
       NICUSourceEvidence.section(detail,s,{node,link});
       if(s.reviews.length){
         const reviews=node('details');reviews.append(node('summary','AHA survey opening and closure reviews ('+s.reviews.length+')'));

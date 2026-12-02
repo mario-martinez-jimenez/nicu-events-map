@@ -23,3 +23,10 @@ Hospital/source consolidation, 2 December 2026: 3,439 source listings are displa
 
 
 Duplicate display correction: 2,589 mapped hospital locations; 214 additional duplicate profiles consolidated through equivalent street addresses. Within profiles, 4,974 repeated observation copies are combined, preserving all original source observations, references, hospital-years, bed definitions and conflicting values. National/regional overview is plain; streets appear at zoom 12 and closer, then disappear when zooming back out.
+
+
+## Full-map hospital identity audit — 2 December 2026
+
+The map now has 2,314 hospital locations from the same 3,439 source listings. The audit records 445 reviewed identity decisions, including renamed hospitals, alternative addresses, source name/address conflicts, and replacement campuses. All source-specific bed counts, care levels, historical changes, references and qualifications remain in the profiles. A system-wide reporting record attaches to the actual hospitals it covers, with its unallocated scope stated explicitly, and does not create an administrative-office point.
+
+The final duplicate scan checks all profiles; the remaining 82 similarity pairs are reviewed separate hospitals or reporting scope, with zero unreviewed candidates under these rules. `hospital-identities.json` contains the decisions and source-specific assignments. `hospital-duplicate-check.json` contains the final sweep, and `hospital-source-crosswalk.csv` traces the original source profiles to their hospital locations. `hospital-identity-audit.json` confirms retention of all 56,083 source observations, 37,968 distinct hospital-years and 871 AHA survey reviews. Different hospitals that share a health system remain separate. The national/regional map remains plain, with streets appearing at local zoom.

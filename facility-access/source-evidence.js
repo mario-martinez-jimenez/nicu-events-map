@@ -1,7 +1,7 @@
 'use strict';
 globalThis.NICUSourceEvidence=(()=>{
   const present=v=>v!==undefined && v!==null && v!=='';
-  function attach(data,annual,sites,canonical){
+  function attach(data,annual,sites,canonical,identityReviews={}){
     const sources=new Map((data.sources||[]).map(r=>[r.source_id,r.source_url]));
     function add(id,r,source,start,end,measure,value,definition='',basis='',urls=[]){
       const s=sites.get(canonical(id));if(!s||!present(value))return;
@@ -48,7 +48,7 @@ globalThis.NICUSourceEvidence=(()=>{
       add(r.candidate_site_id,r,'California hospital financial report',r.report_period_end,'','Beds',r.licensed_neonatal_beds_period_end,'Licensed neonatal beds at period end',r.link_status,[sources.get(r.source_id)]);
     }
     for(const hospital of annual?.hospitals||[]){
-      const s=sites.get(hospital.campus||'annual-'+hospital.id);if(!s)continue;
+      const s=sites.get(identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id));if(!s)continue;
       for(const [i,row] of hospital.years.entries()){
         const [loc,event,basis,direction,date,precision,signals,milestones,urls,note,nicu,neo,other,ahaBasis,audit]=row;
         const [name,state,address,zip,county,city]=annual.locations[loc];

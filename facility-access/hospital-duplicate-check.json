@@ -1,0 +1,1779 @@
+{
+  "reviewed_on": "2026-12-02",
+  "hospital_profiles_scanned": 2314,
+  "source_records_retained": 3439,
+  "review_decisions": 445,
+  "candidate_pairs_checked": 82,
+  "unreviewed_candidate_pairs": 0,
+  "candidates": [
+    {
+      "hospital_ids": [
+        "SITE_1106f014e5829fc8",
+        "SITE_561fc88c1df2c391"
+      ],
+      "names": [
+        "Baptist Medical Center East",
+        "Baptist Medical Center South"
+      ],
+      "addresses": [
+        "400 Taylor Rd",
+        "2105 E South Blvd"
+      ],
+      "states": [
+        "AL",
+        "AL"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 11032
+    },
+    {
+      "hospital_ids": [
+        "annual-point-1301",
+        "annual-point-1304"
+      ],
+      "names": [
+        "UAB St. Vincent's East",
+        "UAB St. Vincent's Birmingham"
+      ],
+      "addresses": [
+        "50 Medical Park East Drive",
+        "810 St Vincent's Drive"
+      ],
+      "states": [
+        "AL",
+        "AL"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 14967
+    },
+    {
+      "hospital_ids": [
+        "SITE_5aabbbd6585266cc",
+        "SITE_79b0b99184fbf57a"
+      ],
+      "names": [
+        "Baptist Health Fort Smith",
+        "Mercy Hospital Fort Smith"
+      ],
+      "addresses": [
+        "1001 Towson Ave",
+        "7301 Rogers Ave"
+      ],
+      "states": [
+        "AR",
+        "AR"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 6711
+    },
+    {
+      "hospital_ids": [
+        "SITE_ca7d79ef8ae1258b",
+        "SITE_eafa46b013d6d3d7"
+      ],
+      "names": [
+        "Honor Health Scottsdale - Osborn",
+        "Honor Health Scottsdale - Shea"
+      ],
+      "addresses": [
+        "7400 E. Osborn Rd.",
+        "9003 E Shea Blvd"
+      ],
+      "states": [
+        "AZ",
+        "AZ"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 10859
+    },
+    {
+      "hospital_ids": [
+        "SITE_c60adfd2b36d4661",
+        "annual-point-1480"
+      ],
+      "names": [
+        "Yavapai Regional Medical Center",
+        "Yavapai Regional  Medical Center - East"
+      ],
+      "addresses": [
+        "1003 Willow Creek Road",
+        "7700 East Florentine Road"
+      ],
+      "states": [
+        "AZ",
+        "AZ"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 14220
+    },
+    {
+      "hospital_ids": [
+        "SITE_932910a056841cb2",
+        "SITE_c48b411d779f554d"
+      ],
+      "names": [
+        "Alta Bates Medical Center",
+        "Alta Bates Summit Medical Center"
+      ],
+      "addresses": [
+        "2450 Ashby Ave.",
+        "350 Hawthorne Ave"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "alta bates summit medical center"
+      ],
+      "distance_metres": 3867
+    },
+    {
+      "hospital_ids": [
+        "SITE_11c04eb673d30f6a",
+        "SITE_b3dba4a910f0557d"
+      ],
+      "names": [
+        "Anaheim Regional Medical Center",
+        "Kaiser Anaheim Medical Center"
+      ],
+      "addresses": [
+        "1111 W. La Palma Ave.",
+        "3440 E La Palma Ave"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "anaheim medical center"
+      ],
+      "distance_metres": 8325
+    },
+    {
+      "hospital_ids": [
+        "SITE_67baee552492a454",
+        "SITE_d36e2f4c6c04f964"
+      ],
+      "names": [
+        "Children’s Hospital of Los Angeles",
+        "LOS ANGELES GENERAL MEDICAL CENTER"
+      ],
+      "addresses": [
+        "4650 Sunset Blvd",
+        "2051 MARENGO STREET, ROOM C2K100"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 8886
+    },
+    {
+      "hospital_ids": [
+        "SITE_d04a14a86a35d940",
+        "SITE_ea4e4018668f817d"
+      ],
+      "names": [
+        "Emanate Health Queen of the Valley Hospital (Citrus Valley Health Partners)",
+        "Queen of the Valley Medical Center"
+      ],
+      "addresses": [
+        "1115 S. Sunset Ave.",
+        "1000 Trancas St."
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "providence queen of the valley medical center"
+      ],
+      "distance_metres": 614053
+    },
+    {
+      "hospital_ids": [
+        "SITE_ea4e4018668f817d",
+        "annual-b42d05aafe37a2ee"
+      ],
+      "names": [
+        "Emanate Health Queen of the Valley Hospital (Citrus Valley Health Partners)",
+        "Emanate Health Inter-Community Hospital"
+      ],
+      "addresses": [
+        "1115 S. Sunset Ave.",
+        "210 West San Bernadino Road"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "citrus valley medical center"
+      ],
+      "distance_metres": 5838
+    },
+    {
+      "hospital_ids": [
+        "SITE_11d9c14b91f32c8b",
+        "SITE_d715503c338aaef7"
+      ],
+      "names": [
+        "Good Samaritan San Jose",
+        "PIH Health Good Samaritan Hospital"
+      ],
+      "addresses": [
+        "2425 Samaritan Dr.",
+        "1225 Wilshire Blvd."
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "good samaritan hospital"
+      ],
+      "distance_metres": 487002
+    },
+    {
+      "hospital_ids": [
+        "SITE_cd8670a3233da88d",
+        "SITE_d512d09b413d8578"
+      ],
+      "names": [
+        "Harbor-UCLA Medical Center",
+        "Harbor-UCLA-CHOC"
+      ],
+      "addresses": [
+        "1000 W Carson St",
+        "1124 W. Carson St., RB-1"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 313
+    },
+    {
+      "hospital_ids": [
+        "SITE_48804dd94563a2df",
+        "SITE_9f7de7b046ef90f1"
+      ],
+      "names": [
+        "JOHN MUIR MEDICAL CENTER-WALNUT CREEK CAMPUS",
+        "Kaiser Permanente Medical Center - Walnut Creek"
+      ],
+      "addresses": [
+        "1601 YGNACIO VALLEY ROAD",
+        "1425 S. Main St."
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "walnut creek medical center"
+      ],
+      "distance_metres": 2816
+    },
+    {
+      "hospital_ids": [
+        "SITE_631b4cbb402b250f",
+        "SITE_a47a5322380dc4ec"
+      ],
+      "names": [
+        "Kaiser Permanente LAMC",
+        "Kaiser Permanente Medical Center - West L.A."
+      ],
+      "addresses": [
+        "4867 Sunset. Blvd",
+        "6041 Cadillac Ave."
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "kaiser foundation hospital"
+      ],
+      "distance_metres": 9952
+    },
+    {
+      "hospital_ids": [
+        "SITE_b72ce0ccd8628e6e",
+        "SITE_bac3a4adc1478bbe"
+      ],
+      "names": [
+        "KAISER FND HOSP - SAN DIEGO",
+        "Kaiser San Diego Medical Center"
+      ],
+      "addresses": [
+        "4647 ZION AVENUE",
+        "9455 Clairemont Mesa Blvd"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 5069
+    },
+    {
+      "hospital_ids": [
+        "SITE_a0fb1e1915ebc34a",
+        "annual-point-400"
+      ],
+      "names": [
+        "Kaiser San Leandro Medical Center",
+        "San Leandro Hospital"
+      ],
+      "addresses": [
+        "2500 Merced Street",
+        "13855 East 14th Street"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 1974
+    },
+    {
+      "hospital_ids": [
+        "SITE_83fb978a650de463",
+        "SITE_b61fc31ebd79cdb9"
+      ],
+      "names": [
+        "Kaiser Permanente Medical Center - Santa Clara",
+        "Santa Clara Valley Medical Center"
+      ],
+      "addresses": [
+        "700 Lawrence Expressway",
+        "751 S. Bascom Ave."
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 6330
+    },
+    {
+      "hospital_ids": [
+        "SITE_3042de1669cd9f2a",
+        "SITE_bac3a4adc1478bbe"
+      ],
+      "names": [
+        "Kaiser San Diego Medical Center",
+        "Naval Medical Center San Diego"
+      ],
+      "addresses": [
+        "9455 Clairemont Mesa Blvd",
+        "34800 Bob Wilson Dr."
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 11528
+    },
+    {
+      "hospital_ids": [
+        "SITE_1159a63c31c7287c",
+        "SITE_7864c034f808941c"
+      ],
+      "names": [
+        "Kaiser San Francisco Medical Center",
+        "Zuckerberg San Francisco General Hospital"
+      ],
+      "addresses": [
+        "2425 Geary Blvd",
+        "1001 Potrero Ave"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 4495
+    },
+    {
+      "hospital_ids": [
+        "SITE_37e9c14180e10d9f",
+        "SITE_86c14df3cacf5313"
+      ],
+      "names": [
+        "MIller Children's and Women's Hospital Long Beach",
+        "COMMUNITY HOSPITAL OF LONG BEACH"
+      ],
+      "addresses": [
+        "2801 Atlantic Ave.",
+        "1720 TERMINO AVENUE"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 4491
+    },
+    {
+      "hospital_ids": [
+        "SITE_82a1b8f42dda57ee",
+        "SITE_d617222b9b8ffcda"
+      ],
+      "names": [
+        "Santa Rosa Memorial Hospital",
+        "Sutter Regional Medical Center Santa Rosa"
+      ],
+      "addresses": [
+        "1165 Montgomery Dr.",
+        "30 Mark West Springs Rd"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 7265
+    },
+    {
+      "hospital_ids": [
+        "SITE_06252159a183e7e3",
+        "SITE_869833d33e55305f"
+      ],
+      "names": [
+        "UC San Diego Jacobs Medical Center",
+        "UC San Diego Medical Center (Hillcrest)"
+      ],
+      "addresses": [
+        "9300 Campus Point Dr.",
+        "200 W Arbor Dr"
+      ],
+      "states": [
+        "CA",
+        "CA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "uc san diego jacobs medical center"
+      ],
+      "distance_metres": 14826
+    },
+    {
+      "hospital_ids": [
+        "SITE_bc2642bda3c2a83a",
+        "SITE_d49389d9f163255a"
+      ],
+      "names": [
+        "Centura Health Penrose St. Francis",
+        "Centura Penrose St. Francis Medical Center"
+      ],
+      "addresses": [
+        "6001 E Woodman Rd",
+        "2222 N Nevada Ave"
+      ],
+      "states": [
+        "CO",
+        "CO"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 11560
+    },
+    {
+      "hospital_ids": [
+        "SITE_52f0a0a53de3312c",
+        "SITE_72b8e17e689228b1"
+      ],
+      "names": [
+        "UC Health Memorial Hospital",
+        "UC Health Memorial Hospital North"
+      ],
+      "addresses": [
+        "1400 E. Boulder St.",
+        "4050 Briargate Parkway"
+      ],
+      "states": [
+        "CO",
+        "CO"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 14683
+    },
+    {
+      "hospital_ids": [
+        "SITE_2481e00a6f28bdd8",
+        "SITE_67ce56881d16f1d2"
+      ],
+      "names": [
+        "George Washington University Hospital",
+        "Georgetown University Hospital"
+      ],
+      "addresses": [
+        "900 23rd St NW",
+        "3800 Reservoir Road Northwest"
+      ],
+      "states": [
+        "DC",
+        "DC"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 2437
+    },
+    {
+      "hospital_ids": [
+        "SITE_a66b0f1ce94a0387",
+        "annual-point-474"
+      ],
+      "names": [
+        "Ascension St. Vincent's Southside Hospital",
+        "Ascension St. Vincent's Riverside"
+      ],
+      "addresses": [
+        "4201 Belfort Rd.",
+        "1 Shircliff Way"
+      ],
+      "states": [
+        "FL",
+        "FL"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 12012
+    },
+    {
+      "hospital_ids": [
+        "SITE_4a498caf8f6a6ba1",
+        "annual-e956faf1d2d07b44"
+      ],
+      "names": [
+        "Gulf Coast Regional Medical Center",
+        "Gulf Coast Medical Center"
+      ],
+      "addresses": [
+        "449 W. 23rd St.",
+        "13681 Doctor's Way"
+      ],
+      "states": [
+        "FL",
+        "FL"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "gulf coast medical center"
+      ],
+      "distance_metres": 553284
+    },
+    {
+      "hospital_ids": [
+        "SITE_47c4c7d879de20b9",
+        "annual-point-748"
+      ],
+      "names": [
+        "Winter Haven Women's Hospital",
+        "Winter Haven Hospital"
+      ],
+      "addresses": [
+        "101 Ave O SE",
+        "200 Avenue F NE"
+      ],
+      "states": [
+        "FL",
+        "FL"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 2170
+    },
+    {
+      "hospital_ids": [
+        "SITE_47487fc901fc5361",
+        "SITE_6cf326046007cd71"
+      ],
+      "names": [
+        "Arthur M. Blank Children's Hospital",
+        "Children's Healthcare Atlanta - Scottish"
+      ],
+      "addresses": [
+        "2220 N Druid Hills Rd NE",
+        "1001 Johnson Ferry Rd. NE"
+      ],
+      "states": [
+        "GA",
+        "GA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "childrens healthcare of atlanta"
+      ],
+      "distance_metres": 7764
+    },
+    {
+      "hospital_ids": [
+        "SITE_764a2db8c40d104d",
+        "SITE_db29b0d14522180b"
+      ],
+      "names": [
+        "UnityPoint – St. Luke’s Sioux City",
+        "UnityPoint Health-St Luke's Hospital"
+      ],
+      "addresses": [
+        "2720 Stone Park Blvd",
+        "1026 A Ave NE"
+      ],
+      "states": [
+        "IA",
+        "IA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "unitypoint health st lukes"
+      ],
+      "distance_metres": 395076
+    },
+    {
+      "hospital_ids": [
+        "SITE_84a5171d37038243",
+        "annual-point-2676"
+      ],
+      "names": [
+        "Community Hospital East",
+        "Community Hospital South"
+      ],
+      "addresses": [
+        "1500 North Ritter Avenue",
+        "1402 East County Line Road South"
+      ],
+      "states": [
+        "IN",
+        "IN"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 17435
+    },
+    {
+      "hospital_ids": [
+        "SITE_a01928620d6a150a",
+        "annual-point-2676"
+      ],
+      "names": [
+        "Community Hospital North",
+        "Community Hospital South"
+      ],
+      "addresses": [
+        "7150 Clearvista Dr.",
+        "1402 East County Line Road South"
+      ],
+      "states": [
+        "IN",
+        "IN"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 30391
+    },
+    {
+      "hospital_ids": [
+        "SITE_e9618fb94fab8f86",
+        "annual-point-2932"
+      ],
+      "names": [
+        "Overland Park Regional Medical Center",
+        "AdventHealth South Overland Park"
+      ],
+      "addresses": [
+        "10500 Quivira Rd,",
+        "7820 West 165th Street"
+      ],
+      "states": [
+        "KS",
+        "KS"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 12350
+    },
+    {
+      "hospital_ids": [
+        "SITE_41ec00fe2f91c5d4",
+        "annual-point-3090"
+      ],
+      "names": [
+        "Norton Women’s & Children’s Hospital",
+        "Norton Hospital"
+      ],
+      "addresses": [
+        "4001 DUTCHMANS LANE",
+        "200 East Chestnut Street"
+      ],
+      "states": [
+        "KY",
+        "KY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "norton hospital"
+      ],
+      "distance_metres": 10356
+    },
+    {
+      "hospital_ids": [
+        "SITE_4d4032eb657e155a",
+        "SITE_d2220c9f85ea4d7c"
+      ],
+      "names": [
+        "Baton Rouge General",
+        "Baton Rouge General Medical Center"
+      ],
+      "addresses": [
+        "8585 Picardy Avenue",
+        "3600 Florida Blvd"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "baton rouge general medical center"
+      ],
+      "distance_metres": 8354
+    },
+    {
+      "hospital_ids": [
+        "SITE_67f5968225b93e41",
+        "SITE_d2220c9f85ea4d7c"
+      ],
+      "names": [
+        "Baton Rouge General",
+        "Ochsner Medical Center - Baton Rouge"
+      ],
+      "addresses": [
+        "8585 Picardy Avenue",
+        "17000 Medical Center Dr,"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 10533
+    },
+    {
+      "hospital_ids": [
+        "SITE_4d4032eb657e155a",
+        "SITE_67f5968225b93e41"
+      ],
+      "names": [
+        "Baton Rouge General Medical Center",
+        "Ochsner Medical Center - Baton Rouge"
+      ],
+      "addresses": [
+        "3600 Florida Blvd",
+        "17000 Medical Center Dr,"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 14621
+    },
+    {
+      "hospital_ids": [
+        "SITE_432dfbdbdd9d4ae6",
+        "SITE_507b2c99d9bf90ac"
+      ],
+      "names": [
+        "Lake Charles Memorial Hospital",
+        "Lake Charles Memorial Hospital for Women"
+      ],
+      "addresses": [
+        "1701 Oak Park Blvd",
+        "1900 W Gauthier Rd"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 8540
+    },
+    {
+      "hospital_ids": [
+        "SITE_e762933e7a22a035",
+        "SITE_ffb721104a0dd724"
+      ],
+      "names": [
+        "Our Lady of Lourdes",
+        "Women's & Children's Hospital (Our Lady of Lourdes)"
+      ],
+      "addresses": [
+        "4801 Ambassador Caffery Pkwy",
+        "4600 Ambassador Caffery Pkwy"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 968
+    },
+    {
+      "hospital_ids": [
+        "SITE_83c4eb1c1bdc7394",
+        "annual-point-3249"
+      ],
+      "names": [
+        "Our Lady of the Lake Children's Hospital",
+        "Our Lady of the Lake Regional Medical Center"
+      ],
+      "addresses": [
+        "8300 Constantin Blvd",
+        "5000 Hennessy Boulevard"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 3556
+    },
+    {
+      "hospital_ids": [
+        "SITE_3b157d9e5986c498",
+        "annual-point-3238"
+      ],
+      "names": [
+        "Slidell Memorial Hospital",
+        "Slidell Memorial Hospital East"
+      ],
+      "addresses": [
+        "1001 Gause Blvd,",
+        "100 Medical Center Drive"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 2623
+    },
+    {
+      "hospital_ids": [
+        "SITE_b64c50ac9038e08d",
+        "annual-point-2406"
+      ],
+      "names": [
+        "Willis Knighton",
+        "Willis Knighton North"
+      ],
+      "addresses": [
+        "2510 Bert Kouns Industrial Loop",
+        "2600 Greenwood Road"
+      ],
+      "states": [
+        "LA",
+        "LA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 8984
+    },
+    {
+      "hospital_ids": [
+        "SITE_144624d60a2bc32a",
+        "SITE_b1984093974869e4"
+      ],
+      "names": [
+        "Johns Hopkins Bayview Medical Center",
+        "Johns Hopkins Hospital"
+      ],
+      "addresses": [
+        "4940 Eastern Ave",
+        "1800 Orleans St,"
+      ],
+      "states": [
+        "MD",
+        "MD"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 4088
+    },
+    {
+      "hospital_ids": [
+        "SITE_1ec8f9b70fe13d67",
+        "annual-point-3487"
+      ],
+      "names": [
+        "CHI Health Lakeside",
+        "CHI Health Immanuel"
+      ],
+      "addresses": [
+        "16901 Lakeside Hills Ct",
+        "6901 North 72nd Street"
+      ],
+      "states": [
+        "NE",
+        "NE"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "chi health lakeside"
+      ],
+      "distance_metres": 16348
+    },
+    {
+      "hospital_ids": [
+        "SITE_2e2a1cd3dd6445bb",
+        "annual-point-4628"
+      ],
+      "names": [
+        "Montefiore Medical Center/Weiler Hospital",
+        "Montefiore Medical Center"
+      ],
+      "addresses": [
+        "1825 Eastchester Rd",
+        "111 East 210th Street"
+      ],
+      "states": [
+        "NY",
+        "NY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "montefiore medical center"
+      ],
+      "distance_metres": 4406
+    },
+    {
+      "hospital_ids": [
+        "SITE_1b0d10283b97edda",
+        "SITE_1e8c4fccc2bbd1e2"
+      ],
+      "names": [
+        "New York Presbyterian / Columbia University Medical Center",
+        "New York Presbyterian Hospital - Allen Hospital"
+      ],
+      "addresses": [
+        "622 W 168th St",
+        "5141 Broadway"
+      ],
+      "states": [
+        "NY",
+        "NY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 4271
+    },
+    {
+      "hospital_ids": [
+        "SITE_bb62b3d30ba445de",
+        "annual-point-4663"
+      ],
+      "names": [
+        "Mount Sinai West",
+        "Mount Sinai Morningside"
+      ],
+      "addresses": [
+        "1000 10th Ave",
+        "1111 Amsterdam Avenue"
+      ],
+      "states": [
+        "NY",
+        "NY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "mount sinai west"
+      ],
+      "distance_metres": 4458
+    },
+    {
+      "hospital_ids": [
+        "SITE_0461abfb752fdcab",
+        "SITE_1b0d10283b97edda"
+      ],
+      "names": [
+        "New York Presbyterian Hospital - Allen Hospital",
+        "New York Presbyterian/Lower Manhattan Hospital"
+      ],
+      "addresses": [
+        "5141 Broadway",
+        "170 William St., 6th Floor"
+      ],
+      "states": [
+        "NY",
+        "NY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 19694
+    },
+    {
+      "hospital_ids": [
+        "SITE_1b0d10283b97edda",
+        "SITE_e772fe6261e0af5f"
+      ],
+      "names": [
+        "New York Presbyterian Hospital - Allen Hospital",
+        "New York-Presbyterian Westchester"
+      ],
+      "addresses": [
+        "5141 Broadway",
+        "55 PALMER AVENUE"
+      ],
+      "states": [
+        "NY",
+        "NY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 9993
+    },
+    {
+      "hospital_ids": [
+        "SITE_92d1d4285f2ebcef",
+        "annual-point-4494"
+      ],
+      "names": [
+        "United Health Services Hospital - Wilson Memorial Regional Medical Center",
+        "United Health Services Hospitals-Binghamton"
+      ],
+      "addresses": [
+        "33-57 Harrison St.",
+        "10-42 Mitchell Avenue"
+      ],
+      "states": [
+        "NY",
+        "NY"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 4779
+    },
+    {
+      "hospital_ids": [
+        "SITE_4569b50aab6e1efb",
+        "SITE_770d1736131732bb"
+      ],
+      "names": [
+        "Akron Children's Hospital",
+        "Akron General Medical Center"
+      ],
+      "addresses": [
+        "1 Perkins Square",
+        "1 Akron General Ave"
+      ],
+      "states": [
+        "OH",
+        "OH"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 553
+    },
+    {
+      "hospital_ids": [
+        "SITE_23b67d3bf2f06f46",
+        "SITE_d678e9481e506b7e"
+      ],
+      "names": [
+        "Akron Children's Hospital at Mercy Health St. Elizabeth Boardman hospital",
+        "Mercy Health St. Elizabeth Boardman Hospital"
+      ],
+      "addresses": [
+        "1044 Belmont Ave., Box 1790",
+        "8401 Market St"
+      ],
+      "states": [
+        "OH",
+        "OH"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 13349
+    },
+    {
+      "hospital_ids": [
+        "SITE_2d076dabbedba4ba",
+        "annual-582cc6c77b3f6aa2"
+      ],
+      "names": [
+        "Good Samaritan Hospital",
+        "Good Samaritan Hospital"
+      ],
+      "addresses": [
+        "375 Dixmyth Ave",
+        "2222 Philadelphia Drive"
+      ],
+      "states": [
+        "OH",
+        "OH"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "good samaritan hospital"
+      ],
+      "distance_metres": 75691
+    },
+    {
+      "hospital_ids": [
+        "SITE_d9d7532ff7076730",
+        "annual-602c06f470758527"
+      ],
+      "names": [
+        "Saint Francis Hospital",
+        "Saint Francis Hospital South"
+      ],
+      "addresses": [
+        "6161 S. Yale Ave.",
+        "10501 East 91st Street"
+      ],
+      "states": [
+        "OK",
+        "OK"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 5650
+    },
+    {
+      "hospital_ids": [
+        "SITE_c56187c87c163341",
+        "annual-point-4144"
+      ],
+      "names": [
+        "Prisma Health Baptist Hospital",
+        "Prisma Health Baptist Parkridge Hospital"
+      ],
+      "addresses": [
+        "Taylor at Marion St.",
+        "400 Palmetto Health Parkway"
+      ],
+      "states": [
+        "SC",
+        "SC"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 16856
+    },
+    {
+      "hospital_ids": [
+        "SITE_017600e4daa6a213",
+        "annual-719e6f88f903cdc4"
+      ],
+      "names": [
+        "Ascension Saint Thomas Midtown",
+        "Ascension Saint Thomas Hospital West"
+      ],
+      "addresses": [
+        "2000 Church St.",
+        "4220 Harding Pike"
+      ],
+      "states": [
+        "TN",
+        "TN"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 7652
+    },
+    {
+      "hospital_ids": [
+        "SITE_54e34569f4fd56c3",
+        "annual-point-5535"
+      ],
+      "names": [
+        "Christus Spohn Hospital Corpus Christi - South",
+        "CHRISTUS Spohn Hospital Corpus Christi Memorial"
+      ],
+      "addresses": [
+        "5950 Saratoga Blvd",
+        "2606 Hospital Boulevard"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 11320
+    },
+    {
+      "hospital_ids": [
+        "SITE_54e34569f4fd56c3",
+        "annual-point-5536"
+      ],
+      "names": [
+        "Christus Spohn Hospital Corpus Christi - South",
+        "CHRISTUS Spohn Hospital Corpus Christi Shoreline"
+      ],
+      "addresses": [
+        "5950 Saratoga Blvd",
+        "600 Elizabeth Street"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 10592
+    },
+    {
+      "hospital_ids": [
+        "annual-point-5587",
+        "identity-detar-north"
+      ],
+      "names": [
+        "DeTar Hospital North",
+        "DeTar Hospital Navarro"
+      ],
+      "addresses": [
+        "101 MEDICAL DRIVE",
+        "506 EAST SAN ANTONIO STREET"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "detar healthcare system"
+      ],
+      "distance_metres": 5549
+    },
+    {
+      "hospital_ids": [
+        "SITE_27692ed57f010912",
+        "annual-point-5586"
+      ],
+      "names": [
+        "Dell Children's Medical Center of Central Texas",
+        "Dell Seton Medical Center at the University of Texas"
+      ],
+      "addresses": [
+        "4900 Mueller Blvd.",
+        "1500 Red River Street"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 3932
+    },
+    {
+      "hospital_ids": [
+        "SITE_71c0cbb58f6bbf6e",
+        "annual-point-6198"
+      ],
+      "names": [
+        "El Paso Children’s Hospital",
+        "University Medical Center of El Paso"
+      ],
+      "addresses": [
+        "4845 Alameda Ave.",
+        "4815 Alameda Avenue"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 148
+    },
+    {
+      "hospital_ids": [
+        "SITE_eb0b3b224e24df98",
+        "annual-323a700a5171d5f7"
+      ],
+      "names": [
+        "HCA Houston Healthcare Northwest",
+        "HCA Houston Healthcare Cypress"
+      ],
+      "addresses": [
+        "710 Cypress Creek Pkwy",
+        ""
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 18707
+    },
+    {
+      "hospital_ids": [
+        "SITE_eb0b3b224e24df98",
+        "annual-point-5652"
+      ],
+      "names": [
+        "HCA Houston Healthcare Northwest",
+        "HCA Houston Healthcare Medical Center"
+      ],
+      "addresses": [
+        "710 Cypress Creek Pkwy",
+        "1313 Hermann Drive"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 33548
+    },
+    {
+      "hospital_ids": [
+        "SITE_c6f56dd8a184e231",
+        "annual-a0b60121dc69ccb2"
+      ],
+      "names": [
+        "Hendrick Medical Center",
+        "HENDRICK MEDICAL CENTER SOUTH"
+      ],
+      "addresses": [
+        "1900 Pine St.",
+        ""
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 14559
+    },
+    {
+      "hospital_ids": [
+        "SITE_2d74468033abf941",
+        "SITE_63af40d4580e4267"
+      ],
+      "names": [
+        "Houston Methodist Hospital",
+        "Houston Methodist West Hospital"
+      ],
+      "addresses": [
+        "6565 Fannin St",
+        "18500 Katy Fwy"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 30087
+    },
+    {
+      "hospital_ids": [
+        "SITE_1acc982835a02f49",
+        "SITE_79bd5e8e51b2d7f0"
+      ],
+      "names": [
+        "Baylor Scott & White Medical Center – Temple (McLane NICU)",
+        "McLane Children’s Hospital at Baylor Scott & White Medical Center"
+      ],
+      "addresses": [
+        "2401 S 31ST ST",
+        "1901 SW H K Dodgen Loop,"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "mclane childrens hospital at baylor scott and white medical center"
+      ],
+      "distance_metres": 1267
+    },
+    {
+      "hospital_ids": [
+        "SITE_56bfc3e938f7ec4f",
+        "SITE_74fe59cf4bf9b12b"
+      ],
+      "names": [
+        "Memorial Hermann Southeast Hospital",
+        "Memorial Hermann Southwest Hospital"
+      ],
+      "addresses": [
+        "11800 Astoria Blvd.",
+        "7600 Beechnut St"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 32022
+    },
+    {
+      "hospital_ids": [
+        "SITE_c01f5195cec5b233",
+        "SITE_cea6d2453df8f7b3"
+      ],
+      "names": [
+        "Memorial Hermann Sugar Land Hospital",
+        "Methodist Sugar Land Hospital"
+      ],
+      "addresses": [
+        "17500 West Grand Pkwy. South",
+        "16655 Southwest Freeway"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 5265
+    },
+    {
+      "hospital_ids": [
+        "SITE_4240af4e69aea4f4",
+        "SITE_e32b2b2d2c73c61d"
+      ],
+      "names": [
+        "North East Baptist Hospital, San Antonio, TX",
+        "St. Luke's Baptist in San Antonio"
+      ],
+      "addresses": [
+        "8811 Village Dr.",
+        "7930 Floyd Curl Dr."
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 14135
+    },
+    {
+      "hospital_ids": [
+        "SITE_5cd5fb5b51560f6d",
+        "annual-91df0086b56e2dd7"
+      ],
+      "names": [
+        "Texas Health Harris Methodist Hospital Fort Worth",
+        "Texas Health Harris Methodist Hospital Alliance"
+      ],
+      "addresses": [
+        "1301 Pennsylvania Ave.",
+        "10864 Texas Health Trail"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 21883
+    },
+    {
+      "hospital_ids": [
+        "SITE_3e3b99de7e8f3430",
+        "annual-point-7383"
+      ],
+      "names": [
+        "VCU Health System (Children's Hospital of Richmond)",
+        "Children's Hospital of Richmond at VCU"
+      ],
+      "addresses": [
+        "1250 EAST MARSHALL STREET",
+        "2924 Brook Road"
+      ],
+      "states": [
+        "VA",
+        "VA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "childrens hospital of richmond at vcu"
+      ],
+      "distance_metres": 3817
+    },
+    {
+      "hospital_ids": [
+        "annual-point-6564",
+        "identity-sentara-virginia-beach-general"
+      ],
+      "names": [
+        "Sentara Princess Anne Hospital",
+        "Sentara Virginia Beach General Hospital"
+      ],
+      "addresses": [
+        "2025 GLENN MITCHELL DRIVE",
+        "1060 FIRST COLONIAL ROAD"
+      ],
+      "states": [
+        "VA",
+        "VA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "sentara virginia beach general hospital to sentara princess anne hospital"
+      ],
+      "distance_metres": 11801
+    },
+    {
+      "hospital_ids": [
+        "SITE_5e029685c8569132",
+        "annual-point-8057"
+      ],
+      "names": [
+        "Children's Hospital of Wisconsin - Medical College of Wisconsin",
+        "Froedtert and the Medical College of Wisconsin Froedtert Hospital"
+      ],
+      "addresses": [
+        "9000 W. Wisconsin Ave., Ste. C410, CCC",
+        "9200 West Wisconsin Avenue"
+      ],
+      "states": [
+        "WI",
+        "WI"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 184
+    },
+    {
+      "hospital_ids": [
+        "SITE_e5c3fad481bf26af",
+        "annual-point-7467"
+      ],
+      "names": [
+        "Froedtert Pleasant Prairie Hospital",
+        "Froedtert South – Kenosha Hospital"
+      ],
+      "addresses": [
+        "9555 76th St",
+        "6308 EIGHTH AVE"
+      ],
+      "states": [
+        "WI",
+        "WI"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "froedtert pleasant prairie hospital"
+      ],
+      "distance_metres": 8694
+    },
+    {
+      "hospital_ids": [
+        "SITE_0215d694206556c9",
+        "annual-point-6740"
+      ],
+      "names": [
+        "Women & Childrens Hospital at Charleston Area Medical Center",
+        "Charleston Area Medical Center"
+      ],
+      "addresses": [
+        "800 Pennsylvania Ave.",
+        "501 Morris Street"
+      ],
+      "states": [
+        "WV",
+        "WV"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 1566
+    },
+    {
+      "hospital_ids": [
+        "annual-5ffa8d65fcc4887b",
+        "annual-6d33f9229821d78c"
+      ],
+      "names": [
+        "Del Sol Medical Center, a Campus of LPDS Healthcare",
+        "Las Palmas Medical Center, a Campus of LPDS Healthcare"
+      ],
+      "addresses": [
+        "",
+        ""
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 13470
+    },
+    {
+      "hospital_ids": [
+        "annual-f332223173b02b52",
+        "annual-point-5419"
+      ],
+      "names": [
+        "Ascension Seton Northwest",
+        "Ascension Seton Southwest"
+      ],
+      "addresses": [
+        "11113 Research Boulevard",
+        "7900 F M 1826, Building 1"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 31452
+    },
+    {
+      "hospital_ids": [
+        "annual-point-6173",
+        "annual-point-6175"
+      ],
+      "names": [
+        "The Hospitals of Providence Sierra Campus - TENET Healthcare",
+        "The Hospitals of Providence Transmountain Campus - TENET Healthcare"
+      ],
+      "addresses": [
+        "1625 Medical Center Drive",
+        "2000 Transmountain Road"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 16211
+    },
+    {
+      "hospital_ids": [
+        "annual-323a700a5171d5f7",
+        "annual-point-5652"
+      ],
+      "names": [
+        "HCA Houston Healthcare Cypress",
+        "HCA Houston Healthcare Medical Center"
+      ],
+      "addresses": [
+        "",
+        "1313 Hermann Drive"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 30812
+    },
+    {
+      "hospital_ids": [
+        "annual-72473b5aede73e55",
+        "annual-bf32490866360189"
+      ],
+      "names": [
+        "UT HEALTH EAST TEXAS TYLER REGIONAL HOSPITAL",
+        "UT Health North Campus Tyler"
+      ],
+      "addresses": [
+        "",
+        "11937 Highway 271"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 13608
+    },
+    {
+      "hospital_ids": [
+        "annual-point-3745",
+        "annual-point-3746"
+      ],
+      "names": [
+        "CHI Health Mercy Corning",
+        "CHI Health Mercy Council Bluffs"
+      ],
+      "addresses": [
+        "603 Rosary Drive",
+        "800 Mercy Drive"
+      ],
+      "states": [
+        "IA",
+        "IA"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [
+        "alegent creighton health mercy hospital",
+        "alegent health mercy hospital"
+      ],
+      "distance_metres": 96475
+    },
+    {
+      "hospital_ids": [
+        "annual-point-5535",
+        "annual-point-5536"
+      ],
+      "names": [
+        "CHRISTUS Spohn Hospital Corpus Christi Memorial",
+        "CHRISTUS Spohn Hospital Corpus Christi Shoreline"
+      ],
+      "addresses": [
+        "2606 Hospital Boulevard",
+        "600 Elizabeth Street"
+      ],
+      "states": [
+        "TX",
+        "TX"
+      ],
+      "classification": "reviewed separate hospitals / reporting scope",
+      "matching_aliases": [],
+      "distance_metres": 2136
+    }
+  ]
+}
