@@ -12384,8 +12384,8 @@
         "1604 Rock Prairie Rd.",
         "700 Scott and White Dr"
       ],
-      "decision": "separate",
-      "basis": "Different hospital/campus or conflicting shared-source alias; retain separate physical hospitals and all original evidence.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/baylor-scott-white-college-station/",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/5502",
@@ -15235,8 +15235,8 @@
         "1060 First Colonial Rd.",
         "2025 GLENN MITCHELL DRIVE"
       ],
-      "decision": "separate",
-      "basis": "Different hospital/campus or conflicting shared-source alias; retain separate physical hospitals and all original evidence.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/sentara-princess-anne-hospital/",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/6558",
@@ -16071,8 +16071,8 @@
         "annual-point-6564",
         "annual-point-6564"
       ],
-      "decision": "separate",
-      "basis": "Directory evidence was attached across different physical campuses; a shared source URL is not sufficient identity evidence.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/sentara-princess-anne-hospital"
       ]
@@ -16341,8 +16341,8 @@
         "SITE_a1c1aaeaaa362a22",
         "SITE_fb547375c34a9d93"
       ],
-      "decision": "separate",
-      "basis": "Different physical hospitals/campuses or a conflicting imported alias. These are not merged by shared owner or a general source name.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/mt-sinai-hospital/",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html"
@@ -16383,8 +16383,8 @@
         "SITE_a1c1aaeaaa362a22",
         "annual-point-4656"
       ],
-      "decision": "separate",
-      "basis": "Different physical hospitals/campuses or a conflicting imported alias. These are not merged by shared owner or a general source name.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/mt-sinai-hospital/",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html"
@@ -16467,8 +16467,8 @@
         "SITE_d30485cf85987d9c",
         "SITE_489b5e7444bcd6a7"
       ],
-      "decision": "separate",
-      "basis": "Different physical hospitals/campuses or a conflicting imported alias. These are not merged by shared owner or a general source name.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/bay-area-medical-center-corpus-christi-medical-center-bay-area/",
         "https://ccmedicalcenter.com/locations/corpus-christi-medical-center-bay-area/"
@@ -16807,8 +16807,8 @@
         "SITE_91a156747774ded8",
         "annual-2c1c537ae7790469"
       ],
-      "decision": "separate",
-      "basis": "Separate named hospitals/campuses; source-owner and broad institution-name overlap do not establish identity.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/nch-healthcare-systems/"
       ]
@@ -16937,8 +16937,8 @@
         "SITE_53e6eac4e79ab62f",
         "SITE_5c551ab350b8493d"
       ],
-      "decision": "separate",
-      "basis": "Separate named hospitals/campuses; source-owner and broad institution-name overlap do not establish identity.",
+      "decision": "source records reassigned",
+      "basis": "This original profile-level comparison was superseded by the source-specific name/address correction. The mixed source records were reassigned individually; the final crosswalk identifies the separate hospitals and preserves their evidence.",
       "sources": [
         "https://nicudata.com/entry/st-lukes-hospital-of-kansas-city-crittenton-childrens-center/"
       ]
