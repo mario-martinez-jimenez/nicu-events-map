@@ -7,7 +7,7 @@
   const urlOK = s => {try{return ['https:','http:'].includes(new URL(s).protocol);}catch{return false;}};
   const levelOK = s => /^(2|3|4|II[A-C]?|III[A-C]?|IV|Intermediate|Community|Regional)$/i.test(String(s||'').trim());
   const category = s => /closure|interruption|admissions suspended|transfer out/i.test(s) ? 'closure' :
-    /capacity|expansion|expanded|replacement unit/i.test(s) ? 'capacity' :
+    /capacity|expansion|expanded|replacement unit|level change|level [iv0-9]+ (?:suspension|designation)|state recognition of level/i.test(s) ? 'capacity' :
     /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
   // These are proposals, unrelated service changes or unreviewed claims, not NICU events.
   const excluded = /announcement|under review|proposed|scheduled|obstetric|hospital reopening|campus opening|announced effective/i;
@@ -17,7 +17,7 @@
       data[name] = rows.map(row => Object.fromEntries(columns.map((key,i) => [key,values[i][row[i]]])));
     return data;
   }
-  function prepare(data,annual,extraLocations={}){
+  function prepare(data,annual,extraLocations={},capacityDetails={}){
     const sites = new Map(), catalogue = data.map_campuses;
     const canonical = id => catalogue[id]?.campus_id || id;
     const directory = new Map(data.facility_directory.map(r=>[r.site_id,r]));
@@ -96,12 +96,19 @@
         if(!reviewed.milestones.some(m=>m[0]===r.date && m[2]===r.statement))reviewed.milestones.push(milestone);
       }else s.events.push({kind,title:r.kind,date:r.date,documented:true,
         precision:/documented by/i.test(r.kind)?'Documented by this date; effective date unresolved':r.date.length===4?'Year precision':r.date.length===7?'Month precision':'Source date',
-        note:r.statement,links,milestones:[],origin:'ledger'});
+        note:r.statement,links,milestones:[],origin:'ledger',sourceSite:r.site_id});
     }
     for(const r of data.hospital_source_links){
       const s=sites.get(canonical(r.site_id));if(s)reference(s,r.url,r.label || r.kind || 'Hospital source');
     }
     for(const [id,s] of sites){
+      for(const event of s.events){
+        if(event.kind!=='capacity')continue;
+        event.capacity=capacityDetails.annual?.[event.record+'|'+event.year] || capacityDetails.ledger?.[[event.sourceSite,event.date,event.title].join('|')] || {
+          beds:event.documented?'Before/after bed counts not reported in the linked event evidence.':'Before/after bed counts are not provided with this public survey signal.',
+          level:event.documented?'A care-level change is not established by the linked event summary.':'A care-level change is not established by this survey signal.'
+        };
+      }
       s.location ||= extraLocations[id];
       if(extraLocations[id]?.reviewed_on){
         const p=extraLocations[id];
@@ -135,8 +142,8 @@
   async function read(url){const response=await fetch(url+(release?'?v='+encodeURIComponent(release):''));if(!response.ok)throw Error(url+' · '+response.status);return response.json();}
   async function start(){
     // Do not quietly present a partial inventory if an input fails.
-    const [payload,annual,extraLocations]=await Promise.all([read('campuses.json'),read('annual.json'),read('inventory-locations.json')]);
-    const data=unpack(payload),sites=prepare(data,annual,extraLocations);
+    const [payload,annual,extraLocations,capacityDetails]=await Promise.all([read('campuses.json'),read('annual.json'),read('inventory-locations.json'),read('capacity-details.json')]);
+    const data=unpack(payload),sites=prepare(data,annual,extraLocations,capacityDetails);
     globalThis.NICUInventory.sites=sites;
     const states=new Map(Object.entries(data.map_geography.states).map(([key,value])=>[key,value.name]));
     const territories={PR:'Puerto Rico',AS:'American Samoa',MP:'Northern Mariana Islands',VI:'U.S. Virgin Islands',GU:'Guam'};
@@ -180,7 +187,7 @@
       else if(state && data.map_geography.states[state])map.fitBounds(L.geoJSON(data.map_geography.states[state].geometry).getBounds(),{animate:false});
       else map.fitBounds(usBounds,{animate:false});
     }
-    function description(s){return s.primary?labels[s.kind]+' · '+s.primary.date+(s.survey?' · survey signal':' · documented'):labels.inventory;}
+    function description(s){return s.primary?labels[s.kind]+' · '+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
     function paint(){
       markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
       for(const s of placements(matches)){
@@ -298,6 +305,15 @@
       for(const e of s.events){
         const box=node('article',undefined,'event');box.style.setProperty('--event-color',colors[e.kind]);
         box.append(node('strong',e.date+' · '+e.title),node('small',e.documented?'Documented source · '+e.precision:'Survey signal only · clinical date unverified'));
+        if(e.kind==='capacity'){
+          const summary=node('section',undefined,'capacity-summary');
+          for(const [label,value] of [['Beds',e.capacity.beds],['Care level',e.capacity.level]]){
+            const line=node('p');line.append(node('strong',label+': '),document.createTextNode(value));summary.append(line);
+          }
+          if(e.capacity.note)summary.append(node('p',e.capacity.note,'meta'));
+          for(const url of e.capacity.sources || [])if(!e.links.some(l=>l.url===url))link(summary,{url,label:'Capacity / level evidence'});
+          box.append(summary);
+        }
         if(e.note)box.append(node('p',e.note));
         if(!e.documented)box.append(node('p','This is an annual survey classification. It does not establish that the clinical event occurred in this year.'));
         for(const r of e.links)link(box,r);
