@@ -3,7 +3,7 @@
   const colors = {inventory:'#a7cdb5',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
   const labels = {inventory:'No recorded event',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
   const surveyURL = 'https://www.ahadata.com/aha-annual-survey-database';
-  const normal = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const normal = s => NICUHospitalIdentity.normal(s);
   const urlOK = s => {try{return ['https:','http:'].includes(new URL(s).protocol);}catch{return false;}};
   const levelOK = s => /^(2|3|4|II[A-C]?|III[A-C]?|IV|Intermediate|Community|Regional)$/i.test(String(s||'').trim());
   const category = s => /closure|interruption|admissions suspended|transfer out/i.test(s) ? 'closure' :
@@ -17,7 +17,7 @@
       data[name] = rows.map(row => Object.fromEntries(columns.map((key,i) => [key,values[i][row[i]]])));
     return data;
   }
-  function prepare(data,annual,extraLocations={},capacityDetails={}){
+  function prepare(data,annual,extraLocations={},capacityDetails={},combine=true){
     const sites = new Map(), catalogue = data.map_campuses;
     const canonical = id => catalogue[id]?.campus_id || id;
     const directory = new Map(data.facility_directory.map(r=>[r.site_id,r]));
@@ -35,14 +35,14 @@
         sites.set(id,{id,name:c?.campus_name || base.hospital_name || r.name || id,state:base.state || r.state || '',
           address:base.street_address || r.address || '',city:base.city || r.city || '',zip:base.zip_code || r.zip || '',
           county:base.county || r.county || '',location:data.map_geography.locations[anchor] || annual?.points[id],
-          aliases:new Set(),events:[],reviews:[],references:[],levels:new Set(),beds:new Set(),records:new Set()});
+          names:new Set([c?.campus_name || base.hospital_name || r.name || id]),sourceHistory:[],observations:[],annualRows:[],aliases:new Set(),events:[],reviews:[],references:[],levels:new Set(),beds:new Set(),records:new Set()});
       }
       return sites.get(id);
     }
     const reference = (site,url,label) => {if(urlOK(url) && !site.references.some(r=>r.url===url))site.references.push({url,label});};
     for(const r of data.facility_directory){
       const id=canonical(r.site_id);if(!eligible.has(id))continue;
-      const s=ensure(id,r);s.records.add(r.site_id);s.aliases.add([r.hospital_name,r.street_address,r.city,r.zip_code].join(' '));
+      const s=ensure(id,r);s.names.add(r.hospital_name);s.sourceHistory.push({name:r.hospital_name,address:r.street_address,city:r.city,state:r.state,zip:r.zip_code,date:r.directory_observed_date,source:'Directory',record:r.site_id});s.records.add(r.site_id);s.aliases.add([r.hospital_name,r.street_address,r.city,r.zip_code].join(' '));
       reference(s,r.directory_url,'Directory record');
       if(r.directory_level_snapshot)s.levels.add('Level '+r.directory_level_snapshot+(r.directory_observed_date?' · '+r.directory_observed_date:' · directory snapshot'));
       if(r.directory_beds_snapshot)s.beds.add(r.directory_beds_snapshot+' beds'+(r.directory_observed_date?' · '+r.directory_observed_date:' · directory snapshot'));
@@ -62,9 +62,11 @@
       s.records.add(h.id);
       for(const [i,row] of h.years.entries()){
         const [loc,event,basis,direction,date,precision,signals,milestones,urls,note]=row;
-        s.aliases.add(annual.locations[loc].join(' '));
+        s.aliases.add(annual.locations[loc].join(' '));s.names.add(annual.locations[loc][0]);
+        const [name,state,address,zip,county,city]=annual.locations[loc];
+        s.sourceHistory.push({name,state,address,zip,city,year:annual.start+i,source:'Hospital-year panel',record:h.id});
         const review=row[14];
-        if(review || basis==='Reviewed AHA signal')s.reviews.push({year:annual.start+i,name:annual.locations[loc][0],review,note,urls});
+        if(review || basis==='Reviewed AHA signal')s.reviews.push({year:annual.start+i,name:annual.locations[loc][0],review,note,urls,record:h.id});
         const kind=category(event),documented=basis.startsWith('Documented');
         if(!kind || (!documented && basis!=='AHA inference'))continue;
         s.events.push({kind,title:event+(direction?' · '+direction:''),date:date || String(annual.start+i),
@@ -78,9 +80,9 @@
               note:explanation,links:sources.filter(urlOK).map(url=>({url,label:new URL(url).hostname})),milestones:[],record:h.id,origin:'annual',year:annual.start+i});
           }
         }
-        if(!documented)s.events.at(-1).links=[{url:surveyURL,label:'AHA Annual Survey'}];
+        if(!documented)s.events.at(-1).links=[{url:surveyURL,label:'AHA survey'}];
       }
-      reference(s,surveyURL,'AHA Annual Survey');
+      reference(s,surveyURL,'AHA survey');
     }
     const seen=new Set();
     for(const r of [...data.dated_service_events,...data.service_history_events]){
@@ -124,11 +126,12 @@
       s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases,...(s.location?.additional_locations || []).flatMap(p=>[p.matched_name,p.matched_city,p.matched_address,p.matched_zip])].join(' '));
       if(s.location && (!Number.isFinite(s.location.latitude) || !Number.isFinite(s.location.longitude)))s.location=undefined;
     }
-    return sites;
+    NICUSourceEvidence.attach(data,annual,sites,canonical);
+    return combine?NICUHospitalIdentity.consolidate(sites):sites;
   }
   function filter(sites,state='',query=''){
     const terms=normal(query).trim().split(/\s+/).filter(Boolean);
-    return [...sites.values()].filter(s=>(!state || s.state===state) && terms.every(t=>s.search.includes(t)))
+    return [...sites.values()].filter(s=>(!state || s.state===state) && terms.every(t=>s.search.split(/\s+/).some(word=>word.startsWith(t))))
       .sort((a,b)=>a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
   }
   globalThis.NICUInventory={prepare,unpack,filter,colors,labels};
@@ -264,10 +267,20 @@
           const review=node('details');review.append(node('summary','Location matching and original fields'),node('p',s.location.match_basis,'meta'),node('p','Original inventory location: '+s.originalLocation,'meta'));detail.append(review);
         }
       }else detail.append(node('p','A reliable campus location has not yet been linked. This hospital remains in the inventory.','meta'));
+      if(s.sourceIds?.size>1)detail.append(node('p',s.sourceIds.size+' source entries combined in this hospital profile.','meta'));
+      if(s.sourceHistory?.length){
+        const history=node('details');history.append(node('summary','Hospital names and reporting addresses'));
+        const groups=new Map();
+        for(const h of s.sourceHistory){const key=JSON.stringify([h.name,h.address,h.city,h.state,h.zip,h.source]);if(!groups.has(key))groups.set(key,{...h,dates:new Set()});const g=groups.get(key);if(h.year||h.date)g.dates.add(String(h.year||h.date));}
+        for(const h of groups.values()){const dates=[...h.dates].sort();history.append(node('p',[h.name,h.address,h.city,h.state,h.zip,h.source,dates.length>1?dates[0]+'–'+dates.at(-1):dates[0]].filter(Boolean).join(' · '),'meta'));}
+        history.append(node('p','Reporting addresses retain their source dates; an address change alone does not establish a clinical relocation date.','meta'));detail.append(history);
+      }
+      for(const note of s.sourceNotes||[])detail.append(node('p',note,'meta'));
+      NICUSourceEvidence.section(detail,s,{node,link});
       if(s.levels.size || s.beds.size){const snap=node('details');snap.append(node('summary','Directory snapshots'));
         for(const text of [...s.levels,...s.beds])snap.append(node('p',text,'meta'));detail.append(snap);}
       if(s.reviews.length){
-        const reviews=node('details');reviews.append(node('summary','AHA opening and closure reviews ('+s.reviews.length+')'));
+        const reviews=node('details');reviews.append(node('summary','AHA survey opening and closure reviews ('+s.reviews.length+')'));
         for(const r of s.reviews.sort((a,b)=>a.year-b.year)){
           if(!r.review){
             reviews.append(node('p',r.year+' · '+r.note,'meta'));
@@ -276,7 +289,7 @@
           }
           const [signal,finding,date,difference,note,links,comparison,admin,records,leads=[]]=r.review;
           const row=node('article',undefined,'event');
-          row.append(node('strong',r.year+' AHA '+signal.toLowerCase()+' signal'),node('small',r.name),node('p',finding));
+          row.append(node('strong',r.year+' AHA survey '+signal.toLowerCase()+' signal'),node('small',r.name),node('p',finding));
           if(date){
             const gap=Number(difference);
             const timing=difference===''?'':gap===0?' · same year as AHA':' · '+Math.abs(gap)+' '+(Math.abs(gap)===1?'year':'years')+(gap<0?' before AHA':' after AHA');
@@ -330,7 +343,7 @@
     function refresh(){
       matches=filter(sites,el('state').value,el('search').value);page=0;active='';atPoint=null;
       const mapped=matches.filter(s=>s.location).length,without=matches.filter(s=>s.kind==='inventory').length;
-      el('status').textContent=number(matches.length)+' NICU listings · '+number(mapped)+' mapped · '+number(matches.length-mapped)+' locations unresolved · '+number(without)+' without a recorded event';
+      el('status').textContent=number(matches.length)+' hospital locations · '+number(mapped)+' mapped · '+number(matches.length-mapped)+' locations unresolved · '+number(without)+' without a recorded event';
       showList();fit();paint();
     }
     el('search').oninput=refresh;el('state').onchange=refresh;

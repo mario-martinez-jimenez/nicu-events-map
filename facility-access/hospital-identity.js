@@ -1,0 +1,130 @@
+'use strict';
+globalThis.NICUHospitalIdentity=(()=>{
+  const normal=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
+  const abbreviations={avenue:'ave',boulevard:'blvd',road:'rd',street:'st',drive:'dr',lane:'ln',court:'ct',parkway:'pkwy',highway:'hwy',place:'pl',circle:'cir',terrace:'ter',north:'n',south:'s',east:'e',west:'w',one:'1'};
+  function address(value){
+    let text=normal(String(value||'').split(',')[0]);
+    text=text.replace(/\b\d+(?:st|nd|rd|th) floor\b.*$/,'').replace(/\b(?:suite|ste|floor|fl|room|rm|unit|dept|department|building|bldg|tower)\b.*$/,'').trim();
+    const words=text.split(/\s+/).map(w=>abbreviations[w]||w);
+    if(/^[nsew]$/.test(words[0]) && /^\d+$/.test(words[1]))[words[0],words[1]]=[words[1],words[0]];
+    return /^\d+[a-z]?\s/.test(words.join(' '))?words.join(' '):'';
+  }
+  const zip=s=>/^\d{5}/.exec(String(s||''))?.[0]||'';
+  const distance=(a,b)=>{
+    if(!a||!b)return Infinity;
+    const lat=(a.latitude-b.latitude)*111195,lon=(a.longitude-b.longitude)*111195*Math.cos((a.latitude+b.latitude)*Math.PI/360);
+    return Math.hypot(lat,lon);
+  };
+  const quality=s=>({reported:0,address:1,street:2,zip:3}[s.location?.method]??4)*100+(s.id.startsWith('SITE_')?0:10);
+  const weak=new Set('the at of and hospital hospitals medical center centre health system foundation permanente regional campus inc llc university care community children childrens women womens memorial general saint st county city north south east west'.split(' '));
+  function nameTokens(s){
+    const city=new Set(normal(s.city).split(' '));
+    return [new Set(normal(s.name).split(' ').filter(t=>!weak.has(t)&&!city.has(t)&&t.length>1))];
+  }
+  function sameName(a,b){
+    if(normal(a.name)===normal(b.name))return true;
+    return nameTokens(a).some(x=>nameTokens(b).some(y=>{
+      const common=[...x].filter(t=>y.has(t));return common.length>0 && common.length===x.size && common.length===y.size;
+    }));
+  }
+  function eventKey(e){
+    return JSON.stringify([e.kind,e.date,e.documented,e.title,e.note,[...e.links.map(l=>l.url)].sort(),e.milestones,e.capacity?.beds,e.capacity?.level,e.capacity?.note]);
+  }
+  class HospitalInventory extends Map{
+    constructor(){super();this.sourceToHospital=new Map();this.sourceToHospitals=new Map();this.matches=[];}
+    get(id){return super.get(this.sourceToHospital.get(id)||id);}
+    has(id){return super.has(this.sourceToHospital.get(id)||id);}
+  }
+  function consolidate(input){
+    const rows=[];
+    // A composite source is attached to each real hospital it names, rather than
+    // being displayed as an extra hospital at those same locations.
+    for(const s of input.values()){
+      const points=s.location?[s.location,...(s.location.additional_locations||[])]:[];
+      for(const [i,p] of (points.length?points:[null]).entries()){
+        const composite=points.length>1;
+        rows.push({...s,id:composite?s.id+'@'+i:s.id,sourceId:s.id,
+          name:composite?p.matched_name:s.name,address:composite?p.matched_address:s.address,
+          city:composite?p.matched_city:s.city,zip:composite?p.matched_zip:s.zip,
+          location:p?{...p,additional_locations:undefined}:undefined,
+          names:new Set([s.name,...(s.names||[]),...(composite?[p.matched_name]:[])]),
+          sourceHistory:s.sourceHistory||[],sourceNotes:composite?[s.location.location_note]:[],
+          aliases:new Set(s.aliases),records:new Set(s.records),levels:new Set(s.levels),beds:new Set(s.beds)});
+      }
+    }
+    const parents=rows.map((_,i)=>i),edges=[];
+    const root=i=>parents[i]===i?i:(parents[i]=root(parents[i]));
+    const join=(a,b,basis)=>{const x=root(a),y=root(b);if(x!==y){parents[y]=x;edges.push({left:rows[a].sourceId,right:rows[b].sourceId,basis});}};
+    const byAddress=new Map(),byHospitalPoint=new Map(),nearby=new Map();
+    function keyed(index,key,map,basis){
+      if(!key)return;if(map.has(key))join(index,map.get(key),basis);else map.set(key,index);
+    }
+    for(const [i,s] of rows.entries()){
+      const st=normal(s.state),street=address(s.address),city=normal(s.city),postal=zip(s.zip);
+      if(st && street){
+        if(city)keyed(i,[st,city,street].join('|'),byAddress,'Same standardized hospital street address and city');
+        if(postal)keyed(i,[st,postal,street].join('|'),byAddress,'Same standardized hospital street address and ZIP');
+      }
+      if(s.location?.method!=='zip'){
+        const point=/^https:\/\/services2\.arcgis\.com\/[^/]+\/arcgis\/rest\/services\/US_Hospitals\/FeatureServer\/0\/\d+$/.test(s.location?.source||'')?s.location.source:'';
+        keyed(i,point,byHospitalPoint,'Same identified hospital feature in the public hospital layer');
+      }
+      // Different entrances to one named hospital can have slightly different
+      // coordinates. A shared ZIP centroid never establishes hospital identity.
+      if(s.location && s.location.method!=='zip'){
+        const lat=Math.floor(s.location.latitude/.01),lon=Math.floor(s.location.longitude/.01);
+        for(let y=lat-1;y<=lat+1;y++)for(let x=lon-1;x<=lon+1;x++){
+          for(const j of nearby.get([st,y,x].join('|'))||[]){
+            const other=rows[j];
+            if(city!==normal(other.city) || !city || distance(s.location,other.location)>250)continue;
+            if(sameName(s,other))join(i,j,'Same hospital name tokens and city, with campus coordinates within 250 metres');
+          }
+        }
+        const key=[st,lat,lon].join('|');if(!nearby.has(key))nearby.set(key,[]);nearby.get(key).push(i);
+      }
+    }
+    const groups=new Map();
+    for(const [i,s] of rows.entries()){const key=root(i);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s);}
+    const result=new HospitalInventory();result.sourceCount=input.size;result.matches=edges;
+    for(const members of groups.values()){
+      members.sort((a,b)=>quality(a)-quality(b)||a.id.localeCompare(b.id));
+      const first=members[0];
+      // Composite source IDs are aliases; each of their campuses gets its own ID
+      // only when no ordinary hospital record exists at that campus.
+      const ordinary=members.find(s=>s.id===s.sourceId);
+      const canonical=ordinary?.id || first.id;
+      const s={...first,id:canonical,aliases:new Set(),names:new Set(),records:new Set(),levels:new Set(),beds:new Set(),events:[],reviews:[],references:[],sourceHistory:[],sourceNotes:[],sourceIds:new Set(),observations:[],annualRows:[]};
+      const events=new Map(),refs=new Map(),histories=new Map(),notes=new Set();
+      for(const m of members){
+        s.sourceIds.add(m.sourceId);
+        for(const key of ['aliases','names','records','levels','beds'])for(const value of m[key]||[])s[key].add(value);
+        s.aliases.add([m.name,m.address,m.city,m.state,m.zip].join(' '));
+        for(const e of m.events){
+          const key=eventKey(e);
+          if(!events.has(key))events.set(key,{...e,sourceRecords:new Set()});
+          const copy=events.get(key);if(e.record)copy.sourceRecords.add(e.record);
+          for(const record of e.sourceRecords||[])copy.sourceRecords.add(record);
+        }
+        s.reviews.push(...m.reviews);s.observations.push(...m.observations||[]);s.annualRows.push(...m.annualRows||[]);
+        for(const r of m.references)if(!refs.has(r.url))refs.set(r.url,r);
+        for(const h of m.sourceHistory)histories.set(JSON.stringify(h),h);
+        for(const note of [...m.sourceNotes,m.location?.location_note,m.location?.correction_note].filter(Boolean))notes.add(note);
+        if(m.location?.source && !refs.has(m.location.source))refs.set(m.location.source,{url:m.location.source,label:'Location source · '+m.name});
+        if(m.location?.identity_source && !refs.has(m.location.identity_source))refs.set(m.location.identity_source,{url:m.location.identity_source,label:'Hospital / address evidence · '+m.name});
+      }
+      s.references=[...refs.values()];s.events=[...events.values()].sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
+      s.sourceHistory=[...histories.values()];s.sourceNotes=[...notes];
+      s.primary=s.events.find(e=>e.documented)||s.events[0];s.kind=s.primary?.kind||'inventory';s.survey=Boolean(s.primary&&!s.primary.documented);
+      s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases,...s.names].join(' '));
+      result.set(canonical,s);
+      for(const m of members){
+        if(!result.sourceToHospital.has(m.sourceId))result.sourceToHospital.set(m.sourceId,canonical);
+        if(!result.sourceToHospitals.has(m.sourceId))result.sourceToHospitals.set(m.sourceId,[]);
+        const aliases=result.sourceToHospitals.get(m.sourceId);if(!aliases.includes(canonical))aliases.push(canonical);
+        result.sourceToHospital.set(m.id,canonical);
+      }
+    }
+    return result;
+  }
+  return {consolidate,address,normal,distance};
+})();

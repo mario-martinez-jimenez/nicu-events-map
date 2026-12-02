@@ -1,0 +1,3205 @@
+{
+  "source_listings": 3439,
+  "hospital_locations": 2803,
+  "mapped": 2803,
+  "source_observations_before": 56083,
+  "source_observations_after": 56083,
+  "hospital_years_before": 37968,
+  "hospital_years_after": 37968,
+  "review_entries_before": 887,
+  "review_entries_after": 887,
+  "aha_survey_reviews_before": 871,
+  "aha_survey_reviews_after": 871,
+  "identity_matches": [
+    {
+      "left": "SITE_acbdbe1d6bcb1910",
+      "right": "SITE_7a15e62710d87468",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_547dd749d642b093",
+      "right": "SITE_5e7257bbdbbabbef",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_46e7f07dcb489335",
+      "right": "SITE_be6f3db1cec711af",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_1abc3b0e2f928035",
+      "right": "SITE_472d650cc9003ae8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_443cbd3eb053f92c",
+      "right": "SITE_6ba260205135b580",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_8276b9cd804c597e",
+      "right": "SITE_ef4e2fe6abab4d5c",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_31e7a92925f1ef54",
+      "right": "SITE_96b7df0e6adac2c4",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_d734af1f4c36d7eb",
+      "right": "SITE_09fc1ed7295b6d70",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_7864c034f808941c",
+      "right": "SITE_b4b075b78dbb1b64",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_a0fb1e1915ebc34a",
+      "right": "SITE_b0e1b13419027106",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_3a6b515142ec8e1e",
+      "right": "SITE_83fb978a650de463",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_240bab447d33ae2f",
+      "right": "SITE_f063a631aeb830b9",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_3ae4d291ff2fe5aa",
+      "right": "SITE_c472407aba2cb8c2",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_5af1231d21e7d6f9",
+      "right": "SITE_720451c470359c1f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_aca43efd4b44cc32",
+      "right": "SITE_67ae8f2148e914d8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_1f81ecff146c2abf",
+      "right": "SITE_63551dd2242a4273",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_98147392adeb4bf0",
+      "right": "SITE_34c14c935dd9fe31",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_e2042bffe599b61d",
+      "right": "SITE_869833d33e55305f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_12f7a9cbd797e49c",
+      "right": "SITE_8f6ba92b69afedde",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_250f94af1e269566",
+      "right": "SITE_909f6621cb1f9c82",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_be5796e73df4b897",
+      "right": "SITE_fb7bb9300bed2aad",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_5b3d96fac41717e2",
+      "right": "SITE_843196fd743b1b8b",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_e22bf369b5539ca8",
+      "right": "SITE_9fc82b76023b71e9",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_3402a3426578f060",
+      "right": "SITE_547dfef2289a21b2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_a58f252e8165a005",
+      "right": "SITE_34b32bd985338937",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_adbb8b93c75f17ff",
+      "right": "SITE_0da53d207cf51af4",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_6b5dc3266c490dc2",
+      "right": "SITE_1548296d55c51a9d",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_d56a38807d039e00",
+      "right": "SITE_6734d97825f3e37c",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_19563dda607c2467",
+      "right": "SITE_5d75b2b34b76510d",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_f050c442bf3d5ab6",
+      "right": "SITE_e2d63e74b8721160",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_e9ee23aa472cc186",
+      "right": "SITE_6cf326046007cd71",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_eb37b8f3c7465427",
+      "right": "SITE_fe08d260d46d07e4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_c5f481756c5c64e1",
+      "right": "SITE_dc69ccbcf348f4a3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_5f5366e8140f8939",
+      "right": "SITE_66d9760904e5dab1",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_88020f35a2834f1b",
+      "right": "SITE_33e3e0f8c231d459",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_9266eec6229113de",
+      "right": "SITE_657724ddb82063c7",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_447c5095f0653ad0",
+      "right": "SITE_45f76ce8fe419d9f",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_e53ec5617b66ab68",
+      "right": "SITE_7badbddef096a21c",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_33af062fbfce578a",
+      "right": "SITE_832a3e2cc1000042",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_33af062fbfce578a",
+      "right": "SITE_9302007670a91bb7",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_190d1b9e5bf966d2",
+      "right": "SITE_92a29105743e4e98",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_f61e56b9103e95b7",
+      "right": "SITE_0a78fde29576235e",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_9cb8727233058da7",
+      "right": "SITE_9d275d48662b96b8",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_c2d77ba687e81734",
+      "right": "SITE_f2fb8d6dc485ea44",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_85d37353e1cb7de1",
+      "right": "SITE_20330f7e5fe9f83c",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_c9485685ae2779f7",
+      "right": "SITE_cd29457c9bcd5c68",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_90bf2ce4bb8f1fb3",
+      "right": "SITE_05b9d7edb7eecaa6",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_42d9c2a0473aeff3",
+      "right": "SITE_41ec00fe2f91c5d4",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_e07bbf8349db3e49",
+      "right": "SITE_e854d498827df6f0",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_2ec0a94176801fc4",
+      "right": "SITE_e854d498827df6f0",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_26388425a7e696cd",
+      "right": "SITE_80ceef95fff9baca",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_34b613e2dc0e3311",
+      "right": "SITE_3fc69e2d0d31e6f7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_144624d60a2bc32a",
+      "right": "SITE_1d59a895ed65b237",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_d13decd4bd0436cf",
+      "right": "SITE_57c484219c912a1f",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_532f765610fb5ab6",
+      "right": "SITE_cb06225dfa420817",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_22959090092f5b3f",
+      "right": "SITE_2ca4945d11b40d94",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_235c3a8b8ec17fa8",
+      "right": "SITE_e1f1d25971667698",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_8b0b6a3e586f7f97",
+      "right": "SITE_f91c1a638fb669c1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_d1971a8f83f7b222",
+      "right": "SITE_4ac7fc04d10d21d3",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_8492be6596319509",
+      "right": "SITE_86714c4e64a40fa2",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_a2626b3aecd0f783",
+      "right": "SITE_a2826c4977706c35",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_04e9685b03eed79a",
+      "right": "SITE_43efc75bf82d4603",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_99a6240a95c5dae3",
+      "right": "SITE_0112dc68b757132f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_2552356832762a54",
+      "right": "SITE_c9a40ed307d196ef",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_7d92f6cf37d856d8",
+      "right": "SITE_73e3e9449dbf5507",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_4275edf32a95ef52",
+      "right": "SITE_21ecbae69db53076",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_61cf337d085910ec",
+      "right": "SITE_2cf9c00f655afb5e",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_0cdd383a62e63290",
+      "right": "SITE_28a84351ae82cbc8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_4bac5d7585896524",
+      "right": "SITE_25a45eeeb88c1947",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_00ec7a5482f75f3c",
+      "right": "SITE_61cdb8df1fa574ac",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_f5a02cda139bb163",
+      "right": "SITE_38ea97cf4f53fe25",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "SITE_ef1110675a608456",
+      "right": "SITE_9e675909b2d44485",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_7883774188d12dd8",
+      "right": "SITE_606181c78fa7595c",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "SITE_89024954431dbe15",
+      "right": "SITE_ae8bc10ee4a37abe",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_9377820df044b562",
+      "right": "SITE_2e66cdc1fabfbcdd",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_12187dd00ed30f84",
+      "right": "SITE_5a629b76e0bb2588",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_55fde8653f33dc44",
+      "right": "SITE_d09e679d6decfbbf",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "SITE_9124f97f5980d4a3",
+      "right": "SITE_e561e45eef578c45",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_e8cf8cb35298c236",
+      "right": "SITE_4b8fbe05212c2c47",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_d2a4a4f6818e56a9",
+      "right": "SITE_8e0236d7e467c51c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_e285d0b257d5048a",
+      "right": "SITE_2e2a1cd3dd6445bb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_36b7962c4780bdc9",
+      "right": "SITE_37a10b55d1cf3ba2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_d449e58fc7247def",
+      "right": "SITE_1b639005ffc095e5",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_9d1d0bb83e32e8ae",
+      "right": "SITE_3962676a18671fe7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_853f94534e5b5466",
+      "right": "SITE_2d076dabbedba4ba",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_aa3321e44872f2f9",
+      "right": "SITE_a12f4fc68ee2a773",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_e887863e1841b6d4",
+      "right": "SITE_cb8012c1b8b0815a",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_a12e3465ee90f916",
+      "right": "SITE_4751216fbafc2733",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_1ec17dd62157cdef",
+      "right": "SITE_54537025a8b53b90",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_30c287570834c6fe",
+      "right": "SITE_c85760fe6afbd623",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_b8885576c7235f48",
+      "right": "SITE_18b70383c9839e01",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_1b2a398445056b18",
+      "right": "SITE_e854c6f219933a7a",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_dcbe4b597c147480",
+      "right": "SITE_caa35269a24800e7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_4787f16b7be8479c",
+      "right": "SITE_b40d9a0bf83cd823",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_9767e55f956c30d2",
+      "right": "SITE_738e5b6fcc9521bb",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_544796daf2e2c3af",
+      "right": "SITE_0fcefcb15aa7cd62",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_da8f8873af8eeb20",
+      "right": "SITE_d1ceb103f5658d9c",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_da62ba95c0681676",
+      "right": "SITE_c29105c83051c8e1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_87e23936e9a39c63",
+      "right": "SITE_4cbbbd8ee846c060",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_d4bc89730801e73b",
+      "right": "SITE_8a47747a230a0181",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_1b05f97b4d492207",
+      "right": "SITE_007cdea3fd64b5c1",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_741ff6568d2a60ce",
+      "right": "SITE_de7a203365a076b6",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_77ccfbca9b8805dc",
+      "right": "SITE_8e72c4a979518c73",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_07922fdbd82fe8ad",
+      "right": "SITE_ee992b2455b6551e",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_d82279b7d25df8f3",
+      "right": "SITE_08bb0f699082f141",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_c08ac7ee43fd87fc",
+      "right": "SITE_048af50e7e9c2c96",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_278c47d2a52dce74",
+      "right": "SITE_2c98f1554dd677e7",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_fba2ff06a70600e3",
+      "right": "SITE_abb40061e611fd08",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "SITE_ba0e527f39e27327",
+      "right": "SITE_6d8ce15195e468be",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_3e3b99de7e8f3430",
+      "right": "SITE_37f1bbe44dc4ff3b",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_f2403de5f32cdbe7",
+      "right": "SITE_76222aa860efa562",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "SITE_bde5e4310b0b6db9",
+      "right": "SITE_99a5b5e52f4f2bff",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_ac0f00788c0abd18",
+      "right": "SITE_fa835c78558b4b8a",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_cd0b5884d9e1f1f6",
+      "right": "SITE_1b17a7c2f41196d1",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_83749a4478f70ba6",
+      "right": "SITE_4f34867130558570",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "SITE_7068e85d3cf2ce39",
+      "right": "SITE_dfd96a049a80c07f",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "CA|CA_7.13.54|BERKELEY",
+      "right": "SITE_c48b411d779f554d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.64|ANAHEIM",
+      "right": "SITE_b3dba4a910f0557d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.15|LOSANGELES",
+      "right": "SITE_af80f87e8ca8e492",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.02|SANFRANCISCO",
+      "right": "SITE_839dcd21c4045ecf",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.03|LOSANGELES",
+      "right": "SITE_737bea09f2cf2e22",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.20|MADERA",
+      "right": "SITE_044d0a632062cfce",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.83|MISSIONVIEJO",
+      "right": "SITE_68b720db9a1f32db",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.14|OAKLAND",
+      "right": "SITE_e0c73ff0b5842578",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.23|ORANGE",
+      "right": "SITE_886d8e3bca2673c6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.41|WESTCOVINA",
+      "right": "SITE_ea4e4018668f817d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.59|THOUSANDOAKS",
+      "right": "SITE_1bff8ff2f8059757",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.62|SALINAS",
+      "right": "SITE_720451c470359c1f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.33|TARZANA",
+      "right": "SITE_085711802632beb6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.16|FOUNTAINVALLEY",
+      "right": "SITE_96b7df0e6adac2c4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.69|FRESNO",
+      "right": "SITE_f9481dde472baa33",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.19|SANJOSE",
+      "right": "SITE_d715503c338aaef7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.03|LOSANGELES",
+      "right": "SITE_11d9c14b91f32c8b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.09|WALNUTCREEK",
+      "right": "SITE_9f7de7b046ef90f1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.25|FONTANA",
+      "right": "SITE_b06c9182a10677e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.36|SANDIEGO",
+      "right": "SITE_b52cec010f6b48a1",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "CA|CA_7.13.80|WALNUTCREEK",
+      "right": "SITE_48804dd94563a2df",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.84|SANFRANCISCO",
+      "right": "SITE_7864c034f808941c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.86|SANTACLARA",
+      "right": "SITE_3a6b515142ec8e1e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.16|SANFRANCISCO",
+      "right": "SITE_7864c034f808941c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.17|OAKLAND",
+      "right": "SITE_d734af1f4c36d7eb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.36|VISALIA",
+      "right": "SITE_f063a631aeb830b9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.06|TORRANCE",
+      "right": "SITE_cf0473b4ba9aed5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.72|SYLMAR",
+      "right": "SITE_8f6ba92b69afedde",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.21|LOSANGELES",
+      "right": "SITE_f0a607628c4e132e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.06|PALOALTO",
+      "right": "SITE_fa2027646e94ceba",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.09|MODESTO",
+      "right": "SITE_0aa70cac0f54465d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.69|REDDING",
+      "right": "SITE_f90f9803a308a71e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.49|SACRAMENTO",
+      "right": "SITE_feb53536860c8e20",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.05|LONGBEACH",
+      "right": "SITE_86c14df3cacf5313",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.40|NORTHRIDGE",
+      "right": "SITE_67ae8f2148e914d8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.06|SYLMAR",
+      "right": "SITE_8f6ba92b69afedde",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.57|WHITTIER",
+      "right": "SITE_9dc038873327021f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.58|BURBANK",
+      "right": "SITE_7451bf7b751137d1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.29|LYNWOOD",
+      "right": "SITE_7928d632079e9299",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.31|LONGBEACH",
+      "right": "SITE_b9926daaa7f27ab1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.54|SANBERNARDINO",
+      "right": "SITE_ef4e2fe6abab4d5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.11|SANTABARBARA",
+      "right": "SITE_3163470f024804d6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.35|SANDIEGO",
+      "right": "SITE_e500a6c8faa0716c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.47|SANLUISOBISPO",
+      "right": "SITE_a59f222ccbbf11ed",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.21|PALMSPRINGS",
+      "right": "SITE_1cb273463c659390",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.11|SANDIEGO",
+      "right": "SITE_869833d33e55305f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.28|VENTURA",
+      "right": "SITE_5b3d96fac41717e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.63|SANTAANA",
+      "right": "SITE_67936ab29c243461",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.49|FRESNO",
+      "right": "SITE_f9481dde472baa33",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.90|SYLMAR",
+      "right": "SITE_8f6ba92b69afedde",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.91|PASADENA",
+      "right": "SITE_48e1e797802f0463",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.78|DOWNEY",
+      "right": "SITE_00529e32431870fe",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.29|ROSEVILLE",
+      "right": "SITE_9105db849f50359d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.43|WOODLANDHILLS",
+      "right": "SITE_961a60dfc8322f16",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.96|PANORAMACITY",
+      "right": "SITE_8a5a072c54e63986",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "CA|CA_7.13.97|TORRANCE",
+      "right": "SITE_cf0473b4ba9aed5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.100|RIVERSIDE",
+      "right": "SITE_340f65c1e5a74c77",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.85|SANLEANDRO",
+      "right": "SITE_b0e1b13419027106",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.75|RANCHOSPRINGS",
+      "right": "SITE_074c8ae56455fbfa",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.51|LAJOLLA",
+      "right": "CA|CA_7.14.51|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.102|APPLEVALLEY",
+      "right": "SITE_d56361249e851116",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.105|RADY",
+      "right": "SITE_74dce7777181ccdc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "TX|TX_MEMORIALHERMANNKATYHOSPITAL|KATY|77949",
+      "right": "SITE_571ac7ffea5e3a09",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "TX|TX_MEMORIALHERMANNTHEWOODLANDSHOSPITAL|THEWOODLANDS|77308",
+      "right": "SITE_6482d8674c754142",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.104|WESTLOSANGELES",
+      "right": "SITE_631b4cbb402b250f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "TX|TX_ODESSAREGIONALMEDICALCENTER|ODESSA|79760",
+      "right": "SITE_8d4dba1534bdcf16",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "TX|TX_MEMORIALHERMANNSUGARLAND|SUGARLAND|77497",
+      "right": "SITE_cea6d2453df8f7b3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.26|SACRAMENTO",
+      "right": "SITE_153eef2ba5692571",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.67|LOSANGELES",
+      "right": "SITE_ed29696e582c1c73",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.26|NEWPORTBEACH",
+      "right": "SITE_5fb2b2d72c07f06e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.106|BALDWINPARK",
+      "right": "SITE_c71f8cbd7c8b4a88",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.19|LOMALINDA",
+      "right": "SITE_64a31b7582a3dce8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.18|MODESTO",
+      "right": "SITE_7b21275e5d53e1c8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.105|SANDIEGO",
+      "right": "SITE_74dce7777181ccdc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.66|SANGABRIEL",
+      "right": "SITE_6220e2f08ea202f2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.101|FRESNO",
+      "right": "SITE_7faa2828b76f9fc9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.56|VENTURA",
+      "right": "SITE_1bb0fe02e6c4f526",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.30|SANTACLARA",
+      "right": "SITE_3a6b515142ec8e1e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.59|REDWOODCITY",
+      "right": "SITE_dd6f48517d12f311",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.04|SANFRANCISCO",
+      "right": "SITE_1159a63c31c7287c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.107|LAJOLLA",
+      "right": "CA|CA_7.14.51|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.12.11|LAJOLLA",
+      "right": "SITE_06252159a183e7e3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "TX|TX_MEMORIALHERMANNSUGARLANDHOSPITAL|SUGARLAND|77497",
+      "right": "SITE_cea6d2453df8f7b3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.81|BRAWLEY",
+      "right": "SITE_bf007f645e27fc14",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.13.111|MODESTO",
+      "right": "SITE_af24bf50f5036842",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "CA|CA_7.14.74|SANJOSE",
+      "right": "SITE_854cfb4430fb6177",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1328",
+      "right": "SITE_1684bbb9c22ce97d",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-1296",
+      "right": "SITE_18047dd5953be499",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-1213",
+      "right": "SITE_074884384f89fdc4",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-8bbeb9f43dfe5755",
+      "right": "SITE_6ecc2df9624024cd",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4200f746bb132a8a",
+      "right": "SITE_05cbb5cace22277d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1d91c584dbe6a3a6",
+      "right": "SITE_6de97fa0a603885a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-75634e7810fafcab",
+      "right": "SITE_52e2646332d764dd",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1301",
+      "right": "SITE_0f483b2573d39bca",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0506bb979cd76eac",
+      "right": "SITE_a398e2344ec1685b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-69725a7740dd8397",
+      "right": "SITE_5e7257bbdbbabbef",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c0e52bcf71e732c5",
+      "right": "SITE_79b0b99184fbf57a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-866055784c531546",
+      "right": "SITE_ed1932ac18b812db",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-69c41203d83456b8",
+      "right": "SITE_be6f3db1cec711af",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fcd495a7fc6e613c",
+      "right": "SITE_bf60115ac914c17a",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_140d384eefc8c5c8",
+      "right": "SITE_76108ecd686faa3d",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-fb3554c148ef004d",
+      "right": "SITE_faf1b2dfbd8de188",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5a557edb856204ae",
+      "right": "SITE_a44d574c77ca0577",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-59",
+      "right": "SITE_a59f222ccbbf11ed",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-adb8d09ae11e7194",
+      "right": "SITE_b5c623ddec26e9bb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-06d196fb89a48ece",
+      "right": "SITE_c48b411d779f554d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-232",
+      "right": "SITE_c48b411d779f554d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c57b16f4ce423744",
+      "right": "SITE_153eef2ba5692571",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_bec08a95f25ee4c1",
+      "right": "SITE_886d8e3bca2673c6",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-7db18ec67c790f86",
+      "right": "SITE_886d8e3bca2673c6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f624664f9acb7058",
+      "right": "SITE_b7f5617b66d702e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-70f2e3dbbc882206",
+      "right": "SITE_af80f87e8ca8e492",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-93f2481f2df7db8d",
+      "right": "SITE_839dcd21c4045ecf",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b0f3549da95385bb",
+      "right": "SITE_d8296a8e3bdfa99c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1630",
+      "right": "SITE_4d3f43f48f4f65a1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bdc566601c44f3b3",
+      "right": "SITE_044d0a632062cfce",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-9a65a9e3c27ea0aa",
+      "right": "SITE_68b720db9a1f32db",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5ee364c535cfc7e3",
+      "right": "SITE_e0c73ff0b5842578",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0c4e82e9a474b410",
+      "right": "SITE_886d8e3bca2673c6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bc35583de2212107",
+      "right": "annual-a4cef165484cf871",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bc35583de2212107",
+      "right": "SITE_67baee552492a454",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-963fe578f829fc66",
+      "right": "SITE_ea4e4018668f817d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-dcd581096da8a44e",
+      "right": "SITE_1bff8ff2f8059757",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bbb9267f729f4c5e",
+      "right": "SITE_ef4e2fe6abab4d5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f34d930bf879c08e",
+      "right": "SITE_086dfaaac141fa98",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0c2ff2e63b68bdf6",
+      "right": "SITE_f9481dde472baa33",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4424c5ccf5fcf7db",
+      "right": "SITE_720451c470359c1f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_1e004f741882b7bd",
+      "right": "CA|CA_7.13.38|STOCKTON",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-6b5a1da4b538a511",
+      "right": "CA|CA_7.13.48|INGLEWOOD",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-12f13290127b7ccc",
+      "right": "SITE_1cb273463c659390",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fa7a0201f2247eac",
+      "right": "SITE_1cb273463c659390",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c28c6a9feea00b46",
+      "right": "CA|CA_7.14.38|ELCENTRO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_e06953e5b2f5e1ca",
+      "right": "CA|CA_7.14.38|ELCENTRO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b5174efb2d139d63",
+      "right": "SITE_085711802632beb6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f3f7e7ee32899b6f",
+      "right": "SITE_96b7df0e6adac2c4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b4381a71e016f733",
+      "right": "SITE_96b7df0e6adac2c4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-aef808a43c5f0289",
+      "right": "SITE_11d9c14b91f32c8b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-aef808a43c5f0289",
+      "right": "SITE_d715503c338aaef7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-670e83d0381f42be",
+      "right": "SITE_d715503c338aaef7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_3f162625bd3371c6",
+      "right": "SITE_3d3d616a8d7361df",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-42d95feac530fba5",
+      "right": "SITE_5fb2b2d72c07f06e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c363c40d6040618b",
+      "right": "SITE_ed29696e582c1c73",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1611357d58e5666a",
+      "right": "SITE_11d9c14b91f32c8b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fdbc24906b3eeb06",
+      "right": "SITE_48e1e797802f0463",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_a3894210904784cf",
+      "right": "SITE_26cb77770c1ee6cb",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-ad8151d6a7ce49b7",
+      "right": "SITE_9f7de7b046ef90f1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-999588b081119d0a",
+      "right": "SITE_9f7de7b046ef90f1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_63f2ac9e8d6f05b3",
+      "right": "CA|CA_7.13.95|ANAHEIM",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_869c91c85d5bdb12",
+      "right": "SITE_10cabed37a9e5f18",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-5e790c4da6375f1e",
+      "right": "SITE_c71f8cbd7c8b4a88",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-6bd322e7809b79a4",
+      "right": "CA|CA_7.13.96|PANORAMACITY",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1a9cc10e4db353c3",
+      "right": "SITE_3a6b515142ec8e1e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c938627214d1ab05",
+      "right": "CA|CA_7.13.36|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4a94d8db87f60d28",
+      "right": "CA|CA_7.13.95|ANAHEIM",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-75293f1bb6a46036",
+      "right": "SITE_961a60dfc8322f16",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-121cd7fd45e5628b",
+      "right": "SITE_b0e1b13419027106",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-46445d4a7220dfad",
+      "right": "SITE_9105db849f50359d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-048b4494aa0e6d75",
+      "right": "CA|CA_7.12.27|LOSANGELES",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3ef04674adf03a44",
+      "right": "SITE_631b4cbb402b250f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ba952a3a65644a0f",
+      "right": "SITE_b06c9182a10677e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f34bb867aef3f210",
+      "right": "SITE_340f65c1e5a74c77",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-43174af49499cfa8",
+      "right": "SITE_48804dd94563a2df",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4a3923112f68de63",
+      "right": "CA|CA_7.13.74|SACRAMENTO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f8e6ed0e0cd629f0",
+      "right": "CA|CA_7.13.85|HAYWARD",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3c38cbd10dd2435e",
+      "right": "SITE_00529e32431870fe",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-61b1a7ab70b940cb",
+      "right": "SITE_7864c034f808941c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-2fac46e543ec4970",
+      "right": "CA|CA_7.13.78|BELLFLOWER",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-11266a9007a6140a",
+      "right": "SITE_9105db849f50359d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-beb712ba82e98d8e",
+      "right": "SITE_1c8d9566788e2561",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4ddc355b91e3cc5d",
+      "right": "SITE_c71f8cbd7c8b4a88",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_66da382644c27ce3",
+      "right": "CA|CA_7.13.85|HAYWARD",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-92e07628ae966ecf",
+      "right": "CA|CA_7.12.27|LOSANGELES",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f2b939cd8924ed51",
+      "right": "CA|CA_7.12.27|LOSANGELES",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-26",
+      "right": "annual-2385facf5ffaedd2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3771c72bfa7747c2",
+      "right": "CA|CA_7.12.27|LOSANGELES",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-66366d2fc64601f8",
+      "right": "CA|CA_7.13.96|PANORAMACITY",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a7a91fd7edce8bba",
+      "right": "SITE_7864c034f808941c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a12685f6f29ea8bd",
+      "right": "SITE_631b4cbb402b250f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b4dbaaa32e1522b2",
+      "right": "SITE_d734af1f4c36d7eb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-22978061f695c5e4",
+      "right": "SITE_af24bf50f5036842",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a8bb35e8f65ffe2e",
+      "right": "SITE_09fc1ed7295b6d70",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ea5730541c9b25eb",
+      "right": "SITE_11c04eb673d30f6a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-92da8b23203b40a9",
+      "right": "SITE_1731e24cc4e18f4e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bed9eeee679599ad",
+      "right": "SITE_869c91c85d5bdb12",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_9575aaabce5c1bc4",
+      "right": "CA|CA_7.13.74|SACRAMENTO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5b8e23de7683d5ac",
+      "right": "SITE_7864c034f808941c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3f43fa7e4c7ede9d",
+      "right": "SITE_631b4cbb402b250f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_b72ce0ccd8628e6e",
+      "right": "CA|CA_7.13.36|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c362b1bd1bcc5a32",
+      "right": "SITE_b4b075b78dbb1b64",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-92d84a8dbe15854c",
+      "right": "SITE_961a60dfc8322f16",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-34e32ee6b1fee4e8",
+      "right": "SITE_f063a631aeb830b9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bc3fa05c756a640b",
+      "right": "SITE_240bab447d33ae2f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_61998a4a962f1231",
+      "right": "SITE_a0dda37405497e90",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_d36e2f4c6c04f964",
+      "right": "SITE_f0a607628c4e132e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-079a0c5c76a75e73",
+      "right": "SITE_dd6f48517d12f311",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-df17389cac4c7deb",
+      "right": "SITE_dd6f48517d12f311",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-65594468dcc44fd6",
+      "right": "SITE_cf0473b4ba9aed5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5c787b2537f921f3",
+      "right": "SITE_cf0473b4ba9aed5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-070d1319f8a37e80",
+      "right": "SITE_f0a607628c4e132e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0c9230f71d2ed6a6",
+      "right": "SITE_f0a607628c4e132e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-53",
+      "right": "SITE_1bff8ff2f8059757",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4fc7d9a16fda38e5",
+      "right": "SITE_45eae1b58194f7bd",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a4eb6827c9281676",
+      "right": "SITE_0aa70cac0f54465d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a1efe330ffc0003d",
+      "right": "SITE_7b21275e5d53e1c8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-aa0babdd12462375",
+      "right": "SITE_f90f9803a308a71e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d85e99e6008e8158",
+      "right": "SITE_f90f9803a308a71e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-546bee1c7579ed60",
+      "right": "SITE_feb53536860c8e20",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5",
+      "right": "SITE_c472407aba2cb8c2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d33882cebf60a81e",
+      "right": "SITE_86c14df3cacf5313",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-eb80325d300d6830",
+      "right": "SITE_67ae8f2148e914d8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-6c4542c24029baf8",
+      "right": "SITE_67ae8f2148e914d8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-75676f44c590a9e4",
+      "right": "SITE_8f6ba92b69afedde",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-101",
+      "right": "SITE_4fa0b259c146c490",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b467ef306e9dec09",
+      "right": "SITE_4fa0b259c146c490",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d0737ea1c2a46f76",
+      "right": "SITE_9dc038873327021f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_d7c8084050a1edc8",
+      "right": "CA|CA_7.13.57|WHITTIER",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_8d6ac8dda08a3cf5",
+      "right": "SITE_7451bf7b751137d1",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-c0bdee12ecb0b6b7",
+      "right": "SITE_ce5b2d8e2758f85a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ccf7e05716fb7bf9",
+      "right": "SITE_bf007f645e27fc14",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1689",
+      "right": "SITE_83e8c3089d64f1b9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-40c7dc32c61f8144",
+      "right": "SITE_ea4e4018668f817d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1680",
+      "right": "SITE_7451bf7b751137d1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5d73148a3166f66e",
+      "right": "SITE_7451bf7b751137d1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-96",
+      "right": "SITE_70f3d035c7b14d93",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-96",
+      "right": "SITE_2300fe0551bb0a8e",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-b3a60e47f813c70d",
+      "right": "SITE_ea4e4018668f817d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_a2199872625bbef6",
+      "right": "SITE_74dce7777181ccdc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-88be806e539b7c05",
+      "right": "SITE_074c8ae56455fbfa",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0f79301b47a3414d",
+      "right": "SITE_74dce7777181ccdc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5f1e7962e0b30a12",
+      "right": "CA|CA_7.13.13|ESCONDIDO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-50ac8f41667b9d9b",
+      "right": "SITE_074c8ae56455fbfa",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d9b8dc64e5bf6cfd",
+      "right": "CA|CA_7.14.51|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4036afceb2bff443",
+      "right": "SITE_74dce7777181ccdc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e4d3589a17cf0923",
+      "right": "SITE_074c8ae56455fbfa",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4d8efb3681ce13b6",
+      "right": "SITE_854cfb4430fb6177",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-97c765b5780ac691",
+      "right": "SITE_6d344b1899368e5e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_4f13bc5e9e0acfea",
+      "right": "CA|CA_7.13.11|SANTABARBARA",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_664220be2c56509c",
+      "right": "SITE_a59f222ccbbf11ed",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_ffc0e033c461094b",
+      "right": "CA|CA_7.13.24|SANTAROSA",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a3323df1ab3557f2",
+      "right": "SITE_ef4e2fe6abab4d5c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fc9377bbb303160e",
+      "right": "SITE_6220e2f08ea202f2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ff12c81499dfc738",
+      "right": "CA|CA_7.14.51|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0ce7e5d026b89d5a",
+      "right": "CA|CA_7.14.51|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-154",
+      "right": "CA|CA_7.14.51|SANDIEGO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_fa07b8ea4125070a",
+      "right": "CA|CA_7.14.61|CHULAVISTA",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fc4dfd9fdea2d4eb",
+      "right": "SITE_e500a6c8faa0716c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e76910d467f01650",
+      "right": "SITE_d56361249e851116",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1681",
+      "right": "SITE_b9926daaa7f27ab1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b4308d046533765e",
+      "right": "CA|CA_7.13.24|SANTAROSA",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d760d3362ca0722c",
+      "right": "SITE_153eef2ba5692571",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e881aa7512e7ee2b",
+      "right": "SITE_d617222b9b8ffcda",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-8c0a122d54091c81",
+      "right": "SITE_d617222b9b8ffcda",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-cdf9336c77b20871",
+      "right": "SITE_1cb273463c659390",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-9f993746b1cfba28",
+      "right": "CA|CA_7.12.18|LOSANGELES",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_0a4e9f3bd2502f73",
+      "right": "SITE_06252159a183e7e3",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-cf82ca2f83299f89",
+      "right": "SITE_06252159a183e7e3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-02ba0868eafbce1d",
+      "right": "SITE_06252159a183e7e3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ae7ed2d02cfe1d95",
+      "right": "SITE_869833d33e55305f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-7f661d14e54a1c58",
+      "right": "SITE_06252159a183e7e3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-326543b040fbdaef",
+      "right": "CA|CA_7.12.04|SANFRANCISCO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-12137d2c52fccea9",
+      "right": "SITE_cb8a474b3721448f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3e0cc83cc3870eb6",
+      "right": "CA|CA_7.12.18|LOSANGELES",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-8aaf1f63f55c8840",
+      "right": "SITE_8f6ba92b69afedde",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1646",
+      "right": "SITE_250f94af1e269566",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1d63237525f6dd95",
+      "right": "CA|CA_7.12.04|SANFRANCISCO",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_54ecec80aeb35c14",
+      "right": "SITE_efb313b9995ffb93",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_e925cc7057c56baf",
+      "right": "SITE_33a29dde23c3c6a4",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "SITE_bfe00ce40766d00b",
+      "right": "SITE_130a9add31fb4bc3",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-3a51320eebc7f105",
+      "right": "SITE_044d0a632062cfce",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5a8ae3ffe3e7f5be",
+      "right": "SITE_7faa2828b76f9fc9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-835521fbb14d681d",
+      "right": "SITE_7faa2828b76f9fc9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3a66727d1bca05ef",
+      "right": "SITE_044d0a632062cfce",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-90600915af0ea1f2",
+      "right": "SITE_5b3d96fac41717e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-336",
+      "right": "SITE_bfe00ce40766d00b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-6f4c6e20823c5340",
+      "right": "SITE_281c80ecdb754e26",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5f4e6b6dfe794091",
+      "right": "SITE_67936ab29c243461",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-738583dd5d881dec",
+      "right": "SITE_a97dd722a7235803",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a106e569f4dbf019",
+      "right": "SITE_43fb054fc737fdeb",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-13aa7e2463df2632",
+      "right": "SITE_d42bbc90a0209a58",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4def121f92a24eea",
+      "right": "SITE_5ec624ff2adb5095",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1be08b5eff85c892",
+      "right": "SITE_badf257327d3852d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-51335453c3076d4d",
+      "right": "SITE_4d484aeb929bf023",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-66b62885fa470961",
+      "right": "SITE_095e87ea99049112",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-da7f89eeebaabf9e",
+      "right": "SITE_e22bf369b5539ca8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1885",
+      "right": "SITE_7ec7edfd603ae258",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1890",
+      "right": "SITE_301c41cc6c23f469",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1896",
+      "right": "SITE_547dfef2289a21b2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-432",
+      "right": "SITE_67ce56881d16f1d2",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-point-432",
+      "right": "SITE_ee0ecd8684b932e0",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-488",
+      "right": "FL|FL_AHCA_100077",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-506",
+      "right": "SITE_72bb10c2c71f19ac",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-517",
+      "right": "SITE_3e4aa9a8a96cb769",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-657",
+      "right": "SITE_c6d5f508fb79f216",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4f670e9da97e23e3",
+      "right": "FL|FL_AHCA_120005",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-638",
+      "right": "SITE_6b5dc3266c490dc2",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-e38fdc7aab706c92",
+      "right": "annual-point-677",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0b9fc59cb210f552",
+      "right": "SITE_e2010b1a534c53cb",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-b3ab4469a9e75d1b",
+      "right": "SITE_eb2c099ddc0640a9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-729",
+      "right": "SITE_eb2c099ddc0640a9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a55109ba5c3e6535",
+      "right": "annual-point-677",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-565aaaeaf22f18f3",
+      "right": "SITE_416262b5ed38a995",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3078ee7b3070375d",
+      "right": "SITE_88020f35a2834f1b",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-66ec5c77b5cf045c",
+      "right": "SITE_ed1ea68346afe6b6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-845",
+      "right": "SITE_c3a81e034fa83ec9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-89eba963bdc23898",
+      "right": "SITE_c3a81e034fa83ec9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-850",
+      "right": "SITE_3acf3820e6514bc1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-856",
+      "right": "SITE_f202f724f7ed6a5d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3eb4130610b7b84b",
+      "right": "SITE_35ace0dacf7453a6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f7bb278e31ece049",
+      "right": "SITE_2f699b4c1621cf47",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3802",
+      "right": "SITE_787e7e922e61757e",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-4656a7c3941245d7",
+      "right": "SITE_0ce9268e611684c0",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-674f0938bac6fe80",
+      "right": "SITE_a13556ad04a4ddc6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f0115ed962842452",
+      "right": "SITE_af4e82a8c3430572",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a558ca09284aea77",
+      "right": "SITE_e11b20c0e3d81299",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-8752465281ee60a6",
+      "right": "SITE_33af062fbfce578a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-27d5643c019e0de2",
+      "right": "SITE_b31629fb24b0f9a7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1117",
+      "right": "SITE_33f0a3ea1f77a0a9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-1144",
+      "right": "SITE_4b63ad03a7cf023e",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-2667",
+      "right": "SITE_abe570b75fd44c6e",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-a59cff786c40f53e",
+      "right": "SITE_2db75d19a27f0e29",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fa1000a67d1a2aef",
+      "right": "SITE_9cb8727233058da7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-bad322e7bb868932",
+      "right": "SITE_66d5f397e9bc3507",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3ddd3b51556f7657",
+      "right": "SITE_20330f7e5fe9f83c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-309fb2ecb4f0809c",
+      "right": "SITE_764f56a41b079f6a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3722",
+      "right": "SITE_279441b376350da7",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-98375b2ad045592d",
+      "right": "SITE_4dc511b2573c2808",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-774040bbbff69aaf",
+      "right": "SITE_a2f2808be60c6152",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-6edfe4031beae9e4",
+      "right": "annual-point-3002",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-20c934e63caa465a",
+      "right": "SITE_649418dab4b099fa",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-9d80609c11c0a582",
+      "right": "SITE_1e6c43b4db28a1c3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1d2746951cb1d334",
+      "right": "SITE_e854d498827df6f0",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-03d4f31c95e02759",
+      "right": "SITE_d2220c9f85ea4d7c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-295106521d6ee75e",
+      "right": "SITE_98c73336435f69a5",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-65c7899e61b29377",
+      "right": "SITE_80ceef95fff9baca",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3239",
+      "right": "SITE_30c629c34be66fde",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-51fb7c5e6c6961bd",
+      "right": "SITE_e762933e7a22a035",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-7508d81a2af2890b",
+      "right": "SITE_070f03d7af967a2d",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-9def219090b7d1ed",
+      "right": "SITE_c6fb92133e635638",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-2624",
+      "right": "SITE_87d708aa0a701eb9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-361c10fb6d8263cc",
+      "right": "SITE_1d59a895ed65b237",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-2495",
+      "right": "SITE_43b28669d9c753e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-359b4b1ba3aea484",
+      "right": "SITE_288851032f3870f5",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1e440e6bbe069ec1",
+      "right": "SITE_1cdde027b0a27f04",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-8746ffea4d87761d",
+      "right": "SITE_dc8c68412611d27d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4138930ff89ba077",
+      "right": "SITE_3f0845c11c5c8a95",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-1cad716d4f19153a",
+      "right": "SITE_b24b1260cc42f6b3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0205e8162f840c75",
+      "right": "SITE_dc6438eb6255ee4a",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-d9e6c542d39caa22",
+      "right": "SITE_30fbad8f4c7765bb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-2121",
+      "right": "SITE_4828a9a4aa83ea97",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-2304",
+      "right": "SITE_af454717c0e56d1a",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-7f59d2fe84feb115",
+      "right": "SITE_085a7c753e6e5a96",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1b2ae2caaf2b5754",
+      "right": "SITE_4d6e6231b52b2a1b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-80710e0a19aa13ba",
+      "right": "SITE_9b2d9b5f23986def",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3346",
+      "right": "SITE_cb06225dfa420817",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-c075775df99965cb",
+      "right": "SITE_06ccf64d6996f3cf",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-dcf6d39e80c3039d",
+      "right": "SITE_5f3872b7885a2ce2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3366",
+      "right": "SITE_6aefeea720ee8197",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-ff45087aa1844ed5",
+      "right": "SITE_8d103a239cc69ed6",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-722456767d260d58",
+      "right": "SITE_49a9b19164913285",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4739",
+      "right": "SITE_4ac7fc04d10d21d3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-efcd20f0a35aa89c",
+      "right": "SITE_9795f5a6a57ac952",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-06b898971c14fb0f",
+      "right": "SITE_0d609a2a7aada852",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-8d4642554b303317",
+      "right": "SITE_4afd537008df406d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d28fad9349d56438",
+      "right": "annual-44c77c1503c0f9b8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-399ecd771d3b4d1e",
+      "right": "SITE_f0e40dab464535e6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4808",
+      "right": "SITE_56e327da726ac1cf",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-4737",
+      "right": "SITE_86714c4e64a40fa2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5a008e77fa16bfd5",
+      "right": "SITE_9a0564f29c20685f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-9a6382c484a4bda0",
+      "right": "SITE_f38b627a7315b50f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-6be3c9702a0ff75b",
+      "right": "SITE_43efc75bf82d4603",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-10e1d6aa9cb8ad1f",
+      "right": "SITE_c8ad4f16fe62f58f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-768e02ad1b99f281",
+      "right": "annual-point-3487",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3470",
+      "right": "SITE_625d35226e370304",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3489",
+      "right": "SITE_08b746fdb9426fe3",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-3505",
+      "right": "SITE_0112dc68b757132f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-3615",
+      "right": "SITE_c9a40ed307d196ef",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1d052cbdcb3dc3a6",
+      "right": "SITE_73e3e9449dbf5507",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f83837e8cb6cf058",
+      "right": "SITE_8367dc9faf61f66d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-89cc5e79c3039634",
+      "right": "SITE_7fa844aa579fab15",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-9e6e6345b72c5301",
+      "right": "SITE_f1cc401e244c69a5",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b180ab41e74a3da8",
+      "right": "SITE_d87fce85d28241d2",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-47af9be8ca439dcf",
+      "right": "SITE_7da80abe700f30fd",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-point-4486",
+      "right": "SITE_f5a02cda139bb163",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-48d945038b9247fd",
+      "right": "SITE_2e66cdc1fabfbcdd",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4641",
+      "right": "SITE_8ecf468cb51ac691",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-8433c304e55d5714",
+      "right": "SITE_a34a3287d3bc5388",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-44dabaa98ba3be8d",
+      "right": "SITE_d4e939402596326a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4648",
+      "right": "SITE_0461abfb752fdcab",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-5a14d9fefd288f1d",
+      "right": "SITE_e8cf8cb35298c236",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_ce82d25a8b0338be",
+      "right": "annual-1d29e0a739072aaa",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4608",
+      "right": "SITE_d9c4a061eb75ebb3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-16942eb7c95b87fe",
+      "right": "SITE_973940a41d453406",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-7270",
+      "right": "SITE_1b639005ffc095e5",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-4926",
+      "right": "SITE_c8cac80daf51a972",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e4f356df59c9e1a2",
+      "right": "SITE_770d1736131732bb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5136",
+      "right": "SITE_50d87bb30ad08329",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-3f06ef6660dc6507",
+      "right": "SITE_23b67d3bf2f06f46",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0e5aa3adfbd584aa",
+      "right": "SITE_a12f4fc68ee2a773",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5b5294acb03a5aee",
+      "right": "SITE_60df27bf60f87ee5",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ba2ab4fe8a6e30dc",
+      "right": "SITE_e5d449a053f366da",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ad7709e1cc3b8613",
+      "right": "SITE_28993a42f2216c5e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a867e8ebce62a042",
+      "right": "SITE_26267d73d6b456a9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a5d033e7a41d1670",
+      "right": "SITE_b7fc838c828185bc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-7a3b9ee0aea76893",
+      "right": "SITE_24348728bbf6dbcc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-85f091f4cb3edfef",
+      "right": "SITE_d45f9e777242df29",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c3236006ef734bc4",
+      "right": "SITE_e854c6f219933a7a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-622673f86073fc8f",
+      "right": "SITE_2cc28445ea48df33",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1c776b0b73875822",
+      "right": "SITE_4daab62ec8fb191a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-84a9fcd8f972215d",
+      "right": "SITE_f508249c9f5ef407",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4cd4a2de18071e87",
+      "right": "annual-ce5223e1be496035",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-ba9e33be98ea29e5",
+      "right": "SITE_e54a4cc031eb873e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e3e6712857225300",
+      "right": "SITE_bd184db747af2062",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-63f6cc374ce842a7",
+      "right": "SITE_6bc51d7eedd98871",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-75e3410b95dacce3",
+      "right": "SITE_280e6c741fb4e1ff",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c9f69313c1a8e9cd",
+      "right": "annual-8df6f832b799b20b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5909",
+      "right": "annual-68d6b2bc5f8cea0c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5804",
+      "right": "annual-70a6178775d304b4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5ee7dccac201fbc9",
+      "right": "SITE_caa35269a24800e7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f6ba1c8eb950f501",
+      "right": "SITE_caa35269a24800e7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c2fa7ad73cb2e426",
+      "right": "annual-249d7829c634e433",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a7cd4cc1b58a282e",
+      "right": "SITE_f65533456cd3d2a9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c471a8648204248c",
+      "right": "SITE_2e4665364c3721c4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5939",
+      "right": "annual-3ce894cd0d35f00f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-58c9dddefbac09e8",
+      "right": "SITE_2e4665364c3721c4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b8e6f9b16dbdd72f",
+      "right": "SITE_765ae07cdcbb03e4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-41f29029847f5b91",
+      "right": "SITE_97ff69780dc08fed",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e3670e2155148093",
+      "right": "SITE_2e7375248f0db108",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d738c29b0f9e07a6",
+      "right": "SITE_b40d9a0bf83cd823",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-89f77c9a621a887f",
+      "right": "SITE_611396eb54fe42bd",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ebcecf240eae2335",
+      "right": "SITE_9f2b6a9860635d2d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4105",
+      "right": "SITE_a9fb59dabbfd52e1",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-2ba6376fd1954c0d",
+      "right": "SITE_738e5b6fcc9521bb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-4336",
+      "right": "SITE_a3a96d0e78961abb",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4b6c3d6d633c4626",
+      "right": "SITE_a4551de9ee2d1457",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-a305f779c96906f1",
+      "right": "annual-431b9a9fa998420a",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-334c1bad44828b21",
+      "right": "annual-c20bb68709663134",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ebb2854cef081eba",
+      "right": "annual-c20bb68709663134",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1972357867ebe90e",
+      "right": "SITE_78f978759ed37e85",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-ed8c46e5ebad1fae",
+      "right": "SITE_bd0f96470360e191",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-909520979672158c",
+      "right": "SITE_3dc3345839e8ea8e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-18e90fc2d8332d96",
+      "right": "SITE_3dc3345839e8ea8e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4836f6fbf988373e",
+      "right": "SITE_c29105c83051c8e1",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f5bc43e2e5bbcb08",
+      "right": "SITE_673e5b4176540567",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-7b636c30e89deba8",
+      "right": "SITE_887bec52c19e3f6b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-dfe4df920b7b5765",
+      "right": "SITE_85dc9721337b52b6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-00db0961111b4461",
+      "right": "SITE_1eaa4f11af6fcc3e",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5459",
+      "right": "annual-9ea973dea0bc8833",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-2307652789c6bee7",
+      "right": "SITE_c3046393176b3b55",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-5aa0a768033905d2",
+      "right": "SITE_04209952c2d4f362",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-61035259aabb904c",
+      "right": "SITE_4cbbbd8ee846c060",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-9a39ece3b880ea8f",
+      "right": "SITE_87e23936e9a39c63",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0344790dbf950996",
+      "right": "SITE_f187b67ff564aee8",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fd632a1a836b6d75",
+      "right": "SITE_ead50c9aac96ea0f",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-90ea31b22b5bb0bc",
+      "right": "SITE_8b6ccdadb68ca69f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-87f6fd10789d0b4c",
+      "right": "SITE_eb0b3b224e24df98",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0c1960b1965d1d06",
+      "right": "SITE_63af40d4580e4267",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1b7a648a77ba77ea",
+      "right": "SITE_2de05e2edcfd76c7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c3f5bedd1b58ea3c",
+      "right": "SITE_2de05e2edcfd76c7",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-5684",
+      "right": "SITE_741ff6568d2a60ce",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5700",
+      "right": "SITE_d3f15a55876e7dfd",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-6b0bced269f2d069",
+      "right": "SITE_56c2b60fae14188c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4a06fc2de8bbbc18",
+      "right": "SITE_6248350b15a52682",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3c5e059a2f894b59",
+      "right": "SITE_79bd5e8e51b2d7f0",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0dd7143a294cd94a",
+      "right": "SITE_0b1330822186abb9",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-89ec46992026a864",
+      "right": "SITE_d3ccaa3c80844a54",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-35702e8cde6e9843",
+      "right": "SITE_9c7aa0a3781598e2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-e0b2b12c01dc3f32",
+      "right": "SITE_8072cfb16e538732",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-458003e6570af0f1",
+      "right": "SITE_d82279b7d25df8f3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5750",
+      "right": "SITE_571ac7ffea5e3a09",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-41ad1a4b7d229209",
+      "right": "SITE_0d31e661831ba300",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f907502abcde17a6",
+      "right": "SITE_cea6d2453df8f7b3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fc3a49ac442c29f2",
+      "right": "SITE_cea6d2453df8f7b3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-974693cdbd419d2a",
+      "right": "SITE_6482d8674c754142",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-62cf398de5a0fa0a",
+      "right": "SITE_6482d8674c754142",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4c07fbb05f319515",
+      "right": "SITE_bf30d79e360346df",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d056afae641a8bd9",
+      "right": "annual-point-5511",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-2ffd4a5409bb27b1",
+      "right": "SITE_72ec20c31851b1dd",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-db10c4ec3f045c9f",
+      "right": "annual-point-5405",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-fd1809abca6f4c9f",
+      "right": "SITE_482d2ba5e495d0f3",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d3974afe68b27167",
+      "right": "SITE_88621d8d1a070003",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6017",
+      "right": "TX|TX_ODESSAREGIONALMEDICALCENTER|ODESSA|79760",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4250d20f2c92b326",
+      "right": "annual-point-6021",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0d6cd9fd3107dd03",
+      "right": "SITE_9d41849ea1fbc8b2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0448c7d84fc3fc2b",
+      "right": "SITE_6248350b15a52682",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-1c98594d73219f61",
+      "right": "SITE_5e77f48a4478a86c",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6070",
+      "right": "SITE_9d41849ea1fbc8b2",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6103",
+      "right": "annual-11ac96aca3915189",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-419d2a83c74e7cc6",
+      "right": "SITE_9af436231cf20c0b",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-4d4c5045f4c04262",
+      "right": "SITE_1070b06f326a9814",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6141",
+      "right": "TX|TX_TEXASHEALTHHOSPITALFRISCO|FRISCO|75033",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-701c7db4e13c1c02",
+      "right": "SITE_1dda860fdb21efcf",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-f83ae6775e01e318",
+      "right": "SITE_489b5e7444bcd6a7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-d67734318a1bbb66",
+      "right": "SITE_5799d8a8027e0264",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-cf6ab5ca7b475eaa",
+      "right": "SITE_eb76ab73c47e4284",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6197",
+      "right": "SITE_4de677f941519e2f",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0e7c47dd32396f1e",
+      "right": "annual-point-7324",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-92573d1d7dda874f",
+      "right": "SITE_d9504bf7fbd586df",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6211",
+      "right": "SITE_d9504bf7fbd586df",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-5545",
+      "right": "annual-15f86f03bda281e7",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c0d6b651a002de06",
+      "right": "SITE_4e8aa75ef7d895c4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6344",
+      "right": "SITE_a0762af1eba78834",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-6351",
+      "right": "SITE_445a2974637ddb39",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-7ee055e429d49fae",
+      "right": "SITE_305adefc0c0781dc",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6537",
+      "right": "SITE_278c47d2a52dce74",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_2567dfdbf9a87d29",
+      "right": "annual-point-6564",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "SITE_2567dfdbf9a87d29",
+      "right": "SITE_0c42677ebbc47c7d",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a8320a7e85295a3d",
+      "right": "SITE_3e3b99de7e8f3430",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-3d738c280943d2f1",
+      "right": "SITE_76222aa860efa562",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-e23748c579994121",
+      "right": "SITE_99a5b5e52f4f2bff",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-dd692f61436a33e5",
+      "right": "SITE_84ee13ac31481ddf",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-6687",
+      "right": "SITE_370e92a5c9caf687",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-point-6715",
+      "right": "SITE_f1174a14c0fe36f5",
+      "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
+    },
+    {
+      "left": "annual-c70805d91b27d2c3",
+      "right": "SITE_2c77183721a13b29",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-401baf0f770dcd9d",
+      "right": "SITE_756fc61ecafffd64",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-a78921fbfc350bb5",
+      "right": "SITE_48510494e532c6d1",
+      "basis": "Same identified hospital feature in the public hospital layer"
+    },
+    {
+      "left": "annual-point-6796",
+      "right": "SITE_59d1153e1c5120f7",
+      "basis": "Same standardized hospital street address and ZIP"
+    },
+    {
+      "left": "annual-point-7427",
+      "right": "SITE_8dd4f7c8aa0e2c43",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-171c715ef2bda1f9",
+      "right": "SITE_e75e9635e0bf8ce4",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-0dcc7e1d0d98325e",
+      "right": "SITE_4721013c95c09215",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-c97af9150a37aa87",
+      "right": "SITE_8e20d5b05d9bf7c5",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-b4d301032d8ffef2",
+      "right": "SITE_83749a4478f70ba6",
+      "basis": "Same standardized hospital street address and city"
+    },
+    {
+      "left": "annual-point-7497",
+      "right": "SITE_7068e85d3cf2ce39",
+      "basis": "Same standardized hospital street address and city"
+    }
+  ]
+}
