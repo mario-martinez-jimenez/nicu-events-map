@@ -67,6 +67,11 @@
         s.sourceHistory.push({name,state,address,zip,city,year:annual.start+i,source:'Hospital-year panel',record:h.id});
         const review=row[14];
         if(review || basis==='Reviewed AHA signal')s.reviews.push({year:annual.start+i,name:annual.locations[loc][0],review,note,urls,record:h.id});
+        for(const [when,title,explanation,sources,group] of milestones){
+          if(group!=='Closure observed by date' || !sources.some(urlOK))continue;
+          s.events.push({kind:'closure',title,date:when,bound:true,documented:true,precision:'Last known open and first known closed records bound the closure date',
+            note:explanation,links:sources.filter(urlOK).map(url=>({url,label:new URL(url).hostname})),milestones:[],record:h.id,origin:'annual',year:annual.start+i});
+        }
         const kind=category(event),documented=basis.startsWith('Documented');
         if(!kind || (!documented && basis!=='AHA inference'))continue;
         s.events.push({kind,title:event+(direction?' · '+direction:''),date:date || String(annual.start+i),
@@ -212,7 +217,7 @@
       else if(state && data.map_geography.states[state])map.fitBounds(L.geoJSON(data.map_geography.states[state].geometry).getBounds(),{animate:false});
       else map.fitBounds(usBounds,{animate:false});
     }
-    function description(s){return s.primary?labels[s.kind]+' · '+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
+    function description(s){return s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
     function paint(){
       markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
       for(const s of placements(matches)){
@@ -342,7 +347,7 @@
       if(!s.events.length)detail.append(node('p','No opening, closure or capacity change is recorded for this NICU.','meta'));
       for(const e of s.events){
         const box=node('article',undefined,'event');box.style.setProperty('--event-color',colors[e.kind]);
-        box.append(node('strong',e.date+' · '+e.title),node('small',e.documented?'Documented source · '+e.precision:'Survey signal only · clinical date unverified'));
+        box.append(node('strong',(e.bound?'By ':'')+e.date+' · '+e.title),node('small',e.documented?'Documented source · '+e.precision:'Survey signal only · clinical date unverified'));
         if(e.kind==='capacity'){
           const summary=node('section',undefined,'capacity-summary');
           for(const [label,value] of [['Beds',e.capacity.beds],['Care level',e.capacity.level]]){

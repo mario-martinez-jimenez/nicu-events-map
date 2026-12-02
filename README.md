@@ -10,6 +10,8 @@ The underlying annual panel covers 2,712 reporting records and 37,968 hospital-y
 
 The hospital profiles include reviews of 406 original AHA closure signals and 465 opening signals across 558 reporting hospitals. The reviews link clinical findings, administrative observations and search leads. Independent clinical records added 17 milestones across 16 hospital-years, including an interruption and a resumption in a single year.
 
+The third archive review covered 348 closure and 413 opening signals across 490 reporting hospitals. It added ten dated clinical milestones and a closure observed by July 2024. The review records the geographic campus, care tier, precision of the date and links to the underlying evidence. A documented closure bound appears with “by” in the profile.
+
 Public UI: `facility-access/index.html`, `inventory.css`, `inventory.js` and `inventory-locations.json`. The reviewed coordinate CSV is downloadable from the page. State outline fills sit below USGS street-map tiles so zoomed streets remain visible; bundled Census roads provide a fallback when live tiles fail. Earlier source assets and evidence files remain available.
 
 ## Earlier shared map
