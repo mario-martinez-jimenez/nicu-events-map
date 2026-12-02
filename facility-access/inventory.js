@@ -95,12 +95,18 @@
     }
     for(const [id,s] of sites){
       s.location ||= extraLocations[id];
+      if(extraLocations[id]?.reviewed_on){
+        const p=extraLocations[id];
+        s.originalLocation=[s.address,s.city,s.state,s.zip].filter(Boolean).join(', ');
+        s.state=p.state || s.state;s.city=p.matched_city || s.city;
+        s.address=p.matched_address || s.address;s.zip=p.matched_zip || s.zip;
+      }
       if(!s.state && s.location?.state)s.state=s.location.state;
       for(const r of data.map_overview_evidence[id]?.sources || [])reference(s,r.url,r.basis);
       s.events.sort((a,b)=>b.date.localeCompare(a.date) || Number(b.documented)-Number(a.documented));
       const primary=s.events.find(e=>e.documented) || s.events[0];
       s.kind=primary?.kind || 'inventory';s.survey=Boolean(primary && !primary.documented);s.primary=primary;
-      s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases].join(' '));
+      s.search=normal([s.name,s.address,s.city,s.state,s.zip,s.county,...s.aliases,...(s.location?.additional_locations || []).flatMap(p=>[p.matched_name,p.matched_city,p.matched_address,p.matched_zip])].join(' '));
       if(s.location && (!Number.isFinite(s.location.latitude) || !Number.isFinite(s.location.longitude)))s.location=undefined;
     }
     return sites;
@@ -113,29 +119,53 @@
   globalThis.NICUInventory={prepare,unpack,filter,colors,labels};
   if(typeof document==='undefined')return;
   const el=id=>document.getElementById(id);
+  const release=document.currentScript?new URL(document.currentScript.src).searchParams.get('v'):'';
   const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const link=(parent,r)=>{if(!urlOK(r.url))return;const a=node('a',r.label);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';parent.append(a);};
   const dot=kind=>node('i',undefined,'dot '+kind);
   const number=n=>n.toLocaleString('en-US');
-  async function read(url){const response=await fetch(url);if(!response.ok)throw Error(url+' · '+response.status);return response.json();}
+  async function read(url){const response=await fetch(url+(release?'?v='+encodeURIComponent(release):''));if(!response.ok)throw Error(url+' · '+response.status);return response.json();}
   async function start(){
     // Do not quietly present a partial inventory if an input fails.
     const [payload,annual,extraLocations]=await Promise.all([read('campuses.json'),read('annual.json'),read('inventory-locations.json')]);
     const data=unpack(payload),sites=prepare(data,annual,extraLocations);
     globalThis.NICUInventory.sites=sites;
     const states=new Map(Object.entries(data.map_geography.states).map(([key,value])=>[key,value.name]));
-    for(const s of sites.values())if(s.state && !states.has(s.state))states.set(s.state,s.state==='PR'?'Puerto Rico':s.state);
+    const territories={PR:'Puerto Rico',AS:'American Samoa',MP:'Northern Mariana Islands',VI:'U.S. Virgin Islands',GU:'Guam'};
+    for(const s of sites.values())if(s.state && !states.has(s.state))states.set(s.state,territories[s.state] || s.state);
     for(const [value,label] of [...states].sort((a,b)=>a[1].localeCompare(b[1])))el('state').add(new Option(label,value));
-    const map=L.map('map',{minZoom:2,maxZoom:19,zoomSnap:.25,preferCanvas:true});
+    const map=L.map('map',{minZoom:2,maxZoom:19,zoomSnap:.25,preferCanvas:true,scrollWheelZoom:true,touchZoom:true,zoomAnimation:false,fadeAnimation:false});
     globalThis.NICUInventory.map=map;
     const usBounds=[[24.4,-125.2],[49.7,-66.6]],markers=L.layerGroup().addTo(map);
     map.fitBounds(usBounds,{animate:false});
-    for(const state of Object.values(data.map_geography.states))L.geoJSON(state.geometry,{interactive:false,style:{color:'#9eb6a9',weight:1,fillColor:'#e4ede7',fillOpacity:1}}).addTo(map);
-    L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',{minZoom:12,maxNativeZoom:16,maxZoom:19,attribution:'<a href="https://www.usgs.gov/programs/national-geospatial-program/national-map">USGS</a>'}).addTo(map);
+    // Keep the offline state fills below the street-map tiles at every zoom.
+    map.createPane('stateBackground').style.zIndex=150;
+    map.getPane('stateBackground').style.pointerEvents='none';
+    for(const state of Object.values(data.map_geography.states))L.geoJSON(state.geometry,{pane:'stateBackground',interactive:false,style:{color:'#9eb6a9',weight:1,fillColor:'#e4ede7',fillOpacity:1}}).addTo(map);
+    const tiles=L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',{minZoom:0,maxNativeZoom:19,maxZoom:19,attribution:'<a href="https://www.usgs.gov/programs/national-geospatial-program/national-map">USGS</a>'}).addTo(map);
+    const localRoads=L.layerGroup().addTo(map);let roadData,roadRequest,tilesUnavailable=false;
+    function drawFallbackRoads(){
+      localRoads.clearLayers();if(!tilesUnavailable || map.getZoom()<14)return;
+      if(!roadData){
+        roadRequest ||= read('streets.json').then(value=>{roadData=value;drawFallbackRoads();}).catch(()=>{roadRequest=null;});return;
+      }
+      const b=map.getBounds();
+      for(const [kind,name,paths] of roadData.roads){
+        for(const path of paths){
+          if(!path.some(([lon,lat])=>b.contains([lat,lon])))continue;
+          const line=L.polyline(path.map(([lon,lat])=>[lat,lon]),{interactive:false,color:kind===2?'#a3afa9':'#c49a61',weight:kind===2?2:3}).addTo(localRoads);
+          if(name)line.bindTooltip(node('span',name));
+        }
+      }
+    }
+    tiles.on('tileerror',()=>{tilesUnavailable=true;el('map-help').hidden=false;drawFallbackRoads();});
+    tiles.on('tileload',()=>{tilesUnavailable=false;el('map-help').hidden=true;localRoads.clearLayers();});
+    map.on('moveend',drawFallbackRoads);
     map.attributionControl.setPrefix(false);map.attributionControl.addAttribution('<a href="https://www.census.gov/geographies/mapping-files.html">U.S. Census Bureau</a>');
     L.control.scale({imperial:true,metric:true}).addTo(map);
     let matches=[],page=0,active='',atPoint=null;
-    const pageSize=12,positions=rows=>rows.filter(s=>s.location).map(s=>[s.location.latitude,s.location.longitude]);
+    const placements=rows=>rows.flatMap(s=>s.location?[s.location,...(s.location.additional_locations || [])].map(p=>({...s,location:{...p,additional_locations:undefined}})):[]);
+    const pageSize=12,positions=rows=>placements(rows).map(s=>[s.location.latitude,s.location.longitude]);
     function fit(){
       const points=positions(matches),state=el('state').value;
       if(points.length && (state || el('search').value.trim()))map.fitBounds(points,{padding:[35,35],maxZoom:11,animate:false});
@@ -145,7 +175,7 @@
     function description(s){return s.primary?labels[s.kind]+' · '+s.primary.date+(s.survey?' · survey signal':' · documented'):labels.inventory;}
     function paint(){
       markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
-      for(const s of matches){
+      for(const s of placements(matches)){
         const p=s.location;if(!p || !bounds.contains([p.latitude,p.longitude]))continue;
         const xy=map.project([p.latitude,p.longitude],zoom),key=zoom<13?[Math.floor(xy.x/44),Math.floor(xy.y/44)].join('/'):[p.latitude,p.longitude].join('/');
         if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s);
@@ -166,9 +196,15 @@
         const marker=L.marker(point,{title,alt:title,keyboard:true,icon:L.divIcon({html:face,className:'nicu-marker',iconSize:[size,size],iconAnchor:[size/2,size/2]})}).addTo(markers);
         marker.bindTooltip(node('span',title));
         marker.on('click',()=>{
-          if(!multiple)show(rows[0]);
-          else if(!same)map.fitBounds(points,{padding:[40,40],maxZoom:17,animate:false});
-          else{atPoint=rows;page=0;showList();}
+          if(!multiple)show(sites.get(rows[0].id),rows[0].location);
+          else if(!same){
+            const before=map.getZoom();map.fitBounds(points,{padding:[40,40],maxZoom:19,animate:false});
+            if(map.getZoom()<=before && before<19)map.setView(point,Math.min(19,before+2),{animate:false});
+          }
+          else{
+            map.setView(point,Math.max(map.getZoom(),rows.every(s=>s.location.method==='zip')?11:16),{animate:false});
+            atPoint=rows;page=0;showList();
+          }
         });
       }
     }
@@ -181,21 +217,37 @@
         button.append(node('small',[s.city,s.state,s.zip].filter(Boolean).join(' · ')));
         const label=node('span',undefined,'event-label');label.append(dot(s.kind),document.createTextNode(description(s)));button.append(label);
         if(!s.location)button.append(node('small','Location unresolved · available in inventory'));
-        button.onclick=()=>show(s);el('list').append(button);
+        button.onclick=()=>show(sites.get(s.id),s.location);el('list').append(button);
       }
       if(!rows.length)el('list').append(node('p','No matching hospitals. Clear the search or reset the map.'));
       const pages=Math.max(1,Math.ceil(rows.length/pageSize));el('page').textContent=(page+1)+' / '+pages;
       el('prev').disabled=page===0;el('next').disabled=page+1>=pages;
     }
-    function show(s){
+    function show(s,selectedPoint=s.location){
       active=s.id;el('browse').hidden=true;const detail=el('detail');detail.hidden=false;detail.replaceChildren();
       const back=node('button','← Hospital inventory','back');back.onclick=()=>{active='';showList();paint();};
-      detail.append(back,node('h2',s.name),node('p',[s.address,s.city,s.state,s.zip].filter(Boolean).join(', '),'meta'));
-      const p=s.location;
+      const p=selectedPoint;
+      detail.append(back,node('h2',s.name),node('p',[p?.matched_address || s.address,p?.matched_city || s.city,p?.state || s.state,p?.matched_zip || s.zip].filter(Boolean).join(', '),'meta'));
       if(p){
         map.setView([p.latitude,p.longitude],p.method==='zip'?11:16,{animate:false});
         detail.append(node('p',p.method==='zip'?'Approximate ZIP-area location':p.method==='street'?'Estimated street location':'Facility location','meta'));
         link(detail,{url:p.source,label:'Location reference'});
+        if(s.location.identity_source)link(detail,{url:s.location.identity_source,label:'Hospital / address evidence'});
+        detail.append(node('p',p.detail,'meta'));
+        detail.append(node('p','Latitude '+p.latitude.toFixed(6)+' · Longitude '+p.longitude.toFixed(6),'meta'));
+        if(s.location.correction_note)detail.append(node('p',s.location.correction_note,'meta'));
+        if(s.location.location_note)detail.append(node('p',s.location.location_note,'meta'));
+        if(s.location.additional_locations?.length){
+          const campuses=node('div');campuses.append(node('h3','Campuses named by this record'));
+          for(const point of [s.location,...s.location.additional_locations]){
+            const button=node('button',point.matched_name+' · '+point.matched_city);button.type='button';
+            button.onclick=()=>show(s,point);campuses.append(button);
+          }
+          detail.append(campuses);
+        }
+        if(s.originalLocation){
+          const review=node('details');review.append(node('summary','Location matching and original fields'),node('p',s.location.match_basis,'meta'),node('p','Original inventory location: '+s.originalLocation,'meta'));detail.append(review);
+        }
       }else detail.append(node('p','A reliable campus location has not yet been linked. This hospital remains in the inventory.','meta'));
       if(s.levels.size || s.beds.size){const snap=node('details');snap.append(node('summary','Directory snapshots'));
         for(const text of [...s.levels,...s.beds])snap.append(node('p',text,'meta'));detail.append(snap);}
@@ -225,7 +277,7 @@
     }
     function refresh(){
       matches=filter(sites,el('state').value,el('search').value);page=0;active='';atPoint=null;
-      const mapped=positions(matches).length,without=matches.filter(s=>s.kind==='inventory').length;
+      const mapped=matches.filter(s=>s.location).length,without=matches.filter(s=>s.kind==='inventory').length;
       el('status').textContent=number(matches.length)+' NICU listings · '+number(mapped)+' mapped · '+number(matches.length-mapped)+' locations unresolved · '+number(without)+' without a recorded event';
       showList();fit();paint();
     }
