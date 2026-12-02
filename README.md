@@ -8,6 +8,8 @@ The combined release contains 3,439 source listings: 3,439 mapped and zero witho
 
 The underlying annual panel covers 2,712 reporting records and 37,968 hospital-years (2011–2024), alongside the directory and dated monthly service evidence. Annual survey signals do not establish clinical event dates. Source details preserve closure bounds, temporary interruptions, source milestones and reviews that supersede a survey year. The inventory is a research compilation with ongoing national coverage and identity review. Raw survey responses remain in the research workbook.
 
+The hospital profiles include reviews of 406 original AHA closure signals and 465 opening signals across 558 reporting hospitals. The reviews link clinical findings, administrative observations and search leads. Independent clinical records added 17 milestones across 16 hospital-years, including an interruption and a resumption in a single year.
+
 Public UI: `facility-access/index.html`, `inventory.css`, `inventory.js` and `inventory-locations.json`. The reviewed coordinate CSV is downloadable from the page. State outline fills sit below USGS street-map tiles so zoomed streets remain visible; bundled Census roads provide a fallback when live tiles fail. Earlier source assets and evidence files remain available.
 
 ## Earlier shared map

@@ -63,13 +63,21 @@
       for(const [i,row] of h.years.entries()){
         const [loc,event,basis,direction,date,precision,signals,milestones,urls,note]=row;
         s.aliases.add(annual.locations[loc].join(' '));
-        if(basis==='Reviewed AHA signal')s.reviews.push({year:annual.start+i,note,urls});
+        const review=row[14];
+        if(review || basis==='Reviewed AHA signal')s.reviews.push({year:annual.start+i,name:annual.locations[loc][0],review,note,urls});
         const kind=category(event),documented=basis.startsWith('Documented');
         if(!kind || (!documented && basis!=='AHA inference'))continue;
         s.events.push({kind,title:event+(direction?' · '+direction:''),date:date || String(annual.start+i),
           documented,precision:precision || 'Survey year only',note:note || '',
           links:[...new Set([...urls,...milestones.flatMap(m=>m[3])])].filter(urlOK).map(url=>({url,label:new URL(url).hostname.replace(/^www\./,'')})),
           milestones,record:h.id,origin:'annual',year:annual.start+i});
+        if(documented && kind==='closure'){
+          for(const [when,title,explanation,sources] of milestones){
+            if(when<=date || !/^resumption|^reopening/i.test(title) || !sources.some(urlOK))continue;
+            s.events.push({kind:'opening',title,date:when,documented:true,precision:when.length===7?'Documented month':when.length===4?'Documented year':'Documented day',
+              note:explanation,links:sources.filter(urlOK).map(url=>({url,label:new URL(url).hostname})),milestones:[],record:h.id,origin:'annual',year:annual.start+i});
+          }
+        }
         if(!documented)s.events.at(-1).links=[{url:surveyURL,label:'AHA Annual Survey'}];
       }
       reference(s,surveyURL,'AHA Annual Survey');
@@ -251,6 +259,40 @@
       }else detail.append(node('p','A reliable campus location has not yet been linked. This hospital remains in the inventory.','meta'));
       if(s.levels.size || s.beds.size){const snap=node('details');snap.append(node('summary','Directory snapshots'));
         for(const text of [...s.levels,...s.beds])snap.append(node('p',text,'meta'));detail.append(snap);}
+      if(s.reviews.length){
+        const reviews=node('details');reviews.append(node('summary','AHA opening and closure reviews ('+s.reviews.length+')'));
+        for(const r of s.reviews.sort((a,b)=>a.year-b.year)){
+          if(!r.review){
+            reviews.append(node('p',r.year+' · '+r.note,'meta'));
+            for(const url of r.urls)link(reviews,{url,label:'Date review source'});
+            continue;
+          }
+          const [signal,finding,date,difference,note,links,comparison,admin,records,leads=[]]=r.review;
+          const row=node('article',undefined,'event');
+          row.append(node('strong',r.year+' AHA '+signal.toLowerCase()+' signal'),node('small',r.name),node('p',finding));
+          if(date){
+            const gap=Number(difference);
+            const timing=difference===''?'':gap===0?' · same year as AHA':' · '+Math.abs(gap)+' '+(Math.abs(gap)===1?'year':'years')+(gap<0?' before AHA':' after AHA');
+            row.append(node('p','Documented or related date · '+date+timing));
+          }
+          row.append(node('p',note));
+          for(const url of links.filter(urlOK))link(row,{url,label:new URL(url).hostname});
+          if(admin){
+            const more=node('details');more.append(node('summary','Administrative records'));
+            if(comparison)more.append(node('p',comparison));
+            more.append(node('p',admin));
+            for(const url of records.filter(urlOK))link(more,{url,label:new URL(url).hostname});
+            row.append(more);
+          }
+          if(leads.length){
+            const sources=node('details');sources.append(node('summary','Search leads'),node('p','These links record where the search led. A lead may cover another campus or service.'));
+            for(const [category,url] of leads)if(urlOK(url))link(sources,{url,label:category+' · '+new URL(url).hostname});
+            row.append(sources);
+          }
+          reviews.append(row);
+        }
+        detail.append(reviews);
+      }
       detail.append(node('h3','Openings, closures & capacity changes'));
       if(!s.events.length)detail.append(node('p','No opening, closure or capacity change is recorded for this NICU.','meta'));
       for(const e of s.events){
@@ -264,12 +306,6 @@
             for(const url of urls)link(item,{url,label:urlOK(url)?new URL(url).hostname:'Reference'});notes.append(item);}
           box.append(notes);}
         detail.append(box);
-      }
-      if(s.reviews.length){
-        const reviews=node('details');reviews.append(node('summary','Reviewed survey dates'));
-        for(const r of s.reviews){reviews.append(node('p',r.year+' · '+r.note,'meta'));
-          for(const url of r.urls)link(reviews,{url,label:'Date review source'});}
-        detail.append(reviews);
       }
       const refs=node('details',undefined,'references');refs.append(node('summary','Inventory references ('+s.references.length+')'));
       for(const r of s.references){const line=node('div');link(line,r);refs.append(line);}detail.append(refs);
