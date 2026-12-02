@@ -74,8 +74,8 @@
           links:[...new Set([...urls,...milestones.flatMap(m=>m[3])])].filter(urlOK).map(url=>({url,label:new URL(url).hostname.replace(/^www\./,'')})),
           milestones,record:h.id,origin:'annual',year:annual.start+i});
         if(documented && kind==='closure'){
-          for(const [when,title,explanation,sources] of milestones){
-            if(when<=date || !/^resumption|^reopening/i.test(title) || !sources.some(urlOK))continue;
+          for(const [when,title,explanation,sources,group] of milestones){
+            if(!(group==='Opening' || (when>date && /^(resumption|reopening)/i.test(title))) || !sources.some(urlOK))continue;
             s.events.push({kind:'opening',title,date:when,documented:true,precision:when.length===7?'Documented month':when.length===4?'Documented year':'Documented day',
               note:explanation,links:sources.filter(urlOK).map(url=>({url,label:new URL(url).hostname})),milestones:[],record:h.id,origin:'annual',year:annual.start+i});
           }
@@ -290,7 +290,7 @@
             for(const url of r.urls)link(reviews,{url,label:'Date review source'});
             continue;
           }
-          const [signal,finding,date,difference,note,links,comparison,admin,records,leads=[]]=r.review;
+          const [signal,finding,date,difference,note,links,comparison,admin,records,leads=[],archive,archiveLinks=[]]=r.review;
           const row=node('article',undefined,'event');
           row.append(node('strong',r.year+' AHA survey '+signal.toLowerCase()+' signal'),node('small',r.name),node('p',finding));
           if(date){
@@ -311,6 +311,11 @@
             const sources=node('details');sources.append(node('summary','Search leads'),node('p','These links record where the search led. A lead may cover another campus or service.'));
             for(const [category,url] of leads)if(urlOK(url))link(sources,{url,label:category+' · '+new URL(url).hostname});
             row.append(sources);
+          }
+          if(archive){
+            const check=node('details');check.append(node('summary','Historical archive check'),node('p',archive));
+            for(const url of archiveLinks.filter(urlOK))link(check,{url,label:'Archive lead · '+new URL(url).hostname});
+            row.append(check);
           }
           reviews.append(row);
         }
