@@ -1,0 +1,118 @@
+'use strict';
+globalThis.NICUAnnual = (() => {
+  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e;};
+  const selectOption=(select,value,text)=>select.add(new Option(text,value));
+  const clean=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const documented=r=>r.basis.startsWith('Documented');
+  const labels={'AHA inference':'Survey inference','Documented':'Independent documentation','Documented + AHA':'Independent documentation and AHA signal','Reviewed AHA signal':'Survey signal reviewed'};
+  const change=(event,direction)=>event==='Capacity change' && direction?'Capacity '+direction.toLowerCase():event;
+  const citations=(parent,urls)=>{
+    for(const url of new Set(urls)){
+      let u;try{u=new URL(url);}catch{continue;}
+      if(!['https:','http:'].includes(u.protocol))continue;
+      const a=node('a',u.hostname.replace(/^www\./,''));
+      a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+      parent.append(a,document.createTextNode(' '));
+    }
+  };
+  const surveyLink='https://www.ahadata.com/aha-annual-survey-database';
+  function prepare(payload,model){
+    const groups=new Map();
+    Object.assign(model.locations,payload.points);
+    for(const hospital of payload.hospitals){
+      const id=hospital.campus||'annual-'+hospital.id;
+      const rows=hospital.years.map(([loc,event,basis,direction,date,precision,signals,milestones,urls,note,nicu,neo,other,ahaBasis],i)=>{
+        const [name,state,address,zip,county,city]=payload.locations[loc];
+        return {year:payload.start+i,name,state,address,zip,county,city,event,basis,direction,date,precision,signals,milestones,urls,note,
+          groups:[nicu,neo,other].map(n=>payload.measurements[n]),ahaBasis,record:hospital.id};
+      });
+      if(!groups.has(id))groups.set(id,[]);
+      groups.get(id).push(...rows);
+      if(!model.sites.has(id)){
+        const r=rows.at(-1);
+        model.sites.set(id,{site_id:id,hospital_name:r.name,state:r.state,city:r.city,county:r.county,street_address:r.address,zip_code:r.zip});
+      }
+    }
+    return groups;
+  }
+  function filter(groups,state,query,year,event,basis){
+    const matches=new Map(),terms=clean(query).trim().split(/\s+/).filter(Boolean);
+    for(const [id,rows] of groups){
+      if(terms.length && !rows.some(r=>terms.every(t=>clean([r.name,r.address,r.zip,r.county,r.city,r.state].join(' ')).includes(t))))continue;
+      const selected=rows.filter(r=>(!state||r.state===state)&&(!year||r.year===Number(year))&&(!event||r.event===event)&&
+        (!basis||(basis==='documented'?documented(r):basis==='survey'?r.basis==='AHA inference':r.basis==='Reviewed AHA signal')));
+      if(selected.length)matches.set(id,selected.sort((a,b)=>b.year-a.year));
+    }
+    return matches;
+  }
+  function closures(rows){
+    return rows.filter(r=>documented(r)&&r.event==='Closure').map(r=>({date:r.date,status:'documented',name:r.name,
+      note:r.milestones[0]?.[2]||r.precision,url:r.urls[0]}));
+  }
+  function section(detail,rows,selectedRows,initialYear){
+    if(!rows?.length)return;
+    const box=node('section',null,'annual-profile');detail.append(box);
+    const byRecord=new Map();for(const r of rows){if(!byRecord.has(r.record))byRecord.set(r.record,[]);byRecord.get(r.record).push(r);}
+    const first=selectedRows?.[0]||[...rows].filter(r=>r.note||documented(r)).sort((a,b)=>b.year-a.year)[0]||rows.at(-1);
+    const record=node('select'),year=node('select'),body=node('div');
+    box.append(node('h4','Hospital-year evidence'));
+    if(byRecord.size>1){
+      const label=node('label','Reporting record ');
+      for(const [id,rs] of byRecord)selectOption(record,id,rs.at(-1).name+' · '+(rs.at(-1).address||rs.at(-1).city));
+      label.append(record);box.append(label);
+    }
+    const yl=node('label','Year ');yl.append(year);box.append(yl,body);
+    let selected=first.record;
+    function syncYears(prefer){
+      const available=byRecord.get(selected).map(r=>r.year).sort((a,b)=>b-a);
+      year.replaceChildren();
+      for(const y of available)selectOption(year,y,y);
+      year.value=String(prefer||available[0]);draw();
+    }
+    function draw(){
+      const series=byRecord.get(selected);
+      const r=series.find(r=>r.year===Number(year.value));body.replaceChildren();
+      const summary=node('div',null,'annual-summary');body.append(summary);
+      summary.append(node('strong',r.year+' · '+change(r.event,r.direction)));
+      summary.append(node('p',r.event==='Established'?'No qualifying change recorded in this hospital-year.':labels[r.basis]));
+      if(r.signals.length)summary.append(node('p','AHA survey year '+r.year+' · '+r.signals.map(s=>change(...s)).join(', ')));
+      if(documented(r))summary.append(node('p','Independently supported date '+r.date+' · '+r.precision));
+      else if(r.signals.length||r.basis==='AHA inference')summary.append(node('p','A clinical event date for this survey year has not been established.'));
+      if(r.note)summary.append(node('p',r.note));
+      for(const [date,title,note,links] of r.milestones){
+        const line=node('div',null,'annual-milestone');
+        line.append(node('strong',title||'Source record'),node('p',note));
+        if(date && date!==r.date)line.append(node('small','Date attached to this source record · '+date));
+        citations(line,links);summary.append(line);
+      }
+      if(r.urls.length)citations(summary,r.urls.filter(url=>!r.milestones.some(m=>m[3].includes(url))));
+      const timeline=series.filter(x=>documented(x)||x.note||x.milestones.length||x.basis==='Reviewed AHA signal').sort((a,b)=>a.year-b.year);
+      if(timeline.length){
+        const history=node('details');history.append(node('summary','Documented changes and survey-date reviews ('+timeline.length+')'));
+        for(const x of timeline){
+          const b=node('button',(x.date||x.year)+' · '+change(x.event,x.direction)+(x.basis==='Reviewed AHA signal'?' · reviewed survey year':''));
+          b.type='button';b.onclick=()=>{year.value=String(x.year);draw();};history.append(b);
+        }
+        body.append(history);
+      }
+      body.append(node('p',[r.name,r.address,r.city,r.state,r.zip,r.county?'County '+r.county:''].filter(Boolean).join(' · '),'geo-card-meta'));
+      const sources=node('details');sources.open=true;sources.append(node('summary','Sources for '+r.year));
+      const aha=node('div');aha.append(node('strong','AHA Annual Survey'),node('p',r.signals.length?'Annual survey classification · '+r.signals.map(s=>change(...s)).join(', '):'No separate survey change recorded for this year.'),node('small',r.ahaBasis||'No survey basis recorded.'),node('br'));citations(aha,[surveyLink]);sources.append(aha);
+      ['NICU Data','Neonatology Solutions','Other public sources'].forEach((label,i)=>{
+        const block=node('div');block.append(node('strong',label));
+        if(!r.groups[i].length)block.append(node('p','No publicly linked level, beds or staffing value for this year.'));
+        for(const [field,value,basis,urls] of r.groups[i]){
+          const p=node('p');p.append(node('span',field[0].toUpperCase()+field.slice(1)+' · '+value),node('small',basis));
+          p.append(node('small',basis.includes('assumed')?'Directory snapshot used for this estimate':'Public records reporting this measure in the source year'));
+          citations(p,urls);block.append(p);
+        }
+        sources.append(block);
+      });
+      body.append(sources);
+    }
+    if(byRecord.size>1)record.value=selected;
+    record.onchange=()=>{selected=record.value;syncYears(Number(year.value));};
+    year.onchange=draw;syncYears(initialYear||first.year);
+  }
+  return {prepare,filter,closures,section,change};
+})();

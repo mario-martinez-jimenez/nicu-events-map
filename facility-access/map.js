@@ -60,7 +60,12 @@
       const anchor=data.map_campuses[id].point_site_id;
       if(data.map_geography.locations[anchor])locations[id]=data.map_geography.locations[anchor];
     }
-    for (const r of [...data.ca_tx_facility_month_evidence,...data.additional_states_facility_month_evidence]) {
+    const archived = (data.directory_archive_observations||[]).filter(r=>r.site_id && r.listed_level).map(r=>({
+      site_id:r.site_id,month:r.capture_date.slice(0,7),state:r.state,hospital_name:r.hospital_name,
+      basis:'listed_directory_snapshot',level:r.listed_level,level_system:'Archived directory',source_url:r.source_url,
+      evidence_date:r.capture_date,reported_beds:r.listed_beds,beds_definition:'Directory-reported beds'
+    }));
+    for (const r of [...data.ca_tx_facility_month_evidence,...data.additional_states_facility_month_evidence,...archived]) {
       if (!qualified(r)) continue;
       const key = canonical(keyFor(r));
       if (!history.has(key)) history.set(key,[]);
@@ -81,11 +86,13 @@
         months.get(m).add(id);
       }
     }
-    return {history,months,sites,members,names,overview,directory:[...directory],locations,closures};
+    const reviewedSites=new Set(data.dated_service_events.filter(r=>r.site_id && sites.has(r.site_id) && r.date>='2009' && r.date<'2026').map(r=>canonical(r.site_id)));
+    for(const id of history.keys())reviewedSites.add(id);
+    return {reviewedSites,history,months,sites,members,names,overview,directory:[...directory],locations,closures};
   }
   function filtered(model, filters) {
     const {month,state,level,query}=filters;
-    const ids=filters.closureView ? model.closures.keys() : month ? model.months.get(month) || [] : model.directory;
+    const ids=filters.histories ? model.reviewedSites : filters.closureView ? model.closures.keys() : month ? model.months.get(month) || [] : model.directory;
     const terms=normalize(query).trim().split(/\s+/).filter(Boolean);
     const result=[];
     for (const id of ids) {
@@ -99,7 +106,8 @@
       const matchingClosureLevel=level && visibleClosures(model,id,month,false).some(e=>matchesLevel(e.priorLevel,level));
       if(level && filters.closureView && !visibleClosures(model,id,month,true,filters.fromYear).some(e=>matchesLevel(e.priorLevel,level)))continue;
       if (level && !filters.closureView && !matchingClosureLevel) {
-        if (!month && !matchesLevel(model.overview[id]?.level,level)) continue;
+        if (filters.histories && !model.history.get(id)?.some(r=>observedLevels(r).some(v=>matchesLevel(v,level)))) continue;
+        if (!filters.histories && !month && !matchesLevel(model.overview[id]?.level,level)) continue;
         if (month && !model.history.get(id)?.some(r=>r.month===month && observedLevels(r).some(observed=>matchesLevel(observed,level)))) continue;
       }
       result.push(id);
@@ -113,17 +121,44 @@
   const make=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
   const addOption=(node,value,label)=>node.add(new Option(label,value));
   const list=el('geo-list'),detail=el('geo-detail');
+  const annualGroups=data.annual?NICUAnnual.prepare(data.annual,model):new Map();
+  // Use the panel's clinical precision when the older closure register describes the same event.
+  for(const [id,events] of model.closures){
+    const rows=annualGroups.get(id);
+    if(!rows)continue;
+    for(const e of events){
+      const dates=rows.filter(r=>r.event==='Closure' && r.basis.startsWith('Documented') && r.date && r.year===Number(e.date.slice(0,4)));
+      if(e.status!=='documented' || new Set(dates.map(r=>r.date)).size!==1)continue;
+      const r=dates[0],oldMonth=e.date.slice(0,7);
+      if(e.date===r.date && !e.bound)continue;
+      const oldDate=e.date,wasBound=e.bound;
+      e.date=r.date;e.bound=false;
+      e.note=r.precision+'. '+(r.milestones.find(m=>m[0]===r.date)?.[2]||r.milestones[0]?.[2]||e.note)+
+        (oldDate===r.date?'':' Earlier register '+(wasBound?'upper bound':'source date')+' · '+oldDate+'.');
+      e.url=r.urls[0]||e.url;
+      if(!wasBound && oldMonth.length===7 && !events.some(x=>!x.bound && x.date.slice(0,7)===oldMonth) && !model.history.get(id)?.some(x=>x.month===oldMonth))
+        model.months.get(oldMonth)?.delete(id);
+      if(r.date.length>=7){
+        const m=r.date.slice(0,7);
+        if(!model.months.has(m))model.months.set(m,new Set());
+        model.months.get(m).add(id);
+      }
+    }
+  }
+  const annual=()=>el('geo-mode').value==='annual';
+  let annualMatches=new Map();
   const pageSize=12;
   let matches=[], group=null, active='', page=0;
   const month=()=>el('geo-mode').value==='monthly'?el('geo-month').value:'';
   const closureView=()=>['closures','closures2020'].includes(el('geo-mode').value);
   const fromYear=()=>el('geo-mode').value==='closures2020'?'2020':'';
-  const eventsFor=id=>visibleClosures(model,id,month(),closureView(),fromYear());
-  const displayName=id=>eventsFor(id)[0]?.name||model.names[id]||model.sites.get(id).hospital_name;
+  const eventsFor=id=>annual()?NICUAnnual.closures(annualMatches.get(id)||[]):visibleClosures(model,id,month(),closureView(),fromYear());
+  const displayName=id=>annual()?annualMatches.get(id)[0].name:eventsFor(id)[0]?.name||model.names[id]||model.sites.get(id).hospital_name;
   const closureLabel=e=>(e.bound?'NICU closed by ':e.status==='documented'?'NICU closed ':'Closure awaiting confirmation · ')+e.date;
   const readable=n=>n.toLocaleString('en-US');
   function levels(){
     const m=month();
+    if(el('geo-mode').value==='histories')return [...new Set([...model.history.values()].flatMap(rows=>rows.flatMap(observedLevels)))];
     if(closureView())return [...new Set([...model.closures.keys()].flatMap(id=>eventsFor(id)).map(e=>e.priorLevel).filter(Boolean))];
     const values=m ? [...(model.months.get(m)||[])].flatMap(id=>(model.history.get(id)||[]).filter(r=>r.month===m).flatMap(observedLevels)) :
       Object.values(model.overview).map(s=>s.level);
@@ -213,7 +248,7 @@
     const pts=positions(matches);
     if(pts.length && (st || closureView() || month() || el('geo-search').value.trim() || el('geo-level').value)){
       map.fitBounds(L.latLngBounds(pts),{padding:[30,30],maxZoom:11,animate:false});
-    } else if(st){
+    } else if(st && geo.states[st]){
       const outline=L.geoJSON(geo.states[st].geometry);
       map.fitBounds(outline.getBounds(),{padding:[12,12],animate:false});
     } else map.fitBounds(usBounds,{padding:[12,12],animate:false});
@@ -265,12 +300,20 @@
   function showList(){
     detail.hidden=true;el('geo-browse').hidden=false;list.replaceChildren();
     const ids=group || matches;const mapped=ids.filter(id=>model.locations[id]).length;
-    el('geo-list-title').textContent=group?'At this location':'Hospital campuses';
-    el('geo-count').textContent=readable(ids.length)+' campus listings · '+readable(mapped)+' mapped · '+readable(ids.length-mapped)+' without a map point';
+    el('geo-list-title').textContent=group?'At this location':annual()?'Hospitals in the annual panel':'Hospital campuses';
+    el('geo-count').textContent=readable(ids.length)+(annual()?' hospital listings · ':' campus listings · ')+readable(mapped)+' mapped · '+readable(ids.length-mapped)+' without a map point';
+    if(annual()){
+      const total=ids.reduce((n,id)=>n+annualMatches.get(id).length,0);
+      el('geo-count').textContent+=' · '+readable(total)+' hospital-years';
+    }
     if(group){const back=make('button','Show all results','geo-back');back.onclick=()=>{group=null;page=0;showList();};list.append(back);}
     for(const id of ids.slice(page*pageSize,(page+1)*pageSize)){
       const s=model.sites.get(id);const b=make('button',displayName(id));
-      for(const e of eventsFor(id))b.append(make('small',closureLabel(e),'closure-label'));
+      if(annual()){
+        const rows=annualMatches.get(id),r=rows[0];
+        b.append(make('small',r.year+' · '+NICUAnnual.change(r.event,r.direction)+(rows.length>1?' · '+rows.length+' matching hospital-years':'')));
+      }
+      if(!annual())for(const e of eventsFor(id))b.append(make('small',closureLabel(e),'closure-label'));
       b.append(make('small',[group?s.street_address:'',s.city,s.state,s.zip_code].filter(Boolean).join(' · ')+(model.locations[id]?'':' · No map point')));b.onclick=()=>show(id);list.append(b);
     }
     if(!ids.length)list.append(make('p','No records match these filters.'));
@@ -285,8 +328,20 @@
     const s=model.sites.get(id),p=model.locations[id],m=month();
     active=id;focus(p);detail.hidden=false;el('geo-browse').hidden=true;detail.replaceChildren();
     const back=make('button','← Hospital results','geo-back');back.onclick=()=>{active='';showList();paint();};detail.append(back,make('h3',displayName(id)));
+    if(annualGroups.has(id)){
+      const monthlyYear=m?Number(m.slice(0,4)):0;
+      const selectedYear=annual()?el('annual-year').value:monthlyYear>=2011 && monthlyYear<=2024?monthlyYear:null;
+      NICUAnnual.section(detail,annualGroups.get(id),annual()?annualMatches.get(id):null,selectedYear);
+    }
+    if(annual() && !model.members.has(id)){
+      if(p){
+        detail.append(make('p',methods[p.method]+' · '+p.latitude.toFixed(5)+', '+p.longitude.toFixed(5),'geo-card-meta'));
+        link(detail,p.source,p.detail);
+      }else detail.append(make('p','No single mapped campus could be linked to this reporting record.','geo-card-meta'));
+      detail.parentNode.scrollTop=0;paint();return;
+    }
     detail.append(make('p',[s.street_address,s.city,s.state,s.zip_code].filter(Boolean).join(', ') || 'Address unavailable','geo-card-meta'));
-    for(const e of eventsFor(id)){
+    if(!annual())for(const e of eventsFor(id)){
       const box=make('div',undefined,'closure-details');
       box.append(make('strong',closureLabel(e)),make('p',e.note));
       link(box,e.url,'Closure source');detail.append(box);
@@ -336,12 +391,28 @@
     detail.parentNode.scrollTop=0;paint();
   }
   function refresh(resetMap=true){
-    matches=filtered(model,{closureView:closureView(),fromYear:fromYear(),month:month(),state:el('geo-state').value,level:el('geo-level').value,query:el('geo-search').value});
+    if(annual()){
+      annualMatches=NICUAnnual.filter(annualGroups,el('geo-state').value,el('geo-search').value,el('annual-year').value,el('annual-event').value,el('annual-basis').value);
+      matches=[...annualMatches.keys()].sort((a,b)=>displayName(a).localeCompare(displayName(b))||a.localeCompare(b));
+    }else matches=filtered(model,{histories:el('geo-mode').value==='histories',closureView:closureView(),fromYear:fromYear(),month:month(),state:el('geo-state').value,level:el('geo-level').value,query:el('geo-search').value});
     active='';group=null;page=0;if(resetMap)fit();showList();paint();
-    el('geo-level').parentElement.hidden=false;
+    el('geo-level').parentElement.hidden=annual();
+    if(el('annual-controls'))el('annual-controls').hidden=!annual();
     el('geo-pending-key').hidden=!closureView();
-    el('geo-view-help').textContent=closureView()?'Filled red marks a documented NICU closure. A red outline marks a register entry awaiting confirmation. Select a campus for its date and source.':month()?'Choose a month to see campuses with dated roster or clinical evidence. A missing pin means this view has no qualifying observation to display.':'The directory includes listed NICUs and documented closures from 2011–2023. Choose the closures view to isolate those campuses and see reports awaiting confirmation. Search by hospital, city or ZIP in either view.';
-    el('geo-foot').textContent=closureView()?(fromYear()||'2011')+'–2023 inclusive. The map counts each campus once. Temporary interruptions and relocations have their own entries in the service histories.':month()?'State-roster and clinical observations for the selected month. Red marks a documented closure in that month. The map uses available directory locations. Other source series are in the tables below.':'This overview includes Level II–IV listings and documented closures. Green marks other listings. Dates and sources appear in each profile. ZIP markers show an approximate location.';
+    el('geo-view-help').textContent=el('geo-mode').value==='histories'?'Select a campus for its dated history. The level filter uses dated observations across the study period.':closureView()?'Filled red marks a documented NICU closure. A red outline marks a register entry awaiting confirmation. Select a campus for its date and source.':month()?'Choose a month to see campuses with dated state, hospital or directory evidence. A missing pin means this view has no qualifying observation to display.':'The directory includes listed NICUs and documented closures from 2011–2023. Choose the closures view to isolate those campuses and see reports awaiting confirmation. Search by hospital, city or ZIP in either view.';
+    el('geo-foot').textContent=el('geo-mode').value==='histories'?'A point identifies a campus with historical evidence. Each profile distinguishes clinical events, dated observations and state certificate entries.':closureView()?(fromYear()||'2011')+'–2023 inclusive. The map counts each campus once. Temporary interruptions and relocations have their own entries in the service histories.':month()?'State, hospital and archived directory observations for the selected month. A directory capture dates the listing only. Red marks a documented closure in that month. The map uses available directory locations. Other source series are in the tables below.':'This overview includes Level II–IV listings and documented closures. Green marks other listings. Dates and sources appear in each profile. ZIP markers show an approximate location.';
+    annualHelp();
+  }
+  function annualHelp(){
+    if(!annual())return;
+    el('geo-view-help').textContent='Select a hospital to compare its AHA survey year with the independently documented date. Choose All evidence to search every reporting hospital. Each linked hospital has one point across years and sources. Unresolved locations stay in the results list.';
+    el('geo-foot').textContent='Filled red marks a documented interruption, closure or transfer out of a campus classified as Closure in the selected years. A hospital may later have reopened. Other markers show location precision.';
+  }
+  if(annualGroups.size){
+    for(let y=2024;y>=2011;y--)addOption(el('annual-year'),y,y);
+    for(const id of ['annual-year','annual-event','annual-basis'])el(id).onchange=()=>{refresh();};
+    const extra=new Set([...annualGroups.values()].flat().map(r=>r.state).filter(st=>st&&!geo.states[st]));
+    for(const st of [...extra].sort())addOption(el('geo-state'),st,st==='PR'?'Puerto Rico':st);
   }
   for(const [st,state] of Object.entries(geo.states).sort((a,b)=>a[1].name.localeCompare(b[1].name)))addOption(el('geo-state'),st,state.name);
   for(let y=2009;y<=2025;y++)for(let i=1;i<=12;i++){const v=y+'-'+String(i).padStart(2,'0');addOption(el('geo-month'),v,v);}

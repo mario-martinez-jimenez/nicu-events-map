@@ -38,13 +38,16 @@
     }
     return {sites,urls,supporting};
   }
+  function directoryLabel(r) {
+    return (r.directory_profile_url||'').includes('nicudata.com/entry/') ? 'NICU Data archived profile' : 'Neonatology Solutions archived roster';
+  }
   function history(t, sources) {
     const records=[],events=[];
     function add(a,b,scheme,level,source,note,bed){
       if(valid(a)&&valid(level))records.push({a,b,scheme,level,source,note,bed});
     }
     for(const r of t.clinical_month_evidence||[]){
-      add(r.start,r.end,'Clinical or institutional report',r.level,r.source_url,[words(r.status),words(r.precision),r.note].filter(Boolean).join(' · '),r.beds);
+      add(r.start,r.end,r.source_type||'Clinical or institutional report',r.level,r.source_url,[words(r.status),words(r.precision),r.note].filter(Boolean).join(' · '),r.beds);
       if(['closure_effective','designation_effective'].includes(r.status))events.push({date:r.start,title:words(r.status),detail:r.note,urls:[r.source_url,r.corroborating_url]});
     }
     for(const r of t.state_roster_observations||[])if(r.source_quality==='transcribed')
@@ -54,7 +57,7 @@
     for(const r of t.california_financial_neonatal_pilot||[])
       add(r.report_period_end,'','California CCS financial report',r.ccs_category_reported,sources.urls.get(r.source_id),r.link_status,r.licensed_neonatal_beds_period_end);
     for(const r of t.directory_archive_observations||[])
-      add(r.capture_date,'','Archived directory',r.listed_level,r.source_url,r.match_basis,r.listed_beds);
+      add(r.capture_date,'',directoryLabel(r),r.listed_level,r.source_url,r.match_basis,r.listed_beds);
     for(const r of t.validated_service_episodes||[])
       add(r.valid_from,r.valid_to,r.level_standard,r.normalized_level,sources.urls.get(r.level_evidence_id),r.operating_status,'');
     for(const r of t.reviewed_source_facts||[]){
@@ -90,11 +93,11 @@
     for(const r of t.state_roster_observations||[])if(r.source_quality==='transcribed')
       observe(r.level_system+' roster level',r.date,'',r.level,r.source_url);
     for(const r of t.directory_archive_observations||[])if(r.listed_level)
-      observe('Archived directory level',r.capture_date,'',r.listed_level,r.source_url);
+      observe(directoryLabel(r)+' level',r.capture_date,'',r.listed_level,r.source_url);
     for(const r of t.pa_neonatal_units||[])
       observe('PA Level '+r.unit_level+' licensed beds',r.start,r.end,r.licensed_beds,r.source_url);
     for(const r of t.clinical_month_evidence||[]){
-      if(r.level)observe('Level in clinical reports',r.start,r.end,r.level,r.source_url);
+      if(r.level)observe(r.source_type||'Level in clinical reports',r.start,r.end,r.level,r.source_url);
       if(valid(r.beds)&&r.beds_definition)observe('Beds · '+words(r.beds_definition),r.start,r.end,r.beds,r.source_url);
     }
     for(const [key,dates] of series){
@@ -206,7 +209,7 @@
       for(const r of t.clinical_month_evidence||[])if(r.level && r.status==='level_history_reported')
         line(evidence,r.start,'Reported level history','The source describes a Level '+r.level+' NICU in this interval.',[['Historical source',r.source_url]],period(briefDate(r.start),briefDate(r.end)));
       for(const r of t.directory_archive_observations||[])if(r.listed_level)
-        line(evidence,r.capture_date,'Directory listing','The archived directory listed Level '+r.listed_level+'.',[['Archived directory',r.source_url]]);
+        line(evidence,r.capture_date,'Directory listing','The archived directory listed Level '+r.listed_level+'.',[[directoryLabel(r),r.source_url],['Common Crawl index',r.crawl_index]]);
       baseline=earliest(evidence);
     }
     const unique=items=>[...new Map(items.map(x=>[[x.date,x.kind,x.text,x.links[0].url].join('|'),x])).values()];
@@ -283,9 +286,11 @@
     if(t.campus_history_searches?.length){
       more(root,'Searches for this hospital’s history',section=>{
         const searches=t.campus_history_searches;
-        section.append(el('p',searches[0].search_date+' · '+searches[0].outcome));
-        if(searches[0].scope_note)section.append(el('p',searches[0].scope_note));
         for(const row of searches){
+          section.append(el('p',row.search_date+' · '+row.outcome));
+          if(row.scope_note)section.append(el('p',row.scope_note));
+          if(row.provider_attempt)link(section,row.provider_attempt,'Provider website checked');
+          for(const url of row.leads||[])link(section,url,'Search result · '+new URL(url).hostname);
           section.append(el('p',row.query));
           for(const url of row.attempted_urls.split(' | ').filter(Boolean))link(section,url,'Page checked · '+new URL(url).hostname);
         }
