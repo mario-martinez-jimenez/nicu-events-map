@@ -8,10 +8,10 @@
   "repeated_observation_copies_combined": 5130,
   "hospital_years_before": 37968,
   "hospital_years_after": 37968,
-  "review_entries_before": 887,
-  "review_entries_after": 887,
-  "aha_survey_reviews_before": 871,
-  "aha_survey_reviews_after": 871,
+  "review_entries_before": 917,
+  "review_entries_after": 917,
+  "aha_survey_reviews_before": 917,
+  "aha_survey_reviews_after": 917,
   "identity_matches": [
     {
       "left": "annual-point-1328",
