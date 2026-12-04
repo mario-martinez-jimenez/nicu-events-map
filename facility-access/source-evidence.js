@@ -119,7 +119,7 @@ globalThis.NICUSourceEvidence=(()=>{
       section.append(group);
     }
     detail.append(section);
-    if(s.annualRows?.length)NICUAnnual.section(section,s.annualRows,undefined,Math.max(...s.annualRows.map(r=>r.year)));
+    if(s.annualRows?.length)NICUAnnual.section(section,s.annualRows,undefined,Math.max(...s.annualRows.map(r=>r.year)),s);
   }
   return {attach,section,deduplicate,observationKey,historyObservations};
 })();

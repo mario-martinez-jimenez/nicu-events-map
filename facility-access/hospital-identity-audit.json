@@ -1,7 +1,7 @@
 {
   "source_listings": 3439,
-  "hospital_locations": 2314,
-  "mapped": 2314,
+  "hospital_locations": 2313,
+  "mapped": 2313,
   "source_observations_before": 56083,
   "source_observations_after": 56083,
   "display_observations": 50953,
@@ -1379,6 +1379,16 @@
       "basis": "Reviewed identity: Children’s Hospital of Wisconsin / Children’s Wisconsin entries refer to the same Milwaukee children’s hospital; Froedtert adult hospital remains separate."
     },
     {
+      "left": "SITE_daf7193dc5c10e10",
+      "right": "SITE_31e31c24ca6feb1c",
+      "basis": "Reviewed identity: Both named UAMS NICU profiles describe 4301 West Markham Street. The NICU Data entry inherited St. Vincent’s address; correct it and retain one UAMS dot. St. Vincent remains a separate hospital."
+    },
+    {
+      "left": "SITE_d92f9d1860e8681b",
+      "right": "annual-e9e393764eb32270",
+      "basis": "Reviewed identity: Prince George’s Hospital Center in Cheverly was replaced by UM Capital Region Medical Center in Largo on June 12, 2021. Keep one replacement-hospital dot, retaining the old-campus closure, Level III suspension and continuing Level II nursery as history."
+    },
+    {
       "left": "SITE_acbdbe1d6bcb1910",
       "right": "SITE_7a15e62710d87468",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
@@ -2746,11 +2756,6 @@
     {
       "left": "annual-c0e52bcf71e732c5",
       "right": "SITE_79b0b99184fbf57a",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "annual-906bd0e5a5ebfe5d",
-      "right": "SITE_daf7193dc5c10e10",
       "basis": "Same standardized hospital street address and city"
     },
     {

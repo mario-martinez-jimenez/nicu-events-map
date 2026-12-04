@@ -11,6 +11,55 @@
     /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
   // These are proposals, unrelated service changes or unreviewed claims, not NICU events.
   const excluded = /announcement|under review|proposed|scheduled|obstetric|hospital reopening|campus opening|announced effective/i;
+  const asOf='2026-12-04';
+  function period(date){
+    const value=String(date||'');if(!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(value))return null;
+    const start=value.length===4?value+'-01-01':value.length===7?value+'-01':value;
+    const end=value.length===4?value+'-12-31':value.length===7?new Date(Date.UTC(Number(value.slice(0,4)),Number(value.slice(5,7)),0)).toISOString().slice(0,10):value;
+    return {start,end};
+  }
+  function statusAt(site,when=asOf){
+    const until=period(when)?.end||asOf;
+    const events=[...(site.events||[]),...(site.operatingEvents||[])].filter(e=>e.documented&&['opening','closure'].includes(e.kind)&&period(e.date)?.end<=until&&e.links?.some(l=>urlOK(l.url)));
+    const openings=events.filter(e=>e.kind==='opening');
+    // A survey opening, directory listing, capacity change or silent year cannot
+    // end a closure. A partial date must establish that reopening came later.
+    const transfer=e=>/transfer|relocation/i.test([e.title,e.note,...(e.milestones||[]).flatMap(m=>[m[1],m[2]])].join(' '));
+    const reopened=(closed,open)=>period(open.date).start>period(closed.date).end ||
+      (open.date===closed.date && ((open.date.length===10&&open.links.some(a=>closed.links.some(b=>a.url===b.url)))||/reopen|resumption/i.test(open.title))) ||
+      (transfer(closed)&&transfer(open)&&period(open.date).start<=period(closed.date).end&&period(open.date).end>=period(closed.date).start&&open.links.some(a=>closed.links.some(b=>a.url===b.url)));
+    const pending=events.filter(e=>e.kind==='closure'&&!openings.some(o=>reopened(e,o))).sort((a,b)=>b.date.localeCompare(a.date));
+    if(pending.length){
+      const event=pending[0],admissions=/admissions suspended/i.test(event.title);
+      return {state:admissions?'admissions_suspended':'closed',label:admissions?'Admissions suspended':'Closed',event,
+        note:admissions?'New admissions remain suspended in the documented record; care for existing patients may continue.':'Closure carried forward; no subsequent NICU reopening is documented in the linked event record.'};
+    }
+    const event=openings.sort((a,b)=>b.date.localeCompare(a.date))[0];
+    return event?{state:'open',label:events.some(e=>e.kind==='closure')?'Reopened / service resumed':'Opening documented',event,note:'Based on the documented NICU opening, resumption or receiving-campus transfer; this does not independently verify operation on every later day.'}:
+      {state:'unknown',label:'Operating status unverified',note:'No documented NICU opening or closure establishes operating status for this date.'};
+  }
+  function levelAt(site,when=asOf){
+    const until=period(when)?.end||asOf;
+    let rows=(site.observations||[]).filter(r=>r.measure==='Care level'&&(r.start==='Undated'||period(r.start)?.start<=until));
+    for(const year of site.annualRows||[])for(const [i,group] of year.groups.entries())for(const [field,value,basis,urls] of group){
+      const date=/observed\s+(\d{4}(?:-\d{2})?(?:-\d{2})?)/i.exec(basis)?.[1];
+      if(field==='level'&&date&&period(date)?.start<=until)rows.push({value,start:date,source:['NICU Data','Neonatology Solutions','Other public sources'][i],basis,urls});
+    }
+    const dated=rows.filter(r=>period(r.start));
+    if(dated.length){const last=dated.map(r=>r.start).sort().at(-1);rows=dated.filter(r=>r.start===last);}
+    if(!rows.length){
+      const years=(site.annualRows||[]).filter(r=>r.year<=Number(until.slice(0,4))).sort((a,b)=>b.year-a.year);
+      const year=years.find(r=>r.groups.some(g=>g.some(m=>m[0]==='level')))?.year;
+      rows=years.filter(r=>r.year===year).flatMap(r=>r.groups.flatMap((g,i)=>g.filter(m=>m[0]==='level').map(([,value,basis,urls])=>({value,start:String(r.year),source:['NICU Data','Neonatology Solutions','Other public sources'][i],basis,urls,panel:true}))));
+    }
+    const values=[...new Set(rows.map(r=>{
+      const v=String(r.value).replace(/^level\s*/i,'').trim(),romans={'2':'II','3':'III','4':'IV'};
+      return /^(?:[IVX]+[A-C]?|[1-4])$/i.test(v)?'Level '+(romans[v]||v.toUpperCase()):v;
+    }))];
+    const date=rows[0]?.start||'',qualifier=rows.some(r=>r.panel)?'panel estimate; see source basis':/snapshot|directory/i.test(rows.map(r=>r.basis+' '+r.source).join(' '))?'source snapshot':'source-reported';
+    return {known:values.length>0,values,date,qualifier,rows,urls:[...new Set(rows.flatMap(r=>r.urls||[]))],
+      text:values.length?values.join(' / ')+(values.length>1?' (sources differ)':'')+' · '+date+' · '+qualifier:'Unknown · no linked public level measurement'};
+  }
   function unpack(payload){
     const data = {...payload.map};
     for(const [name,[columns,values,rows]] of Object.entries(payload.tables))
@@ -144,6 +193,13 @@
     }
     if(!combine)return sites;
     const result=NICUHospitalIdentity.consolidate(sites,identityReviews);
+    for(const s of result.values()){
+      s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
+      s.operating=statusAt(s);s.reportedLevel=levelAt(s);
+      if(s.operating.state==='closed'||s.operating.state==='admissions_suspended')s.primary=s.operating.event;
+      else if(s.operating.state==='open'&&s.primary?.kind==='closure')s.primary=s.operating.event;
+      s.kind=s.primary?.kind||'inventory';s.survey=Boolean(s.primary&&!s.primary.documented);
+    }
     for(const h of annual?.hospitals||[]){
       const target=identityReviews.annual_assignments?.[h.id]||(h.campus?canonical(h.campus):'annual-'+h.id),hospital=result.get(target);
       if(hospital){result.sourceToHospital.set('annual-'+h.id,hospital.id);result.sourceToHospitals.set('annual-'+h.id,[...new Set([...(result.sourceToHospitals.get('annual-'+h.id)||[]),hospital.id])]);}
@@ -155,7 +211,7 @@
     return [...sites.values()].filter(s=>(!state || s.state===state) && terms.every(t=>s.search.split(/\s+/).some(word=>word.startsWith(t))))
       .sort((a,b)=>a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
   }
-  globalThis.NICUInventory={prepare,unpack,filter,colors,labels};
+  globalThis.NICUInventory={prepare,unpack,filter,colors,labels,statusAt,levelAt,period,asOf};
   if(typeof document==='undefined')return;
   const el=id=>document.getElementById(id);
   const release=document.currentScript?new URL(document.currentScript.src).searchParams.get('v'):'';
@@ -217,7 +273,7 @@
       else if(state && data.map_geography.states[state])map.fitBounds(L.geoJSON(data.map_geography.states[state].geometry).getBounds(),{animate:false});
       else map.fitBounds(usBounds,{animate:false});
     }
-    function description(s){return s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
+    function description(s){return (s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory)+' · Reported NICU level: '+s.reportedLevel.text;}
     function paint(){
       markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
       for(const s of placements(matches)){
@@ -303,6 +359,11 @@
         history.append(node('p','Reporting addresses retain their source dates; an address change alone does not establish a clinical relocation date.','meta'));detail.append(history);
       }
       if(s.sourceNotes?.length){const identity=node('details');identity.append(node('summary','Hospital identity and source matching'));for(const note of s.sourceNotes){identity.append(node('p',note,'meta'));if(/system-level values|not allocated to either campus/i.test(note))detail.append(node('p',note,'meta'));}detail.append(identity);}
+      const operating=node('section',undefined,'operating-summary');
+      operating.append(node('strong','NICU status: '+s.operating.label),node('p',s.operating.note,'meta'),node('strong','Reported NICU level: '+s.reportedLevel.text));
+      if(s.operating.event){operating.append(node('p','Status evidence: '+s.operating.event.date+' · '+s.operating.event.title+' · '+(s.operating.event.precision||'Source date'),'meta'));for(const r of s.operating.event.links)link(operating,r);}
+      if(s.operating.state==='closed'||s.operating.state==='admissions_suspended')operating.append(node('p','Level listings are retained as source history. A later listing does not establish reopening or resumed admissions.','meta'));
+      for(const url of s.reportedLevel.urls)link(operating,{url,label:'NICU level source'});detail.append(operating);
       NICUSourceEvidence.section(detail,s,{node,link});
       if(s.reviews.length){
         const reviews=node('details');reviews.append(node('summary','AHA survey opening and closure reviews ('+s.reviews.length+')'));

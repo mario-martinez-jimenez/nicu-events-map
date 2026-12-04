@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-04",
   "scope": "All profiles and capacity cards in this public map snapshot",
   "passed": true,
   "summary": {
-    "hospital_profiles": 2314,
+    "hospital_profiles": 2313,
     "direct_observations": 56083,
     "annual_bed_level_measurements": 73123,
     "direct_undated_observations": 2397,
     "history_contributors_checked": 128739,
     "profiles_without_beds": 726,
-    "profiles_without_levels": 729,
-    "profiles_without_either": 670,
+    "profiles_without_levels": 730,
+    "profiles_without_either": 671,
     "capacity_events": 1788,
     "documented_capacity_events": 60,
     "survey_capacity_signals": 1728,
@@ -490,6 +490,13 @@
     {
       "id": "annual-point-1519",
       "hospital": "CHI St. Vincent Hot Springs",
+      "state": "AR",
+      "beds_available": false,
+      "level_available": false
+    },
+    {
+      "id": "annual-906bd0e5a5ebfe5d",
+      "hospital": "CHI St. Vincent Infirmary",
       "state": "AR",
       "beds_available": false,
       "level_available": false
@@ -2453,13 +2460,6 @@
       "state": "MD",
       "beds_available": false,
       "level_available": false
-    },
-    {
-      "id": "annual-e9e393764eb32270",
-      "hospital": "University of Maryland Capital Region Medical Center",
-      "state": "MD",
-      "beds_available": false,
-      "level_available": true
     },
     {
       "id": "annual-point-2484",
@@ -6332,22 +6332,6 @@
       "hospital": "St. Bernards Medical Center",
       "date": "2014",
       "title": "Capacity change · Increase",
-      "documented": false,
-      "beds": "Before/after bed counts are not provided with this public survey signal.",
-      "level": "A care-level change is not established by this survey signal.",
-      "note": "",
-      "sources": [
-        "https://www.ahadata.com/aha-annual-survey-database"
-      ],
-      "bed_numbers_reported": false,
-      "level_transition_reported": false,
-      "level_change_reported": false
-    },
-    {
-      "id": "SITE_daf7193dc5c10e10",
-      "hospital": "UAMS - University of Arkansas for Medical Sciences",
-      "date": "2016",
-      "title": "Capacity change · Decrease",
       "documented": false,
       "beds": "Before/after bed counts are not provided with this public survey signal.",
       "level": "A care-level change is not established by this survey signal.",
@@ -16233,8 +16217,26 @@
       "level_change_reported": false
     },
     {
-      "id": "SITE_d92f9d1860e8681b",
-      "hospital": "University of Maryland Prince George’s Hospital Center",
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
+      "date": "2020-10",
+      "title": "Capacity change · Decrease",
+      "documented": true,
+      "beds": "Bed change not reported.",
+      "level": "Level III services suspended → Level II special care nursery continued.",
+      "note": "The Cheverly campus retained neonatal care at Level II; this was not a complete NICU-service closure.",
+      "sources": [
+        "https://mhcc.maryland.gov/mhcc/pages/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf",
+        "https://mhcc.maryland.gov/mhcc/pages/home/meeting_schedule/documents/presentations/2023/20230518/Ag5a_NICU.pdf",
+        "https://mhcc.maryland.gov/mhcc/pages/hcfs/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": true,
+      "level_change_reported": true
+    },
+    {
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
       "date": "2020-10",
       "title": "Level III suspension and downgrade",
       "documented": true,
@@ -16251,8 +16253,8 @@
       "level_change_reported": true
     },
     {
-      "id": "SITE_d92f9d1860e8681b",
-      "hospital": "University of Maryland Prince George’s Hospital Center",
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
       "date": "2020-10",
       "title": "Level change",
       "documented": true,
@@ -16267,6 +16269,70 @@
       "bed_numbers_reported": false,
       "level_transition_reported": true,
       "level_change_reported": true
+    },
+    {
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
+      "date": "2019",
+      "title": "Capacity change · Increase",
+      "documented": false,
+      "beds": "Before/after bed counts are not provided with this public survey signal.",
+      "level": "A care-level change is not established by this survey signal.",
+      "note": "",
+      "sources": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": false,
+      "level_change_reported": false
+    },
+    {
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
+      "date": "2017",
+      "title": "Capacity change · Increase",
+      "documented": false,
+      "beds": "Before/after bed counts are not provided with this public survey signal.",
+      "level": "A care-level change is not established by this survey signal.",
+      "note": "",
+      "sources": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": false,
+      "level_change_reported": false
+    },
+    {
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
+      "date": "2016",
+      "title": "Capacity change · Decrease",
+      "documented": false,
+      "beds": "Before/after bed counts are not provided with this public survey signal.",
+      "level": "A care-level change is not established by this survey signal.",
+      "note": "",
+      "sources": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": false,
+      "level_change_reported": false
+    },
+    {
+      "id": "annual-e9e393764eb32270",
+      "hospital": "University of Maryland Capital Region Medical Center",
+      "date": "2014",
+      "title": "Capacity change · Decrease",
+      "documented": false,
+      "beds": "Before/after bed counts are not provided with this public survey signal.",
+      "level": "A care-level change is not established by this survey signal.",
+      "note": "",
+      "sources": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": false,
+      "level_change_reported": false
     },
     {
       "id": "SITE_288851032f3870f5",
@@ -31537,6 +31603,22 @@
       "level_change_reported": false
     },
     {
+      "id": "annual-906bd0e5a5ebfe5d",
+      "hospital": "CHI St. Vincent Infirmary",
+      "date": "2016",
+      "title": "Capacity change · Decrease",
+      "documented": false,
+      "beds": "Before/after bed counts are not provided with this public survey signal.",
+      "level": "A care-level change is not established by this survey signal.",
+      "note": "",
+      "sources": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": false,
+      "level_change_reported": false
+    },
+    {
       "id": "annual-c025555caef4a621",
       "hospital": "Northwest Medical Center - Springdale",
       "date": "2019",
@@ -32500,88 +32582,6 @@
       "id": "annual-point-2406",
       "hospital": "Willis Knighton North",
       "date": "2012",
-      "title": "Capacity change · Decrease",
-      "documented": false,
-      "beds": "Before/after bed counts are not provided with this public survey signal.",
-      "level": "A care-level change is not established by this survey signal.",
-      "note": "",
-      "sources": [
-        "https://www.ahadata.com/aha-annual-survey-database"
-      ],
-      "bed_numbers_reported": false,
-      "level_transition_reported": false,
-      "level_change_reported": false
-    },
-    {
-      "id": "annual-e9e393764eb32270",
-      "hospital": "University of Maryland Capital Region Medical Center",
-      "date": "2020-10",
-      "title": "Capacity change · Decrease",
-      "documented": true,
-      "beds": "Bed change not reported.",
-      "level": "Level III services suspended → Level II special care nursery continued.",
-      "note": "The Cheverly campus retained neonatal care at Level II; this was not a complete NICU-service closure.",
-      "sources": [
-        "https://mhcc.maryland.gov/mhcc/pages/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf",
-        "https://mhcc.maryland.gov/mhcc/pages/home/meeting_schedule/documents/presentations/2023/20230518/Ag5a_NICU.pdf",
-        "https://mhcc.maryland.gov/mhcc/pages/hcfs/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf"
-      ],
-      "bed_numbers_reported": false,
-      "level_transition_reported": true,
-      "level_change_reported": true
-    },
-    {
-      "id": "annual-e9e393764eb32270",
-      "hospital": "University of Maryland Capital Region Medical Center",
-      "date": "2019",
-      "title": "Capacity change · Increase",
-      "documented": false,
-      "beds": "Before/after bed counts are not provided with this public survey signal.",
-      "level": "A care-level change is not established by this survey signal.",
-      "note": "",
-      "sources": [
-        "https://www.ahadata.com/aha-annual-survey-database"
-      ],
-      "bed_numbers_reported": false,
-      "level_transition_reported": false,
-      "level_change_reported": false
-    },
-    {
-      "id": "annual-e9e393764eb32270",
-      "hospital": "University of Maryland Capital Region Medical Center",
-      "date": "2017",
-      "title": "Capacity change · Increase",
-      "documented": false,
-      "beds": "Before/after bed counts are not provided with this public survey signal.",
-      "level": "A care-level change is not established by this survey signal.",
-      "note": "",
-      "sources": [
-        "https://www.ahadata.com/aha-annual-survey-database"
-      ],
-      "bed_numbers_reported": false,
-      "level_transition_reported": false,
-      "level_change_reported": false
-    },
-    {
-      "id": "annual-e9e393764eb32270",
-      "hospital": "University of Maryland Capital Region Medical Center",
-      "date": "2016",
-      "title": "Capacity change · Decrease",
-      "documented": false,
-      "beds": "Before/after bed counts are not provided with this public survey signal.",
-      "level": "A care-level change is not established by this survey signal.",
-      "note": "",
-      "sources": [
-        "https://www.ahadata.com/aha-annual-survey-database"
-      ],
-      "bed_numbers_reported": false,
-      "level_transition_reported": false,
-      "level_change_reported": false
-    },
-    {
-      "id": "annual-e9e393764eb32270",
-      "hospital": "University of Maryland Capital Region Medical Center",
-      "date": "2014",
       "title": "Capacity change · Decrease",
       "documented": false,
       "beds": "Before/after bed counts are not provided with this public survey signal.",

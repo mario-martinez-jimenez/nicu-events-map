@@ -49,7 +49,7 @@ globalThis.NICUAnnual = (() => {
     return rows.filter(r=>documented(r)&&r.event==='Closure').map(r=>({date:r.date,status:'documented',name:r.name,
       note:r.milestones[0]?.[2]||r.precision,url:r.urls[0]}));
   }
-  function section(detail,rows,selectedRows,initialYear){
+  function section(detail,rows,selectedRows,initialYear,profile){
     if(!rows?.length)return;
     const box=node('section',null,'annual-profile');detail.append(box);
     const byRecord=new Map();for(const r of rows){if(!byRecord.has(r.record))byRecord.set(r.record,[]);byRecord.get(r.record).push(r);}
@@ -63,18 +63,29 @@ globalThis.NICUAnnual = (() => {
     }
     const yl=node('label','Year ');yl.append(year);box.append(yl,body);
     let selected=first.record;
+    const status=y=>profile&&globalThis.NICUInventory?NICUInventory.statusAt(profile,String(y)):null;
+    const yearLabel=r=>{const state=status(r.year);return state&&state.state!=='unknown'?state.label:change(r.event==='Established'?'No new event':r.event,r.direction);};
     function syncYears(prefer){
       const available=byRecord.get(selected).map(r=>r.year).sort((a,b)=>b-a);
       year.replaceChildren();
-      for(const y of available)selectOption(year,y,y);
-      year.value=String(prefer||available[0]);draw();
+      for(const y of [...new Set(available)])selectOption(year,y,y+' · '+yearLabel(byRecord.get(selected).find(r=>r.year===y)));
+      year.value=String(available.includes(Number(prefer))?prefer:available[0]);draw();
     }
     function draw(){
       const series=byRecord.get(selected);
       const r=series.find(r=>r.year===Number(year.value));body.replaceChildren();
       const summary=node('div',null,'annual-summary');body.append(summary);
-      summary.append(node('strong',r.year+' · '+change(r.event,r.direction)));
-      summary.append(node('p',r.event==='Established'?'No qualifying change recorded in this hospital-year.':labels[r.basis]));
+      const operating=status(r.year);
+      summary.append(node('strong',r.year+' · '+yearLabel(r)));
+      if(operating){
+        summary.append(node('p','NICU operating status at year end: '+operating.label));
+        summary.append(node('p',operating.note));
+        if(operating.event){summary.append(node('p','Status evidence: '+operating.event.date+' · '+operating.event.title+' · '+(operating.event.precision||'Source date')));citations(summary,operating.event.links.map(l=>l.url));}
+        const level=NICUInventory.levelAt(profile,String(r.year));summary.append(node('p','Reported NICU level: '+level.text));citations(summary,level.urls);
+        if(operating.state==='closed'||operating.state==='admissions_suspended')summary.append(node('p','Source measurements remain below as history; they do not establish reopening.'));
+      }
+      summary.append(node('p','Hospital-year event: '+(r.event==='Established'?'No new qualifying event':change(r.event,r.direction))));
+      if(r.event!=='Established')summary.append(node('p',labels[r.basis]));
       if(r.signals.length)summary.append(node('p','AHA survey year '+r.year+' · '+r.signals.map(s=>change(...s)).join(', ')));
       if(documented(r))summary.append(node('p','Independently supported date '+r.date+' · '+r.precision));
       else if(r.signals.length||r.basis==='AHA inference')summary.append(node('p','A clinical event date for this survey year has not been established.'));
@@ -102,11 +113,11 @@ globalThis.NICUAnnual = (() => {
         citations(line,links);summary.append(line);
       }
       if(r.urls.length)citations(summary,r.urls.filter(url=>!r.milestones.some(m=>m[3].includes(url))));
-      const timeline=series.filter(x=>documented(x)||x.note||x.milestones.length||x.basis==='Reviewed AHA signal').sort((a,b)=>a.year-b.year);
+      const timeline=(profile?series:series.filter(x=>documented(x)||x.note||x.milestones.length||x.basis==='Reviewed AHA signal')).sort((a,b)=>a.year-b.year);
       if(timeline.length){
-        const history=node('details');history.append(node('summary','Documented changes and survey-date reviews ('+timeline.length+')'));
+        const history=node('details');history.append(node('summary',profile?'Operating status by year and source reviews':'Documented changes and survey-date reviews ('+timeline.length+')'));
         for(const x of timeline){
-          const b=node('button',(x.date||x.year)+' · '+change(x.event,x.direction)+(x.basis==='Reviewed AHA signal'?' · reviewed survey year':''));
+          const b=node('button',x.year+' · '+yearLabel(x)+(x.basis==='Reviewed AHA signal'?' · reviewed survey year':''));
           b.type='button';b.onclick=()=>{year.value=String(x.year);draw();};history.append(b);
         }
         body.append(history);

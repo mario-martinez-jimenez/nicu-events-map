@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-04",
   "site_assignments": {
     "SITE_8a47747a230a0181": "identity-citizens-victoria",
     "SITE_d4bc89730801e73b": "identity-detar-north",
@@ -443,6 +443,39 @@
       "note": "North Naples has the NICU identified by the state license. A generic NCH directory entry used the Downtown/Baker administrative address; Baker’s separate hospital-year record remains separate, with its original historical evidence.",
       "sources": [
         "https://quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=10147"
+      ]
+    },
+    "SITE_daf7193dc5c10e10": {
+      "name": "UAMS Medical Center",
+      "state": "AR",
+      "city": "Little Rock",
+      "address": "4301 W Markham St",
+      "zip": "72205",
+      "location": {
+        "method": "address",
+        "state": "AR",
+        "latitude": 34.74902515,
+        "longitude": -92.32013731,
+        "source": "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/1560",
+        "detail": "UAMS MEDICAL CENTER · 4301 WEST MARKHAM STREET",
+        "identity_source": "https://uamshealth.com/location/uams-medical-center/nicu/"
+      },
+      "note": "The UAMS directory entry inherited CHI St. Vincent Infirmary’s address. Its named UAMS profile and source measurements belong to UAMS at 4301 W. Markham Street. Original address fields are retained. St. Vincent’s separate 2019 closure does not close UAMS.",
+      "sources": [
+        "https://uamshealth.com/location/uams-medical-center/nicu/",
+        "https://www.commonspirit.org/find-a-location/chi-st-vincent-infirmary-1390"
+      ]
+    },
+    "annual-906bd0e5a5ebfe5d": {
+      "name": "CHI St. Vincent Infirmary",
+      "state": "AR",
+      "city": "Little Rock",
+      "address": "2 St Vincent Circle",
+      "zip": "72205",
+      "note": "This is the St. Vincent hospital-year record, a separate hospital from UAMS. The directory’s erroneous UAMS street address is corrected in its own profile.",
+      "sources": [
+        "https://www.commonspirit.org/find-a-location/chi-st-vincent-infirmary-1390",
+        "https://uamshealth.com/location/uams-medical-center/nicu/"
       ]
     }
   },
@@ -7639,6 +7672,30 @@
       "basis": "Children’s Hospital of Wisconsin / Children’s Wisconsin entries refer to the same Milwaukee children’s hospital; Froedtert adult hospital remains separate.",
       "sources": [
         "https://childrenswi.org/location/childrens-wisconsin-milwaukee-hospital"
+      ]
+    },
+    {
+      "source_ids": [
+        "SITE_daf7193dc5c10e10",
+        "SITE_31e31c24ca6feb1c"
+      ],
+      "preferred_source": "SITE_daf7193dc5c10e10",
+      "basis": "Both named UAMS NICU profiles describe 4301 West Markham Street. The NICU Data entry inherited St. Vincent’s address; correct it and retain one UAMS dot. St. Vincent remains a separate hospital.",
+      "sources": [
+        "https://uamshealth.com/location/uams-medical-center/nicu/"
+      ]
+    },
+    {
+      "source_ids": [
+        "SITE_d92f9d1860e8681b",
+        "annual-e9e393764eb32270"
+      ],
+      "preferred_source": "annual-e9e393764eb32270",
+      "basis": "Prince George’s Hospital Center in Cheverly was replaced by UM Capital Region Medical Center in Largo on June 12, 2021. Keep one replacement-hospital dot, retaining the old-campus closure, Level III suspension and continuing Level II nursery as history.",
+      "sources": [
+        "https://history.miemss.org/documents/Annual-Report-2021.pdf#page=46",
+        "https://www.umms.org/capital/locations/um-capital-region-medical-center",
+        "https://mhcc.maryland.gov/mhcc/pages/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf"
       ]
     }
   ],
@@ -17282,6 +17339,32 @@
       "sources": [
         "https://childrenswi.org/location/childrens-wisconsin-milwaukee-hospital"
       ]
+    },
+    {
+      "source_ids": [
+        "SITE_daf7193dc5c10e10",
+        "SITE_31e31c24ca6feb1c"
+      ],
+      "preferred_source": "SITE_daf7193dc5c10e10",
+      "basis": "Both named UAMS NICU profiles describe 4301 West Markham Street. The NICU Data entry inherited St. Vincent’s address; correct it and retain one UAMS dot. St. Vincent remains a separate hospital.",
+      "sources": [
+        "https://uamshealth.com/location/uams-medical-center/nicu/"
+      ],
+      "decision": "merge"
+    },
+    {
+      "source_ids": [
+        "SITE_d92f9d1860e8681b",
+        "annual-e9e393764eb32270"
+      ],
+      "preferred_source": "annual-e9e393764eb32270",
+      "basis": "Prince George’s Hospital Center in Cheverly was replaced by UM Capital Region Medical Center in Largo on June 12, 2021. Keep one replacement-hospital dot, retaining the old-campus closure, Level III suspension and continuing Level II nursery as history.",
+      "sources": [
+        "https://history.miemss.org/documents/Annual-Report-2021.pdf#page=46",
+        "https://www.umms.org/capital/locations/um-capital-region-medical-center",
+        "https://mhcc.maryland.gov/mhcc/pages/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf"
+      ],
+      "decision": "merge"
     }
   ],
   "attach_to": {
@@ -17295,5 +17378,37 @@
         "https://www.choa.org/medical-services/neonatology"
       ]
     }
+  },
+  "operating_events": {
+    "SITE_d92f9d1860e8681b": [
+      {
+        "kind": "opening",
+        "title": "Level II nursery transfer into replacement campus",
+        "date": "2021-06-12",
+        "precision": "Campus transfer date; first individual neonatal admission day not independently dated",
+        "sources": [
+          "https://history.miemss.org/documents/Annual-Report-2021.pdf#page=46",
+          "https://www.umms.org/capital/locations/um-capital-region-medical-center",
+          "https://mhcc.maryland.gov/mhcc/pages/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf",
+          "https://mhcc.maryland.gov/mhcc/pages/home/meeting_schedule/documents/presentations/2023/20230518/Ag5a_NICU.pdf"
+        ],
+        "note": "Level II special care continued at Largo after the Cheverly campus closed. This is a receiving-campus transfer, not resumption of Level III service."
+      }
+    ],
+    "annual-e9e393764eb32270": [
+      {
+        "kind": "opening",
+        "title": "Level II nursery transfer into replacement campus",
+        "date": "2021-06-12",
+        "precision": "Campus transfer date; first individual neonatal admission day not independently dated",
+        "sources": [
+          "https://history.miemss.org/documents/Annual-Report-2021.pdf#page=46",
+          "https://www.umms.org/capital/locations/um-capital-region-medical-center",
+          "https://mhcc.maryland.gov/mhcc/pages/hcfs_con/documents/Filed_2023/Capital_Region_NICU/con_capital_region_nicu_2464_app_20230117.pdf",
+          "https://mhcc.maryland.gov/mhcc/pages/home/meeting_schedule/documents/presentations/2023/20230518/Ag5a_NICU.pdf"
+        ],
+        "note": "Level II special care continued at Largo after the Cheverly campus closed. This is a receiving-campus transfer, not resumption of Level III service."
+      }
+    ]
   }
 }
