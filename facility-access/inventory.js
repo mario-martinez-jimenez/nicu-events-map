@@ -273,7 +273,8 @@
       else if(state && data.map_geography.states[state])map.fitBounds(L.geoJSON(data.map_geography.states[state].geometry).getBounds(),{animate:false});
       else map.fitBounds(usBounds,{animate:false});
     }
-    function description(s){return (s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory)+' · Reported NICU level: '+s.reportedLevel.text;}
+    function eventDescription(s){return s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
+    function description(s){return eventDescription(s)+' · Reported NICU level: '+s.reportedLevel.text;}
     function paint(){
       markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
       for(const s of placements(matches)){
@@ -316,7 +317,10 @@
       for(const s of rows.slice(page*pageSize,(page+1)*pageSize)){
         const button=node('button',s.name);button.type='button';
         button.append(node('small',[s.city,s.state,s.zip].filter(Boolean).join(' · ')));
-        const label=node('span',undefined,'event-label');label.append(dot(s.kind),document.createTextNode(description(s)));button.append(label);
+        const label=node('span',undefined,'event-label');label.append(dot(s.kind),document.createTextNode(eventDescription(s)));button.append(label);
+        const reported=s.reportedLevel,values=reported.known?reported.values.map(v=>v.replace(/^Level\s+/i,'')).join(' / '):'Unknown';
+        const level=node('span','NICU level: '+values+(reported.values.length>1?' (sources differ)':'')+(reported.known&&s.operating.state==='closed'?' · historical':''),'inventory-level');
+        level.title=reported.text;button.append(level);
         if(!s.location)button.append(node('small','Location unresolved · available in inventory'));
         button.onclick=()=>show(sites.get(s.id),s.location);el('list').append(button);
       }
