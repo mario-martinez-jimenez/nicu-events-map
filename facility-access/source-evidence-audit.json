@@ -4,13 +4,13 @@
   "passed": true,
   "summary": {
     "hospital_profiles": 2313,
-    "direct_observations": 56083,
+    "direct_observations": 56121,
     "annual_bed_level_measurements": 73123,
-    "direct_undated_observations": 2397,
-    "history_contributors_checked": 128739,
+    "direct_undated_observations": 2402,
+    "history_contributors_checked": 128777,
     "profiles_without_beds": 726,
-    "profiles_without_levels": 730,
-    "profiles_without_either": 671,
+    "profiles_without_levels": 693,
+    "profiles_without_either": 643,
     "capacity_events": 1788,
     "documented_capacity_events": 60,
     "survey_capacity_signals": 1728,
@@ -25,34 +25,6 @@
     "Room counts, design capacity, licensed beds and operational beds retain their original definitions. No missing before/after count or level transition is inferred."
   ],
   "profiles_with_missing_public_measurements": [
-    {
-      "id": "SITE_4eb6a7242bd08795",
-      "hospital": "ADVENTIST HEALTH SIMI VALLEY",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_c7f57f2bdd7114f5",
-      "hospital": "PALMDALE REGIONAL MEDICAL CENTER",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_a68bd3292bd8d76d",
-      "hospital": "SUTTER DELTA MEDICAL CENTER",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_bd15f99484ee9b7a",
-      "hospital": "Tulare Regional Medical Center",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
     {
       "id": "SITE_269c8d22c7e59fde",
       "hospital": "St. Mary-Corwin Medical Center",
@@ -86,21 +58,21 @@
       "hospital": "Wellstar Atlanta Medical Center (Downtown)",
       "state": "GA",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "SITE_1cdde027b0a27f04",
       "hospital": "MaineGeneral Medical Center – Alfond Center for Health",
       "state": "ME",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "SITE_5b9c00bb34319bf0",
       "hospital": "Delta Health System – The Medical Center",
       "state": "MS",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "SITE_cfa6ed871875786e",
@@ -114,7 +86,7 @@
       "hospital": "Mount Sinai Beth Israel",
       "state": "NY",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "SITE_9f2b6a9860635d2d",
@@ -135,7 +107,7 @@
       "hospital": "Baylor Scott & White Medical Center—Carrollton",
       "state": "TX",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "SITE_572687edafd76985",
@@ -429,7 +401,7 @@
       "hospital": "Cooper Green Mercy Hospital",
       "state": "AL",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-d607ae60c073da89",
@@ -583,7 +555,7 @@
       "hospital": "Unity Health - White County Medical Center",
       "state": "AR",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-69555e35c0828f40",
@@ -894,13 +866,6 @@
       "level_available": false
     },
     {
-      "id": "SITE_5b1eaeda65ad4a85",
-      "hospital": "DOWNEY REGIONAL MEDICAL CENTER",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
       "id": "annual-ccfc61bf0e06115d",
       "hospital": "Palo Verde Hospital",
       "state": "CA",
@@ -924,13 +889,6 @@
     {
       "id": "annual-point-194",
       "hospital": "Providence Redwood Memorial Hospital",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_eecbe0773df0d8c2",
-      "hospital": "ST. JOSEPH HOSPITAL - EUREKA",
       "state": "CA",
       "beds_available": true,
       "level_available": false
@@ -987,13 +945,6 @@
     {
       "id": "annual-point-16",
       "hospital": "Sutter Davis Hospital",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_0d323fc14f45c093",
-      "hospital": "WOODLAND MEMORIAL HOSPITAL",
       "state": "CA",
       "beds_available": true,
       "level_available": false
@@ -1367,7 +1318,7 @@
       "hospital": "Southeast Georgia Health System",
       "state": "GA",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-56b9845df026ed94",
@@ -1388,7 +1339,7 @@
       "hospital": "University Hospital Summerville",
       "state": "GA",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-1426e869aaea700f",
@@ -1724,7 +1675,7 @@
       "hospital": "Decatur Memorial Hospital",
       "state": "IL",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-5de02241116a3408",
@@ -1787,7 +1738,7 @@
       "hospital": "OSF St. Joseph Medical Center",
       "state": "IL",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-1121",
@@ -1808,7 +1759,7 @@
       "hospital": "Prime Healthcare Saint Francis",
       "state": "IL",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-1133",
@@ -1836,7 +1787,7 @@
       "hospital": "Saint Anthony Hospital",
       "state": "IL",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-8220",
@@ -1927,7 +1878,7 @@
       "hospital": "Hendricks Regional Health",
       "state": "IN",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-7921",
@@ -2308,13 +2259,6 @@
       "level_available": false
     },
     {
-      "id": "annual-point-3199",
-      "hospital": "Leonard J. Chabert Medical Center",
-      "state": "LA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
       "id": "annual-point-3211",
       "hospital": "Louisiana Extended Care Hospital of Natchitoches",
       "state": "LA",
@@ -2347,7 +2291,7 @@
       "hospital": "Ochsner LSU Health Shreveport - St. Mary Medical Center, LLC",
       "state": "LA",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-3241",
@@ -2441,13 +2385,6 @@
       "level_available": false
     },
     {
-      "id": "SITE_ffb721104a0dd724",
-      "hospital": "Women's & Children's Hospital (Our Lady of Lourdes)",
-      "state": "LA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
       "id": "annual-point-2498",
       "hospital": "Adventist HealthCare White Oak Medical Center",
       "state": "MD",
@@ -2466,7 +2403,7 @@
       "hospital": "University of Maryland Upper Chesapeake Medical Center",
       "state": "MD",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-7164",
@@ -2578,7 +2515,7 @@
       "hospital": "University of Michigan Medical Center",
       "state": "MI",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-6453",
@@ -2746,7 +2683,7 @@
       "hospital": "Barnes-Jewish Hospital",
       "state": "MO",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-8de1d3f776647d50",
@@ -3530,7 +3467,7 @@
       "hospital": "Valley Hospital Medical Center",
       "state": "NV",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-3598",
@@ -3551,7 +3488,7 @@
       "hospital": "Ellis Medicine",
       "state": "NY",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-4565",
@@ -3768,7 +3705,7 @@
       "hospital": "Good Samaritan Hospital",
       "state": "OH",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-a6b1bf7d3e1ee515",
@@ -3859,7 +3796,7 @@
       "hospital": "Wooster Community Hospital",
       "state": "OH",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-4961",
@@ -3894,7 +3831,7 @@
       "hospital": "INTEGRIS Deaconess",
       "state": "OK",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-5271",
@@ -4384,7 +4321,7 @@
       "hospital": "MUSC Health Florence Medical Center",
       "state": "SC",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-4140",
@@ -4440,14 +4377,14 @@
       "hospital": "Spartanburg Medical Center - Mary Black",
       "state": "SC",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-4155",
       "hospital": "Trident Medical Center",
       "state": "SC",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-1882d9105f0ef8cf",
@@ -5245,7 +5182,7 @@
       "hospital": "StoneSprings Hospital Center",
       "state": "VA",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-1960",
@@ -5434,7 +5371,7 @@
       "hospital": "Froedtert West Bend Hospital",
       "state": "WI",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-8057",

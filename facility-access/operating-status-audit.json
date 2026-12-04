@@ -3,8 +3,8 @@
   "passed": true,
   "summary": {
     "hospital_dots": 2313,
-    "known_reported_levels": 1583,
-    "unknown_levels": 730,
+    "known_reported_levels": 1620,
+    "unknown_levels": 693,
     "profiles_with_closure_history": 54,
     "closed_years_carried_forward": 245
   },
@@ -1080,9 +1080,11 @@
       "id": "SITE_4eb6a7242bd08795",
       "hospital": "ADVENTIST HEALTH SIMI VALLEY",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2015 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://simivalleyhospital.flippublication.com/issue/dde462a0-def8-764d-aea736cefd6063bb/summer2015/files/assets/common/downloads_d541cfa9/publication.pdf#page=5"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2024-05-08",
       "status_sources": [
@@ -2718,9 +2720,14 @@
       "id": "SITE_c7f57f2bdd7114f5",
       "hospital": "PALMDALE REGIONAL MEDICAL CENTER",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2023 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.linkedin.com/posts/palmdale-regional-medical-center_palmdale-regional-medical-centers-level-activity-7055193919579414528-P7lf",
+        "https://www.linkedin.com/posts/palmdale-regional-medical-center_la-care-hosted-a-baby-shower-event-on-april-activity-7057730670860595202-A6BK",
+        "https://irp.cdn-website.com/a935fba3/files/uploaded/2023%20Impact%20Report.pdf#page=25",
+        "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/d7b1bd2c-fd8c-4ebe-b1ac-1de197c01e5e/download/hosp23_util_data_final.xlsx"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2023-10-30",
       "status_sources": [
@@ -3165,9 +3172,12 @@
       "id": "SITE_a68bd3292bd8d76d",
       "hospital": "SUTTER DELTA MEDICAL CENTER",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2020-12 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://antiochherald.com/2020/12/sutter-delta-nurses-protest-dec-31-closure-of-neonatal-intensive-care-unit/",
+        "https://www.cchealth.org/home/showpublisheddocument/17964/638287010805230000#page=10"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2020-12",
       "status_sources": [
@@ -3719,9 +3729,11 @@
       "id": "SITE_bd15f99484ee9b7a",
       "hospital": "Tulare Regional Medical Center",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2017-08-04 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://thebusinessjournal.com/wp-content/uploads/2017/08/080417.pdf#page=10"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2017",
       "status_sources": [
@@ -7230,9 +7242,12 @@
       "id": "SITE_5435b52d05ac2e34",
       "hospital": "Wellstar Atlanta Medical Center (Downtown)",
       "state": "GA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III · 2022 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.wellstar.org/-/media/HospitalTransparency/2026AHQUpdate/2022AMCAHQ.pdf#page=18",
+        "https://www.wabe.org/operations-to-shut-down-at-atlanta-medical-center-downtown/"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2022-11-01",
       "status_sources": [
@@ -11485,9 +11500,11 @@
       "id": "SITE_1cdde027b0a27f04",
       "hospital": "MaineGeneral Medical Center – Alfond Center for Health",
       "state": "ME",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (clinical transfer directory) · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://static1.squarespace.com/static/5c9e8d24fb18206a7d7f0a22/t/5f89efac7fea905f39465511/1602875311377/MACPM%2BIntro%2BGuide.pdf#page=22"
+      ],
       "operating_status": "open",
       "status_evidence_date": "2013-11-09",
       "status_sources": [
@@ -12756,9 +12773,11 @@
       "id": "SITE_5b9c00bb34319bf0",
       "hospital": "Delta Health System – The Medical Center",
       "state": "MS",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2020-12 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.umc.edu/news/News_Articles/2020/12/Delta-NICU.html"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2022-07",
       "status_sources": [
@@ -15690,9 +15709,11 @@
       "id": "SITE_79abdc50fdd46ceb",
       "hospital": "Mount Sinai Beth Israel",
       "state": "NY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III · 2016 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://naspog.org/wp-content/uploads/2026/02/NASPOG-2016-On-site-Program-Book.pdf#page=13"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2017-08-02",
       "status_sources": [
@@ -20017,9 +20038,11 @@
       "id": "SITE_464db17868e0b12e",
       "hospital": "Baylor Scott & White Medical Center—Carrollton",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III (historical Baylor Carrollton unit) · Undated · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://doczz.net/doc/1863269/listing---metrocrest-chamber-of-commerce"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2018-01-31",
       "status_sources": [
@@ -25095,9 +25118,11 @@
       "id": "annual-e70b056d847d0f7f",
       "hospital": "Cooper Green Mercy Hospital",
       "state": "AL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III (historical NICU, 2000) · 2000-06-01 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.nichd.nih.gov/sites/default/files/2018-02/41254-SUPPORT-Grant-Records_Rel.pdf#page=271"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25413,9 +25438,11 @@
       "id": "annual-point-1586",
       "hospital": "Unity Health - White County Medical Center",
       "state": "AR",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024-10 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://news.harding.edu/2024/10/partners-in-patient-care.html"
+      ],
       "operating_status": "open",
       "status_evidence_date": "2024-07",
       "status_sources": [
@@ -26043,9 +26070,11 @@
       "id": "SITE_5b1eaeda65ad4a85",
       "hospital": "DOWNEY REGIONAL MEDICAL CENTER",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2015-10-02 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/pdf/st-francis-medical-center.pdf#page=99"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26188,9 +26217,11 @@
       "id": "SITE_eecbe0773df0d8c2",
       "hospital": "ST. JOSEPH HOSPITAL - EUREKA",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.providence.org/-/media/project/psjh/providence/socal/files/about/community-benefit/reports/2024-2026-chip-st-joseph-hospital-eureka.pdf#page=5"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26300,9 +26331,11 @@
       "id": "SITE_0d323fc14f45c093",
       "hospital": "WOODLAND MEMORIAL HOSPITAL",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2018-08-20 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/nonprofithosp/dignity-chi-yolo-county-healthcare-impact-report.pdf#page=58"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26948,9 +26981,11 @@
       "id": "annual-point-885",
       "hospital": "Southeast Georgia Health System",
       "state": "GA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.sghs.org/locations/miriam-hugh-nunnally-maternity-care-center/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26981,9 +27016,12 @@
       "id": "annual-point-7153",
       "hospital": "University Hospital Summerville",
       "state": "GA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (historical Trinity Augusta directory listing) · Undated · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://neonatologysolutions.com/georgia-nicus/",
+        "https://freida.ama-assn.org/institution/128088"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27599,9 +27637,11 @@
       "id": "annual-point-1037",
       "hospital": "Decatur Memorial Hospital",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2020-05-01 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://ilpqc.org/ILPQC%202020%2B/COVID19/May%201_COVID-19%20Strategies%20for%20OB%20%20Neonatal%20Units_5.1.2020_FINAL%2011am.pdf#page=33"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27698,9 +27738,11 @@
       "id": "annual-point-1167",
       "hospital": "OSF St. Joseph Medical Center",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2023 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://hfsrb.illinois.gov/content/dam/soi/en/web/hfsrb/documents/inventories-data/facility-profiles/hospital-facility-profiles-%28new%29/2023-individual-hospital-profiles.pdf#page=138"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27731,9 +27773,11 @@
       "id": "annual-point-1130",
       "hospital": "Prime Healthcare Saint Francis",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (Illinois perinatal designation) · 2017 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://chicagoems.org/wp-content/uploads/sites/2/2017/08/2017-PP_APPROVED.pdf#page=58"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27775,9 +27819,11 @@
       "id": "annual-point-1145",
       "hospital": "Saint Anthony Hospital",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://sahchicago.org/component/content/category/hospital-services?Itemid=280"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27918,9 +27964,11 @@
       "id": "annual-point-2752",
       "hospital": "Hendricks Regional Health",
       "state": "IN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.hendricks.org/pregnancy-labor-childbirthing-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28542,9 +28590,11 @@
       "id": "annual-point-3199",
       "hospital": "Leonard J. Chabert Medical Center",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III · 2012-03 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://houmatimes.com/news/chabert-staff-worry-about-community-loss/"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2012-03-05",
       "status_sources": [
@@ -28675,9 +28725,11 @@
       "id": "annual-point-7102",
       "hospital": "Ochsner LSU Health Shreveport - St. Mary Medical Center, LLC",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III · 2022-03 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.ochsnerlsuhs.org/content/craft/user-photos/OchsnerLSU_March2022_StateoftheSystem.pdf#page=7"
+      ],
       "operating_status": "open",
       "status_evidence_date": "2020-04",
       "status_sources": [
@@ -28831,9 +28883,12 @@
       "id": "SITE_ffb721104a0dd724",
       "hospital": "Women's & Children's Hospital (Our Lady of Lourdes)",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III · Undated · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.fmolhs.org/locations/acadiana/our-lady-of-lourdes-womens-childrens-er",
+        "https://thesource.fmolhealth.org/care-without-compromise/pediatric-excellence/choose-highest-quality-nicu-care-close-to-home/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28864,9 +28919,11 @@
       "id": "annual-point-2484",
       "hospital": "University of Maryland Upper Chesapeake Medical Center",
       "state": "MD",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.umms.org/uch/health-services/womens-services/pregnancy-and-obstetrics"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29040,9 +29097,11 @@
       "id": "annual-d17b07313994c26f",
       "hospital": "University of Michigan Medical Center",
       "state": "MI",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "IV (C.S. Mott Brandon NICU) · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.uofmhealth.org/our-care/specialties-services/newborn-intensive-care-neonatal-intensive-care"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29304,9 +29363,11 @@
       "id": "annual-point-2288",
       "hospital": "Barnes-Jewish Hospital",
       "state": "MO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "IV (St. Louis Children’s affiliated NICU) · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.barnesjewish.org/Medical-Services/Women-Infants/High-Risk-Pregnancy/Fetal-Care/NICU"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30623,9 +30684,11 @@
       "id": "annual-point-3583",
       "hospital": "Valley Hospital Medical Center",
       "state": "NV",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III (historical Las Vegas unit, 1998) · 1998-05 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://nevadabusiness.com/issues/NBMMay1998ViewIssue.pdf#page=70"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30656,9 +30719,12 @@
       "id": "annual-point-4586",
       "hospital": "Ellis Medicine",
       "state": "NY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (Bellevue Woman’s Center affiliated campus) · Undated · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.ellismedicine.org/pdf/ellis-medicine-fact-sheet.pdf#page=2",
+        "https://ellismedicine.org/pages/directions.aspx"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -31077,9 +31143,11 @@
       "id": "annual-582cc6c77b3f6aa2",
       "hospital": "Good Samaritan Hospital",
       "state": "OH",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (historical Dayton special care nursery) · Undated · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://doczz.net/doc/3627017/physician-directory---good-samaritan-hospital"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -31233,9 +31301,11 @@
       "id": "annual-point-5151",
       "hospital": "Wooster Community Hospital",
       "state": "OH",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.woosterhospital.org/services/obstetrics-womens-pavilion/our-facility/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -31288,9 +31358,11 @@
       "id": "annual-point-7049",
       "hospital": "INTEGRIS Deaconess",
       "state": "OK",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://jobs.practicelink.com/facility/integris-baptist-medical-center-portland-avenue/teamhealth/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32380,9 +32452,11 @@
       "id": "annual-829e7ddd02b6f517",
       "hospital": "MUSC Health Florence Medical Center",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://dph.sc.gov/sites/scdph/files/media/document/2024%20SHP%20Final%203-8-2024%20%282%29.pdf#page=89"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32468,9 +32542,11 @@
       "id": "annual-point-4135",
       "hospital": "Spartanburg Medical Center - Mary Black",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2015 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.des.sc.gov/sites/scdph/files/media/document/Board%20Minutes/062017%20Board%20Package.pdf#page=93"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32479,9 +32555,11 @@
       "id": "annual-point-4155",
       "hospital": "Trident Medical Center",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2011-11 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.neonatologytoday.net/newsletters/nt-nov11.pdf#page=10"
+      ],
       "operating_status": "closed",
       "status_evidence_date": "2019-07",
       "status_sources": [
@@ -33888,9 +33966,11 @@
       "id": "annual-84b7271f30384a06",
       "hospital": "StoneSprings Hospital Center",
       "state": "VA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.hcavirginia.com/locations/stonesprings-hospital-center/specialties/womens-care/labor-and-delivery"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -34198,9 +34278,12 @@
       "id": "annual-point-7469",
       "hospital": "Froedtert West Bend Hospital",
       "state": "WI",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (conflicting hospital pages) / I (basic newborn care; source conflict) (sources differ) · 2026-12-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.froedtert.com/birth/west-bend-hospital",
+        "https://www.froedtert.com/birth/nicu"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
