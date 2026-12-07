@@ -222,6 +222,17 @@
         "https://icanfundtheusa.com/wp-content/uploads/2025/07/Baylor-Scott-TX-2018-2017.pdf#page=59",
         "https://garlandtx.gov/CivicAlerts.aspx?AID=1827&ARC=5411"
       ]
+    },
+    {
+      "hospital_id": "annual-4f89b25c7cb8eff1",
+      "date": "2019-10-30",
+      "title": "Neonatal service closed by hospital license surrender",
+      "precision": "Latest possible date based on documented whole-hospital license surrender",
+      "note": "Illinois recorded the completed discontinuation of the Blue Island hospital on October 30, 2019. Its 2018 report listed 10 Level II nursery beds and eight Level II+ nursery beds. The last neonatal discharge date is unavailable.",
+      "sources": [
+        "https://hfsrb.illinois.gov/content/dam/soi/en/web/hfsrb/documents/inventories-data/facility-profiles/hospital-facility-profiles-%28new%29/2018-hospital-profiles.pdf#page=222",
+        "https://hfsrb.illinois.gov/content/dam/soi/en/web/hfsrb/projects/projectdocuments/2019/exemptions/e-024-19/2019-11-26-e-024-19-completion-of-exemption.pdf#page=1"
+      ]
     }
   ]
 }

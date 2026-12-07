@@ -2,7 +2,15 @@
 
 [Open the U.S. NICU inventory and events map](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/).
 
-The map shows the full project inventory continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. The most recent independently documented event determines the marker color; dashed markers identify survey signals only. Select a hospital for its event history, dates, references and qualifications. Search and state are the only filters. Capacity cards show reported bed totals, increments and care-level changes with sources. Rooms, bays and licensed beds retain their stated meaning; unknown before/after values remain explicit. Marker colors describe historical records, not current operating status.
+The map shows eligible hospital campuses continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. The most recent independently documented event determines the marker color; dashed markers identify survey signals only. Select a hospital for its event history, dates, references and qualifications. Search and state are the only filters. Capacity cards show reported bed totals, increments and care-level changes with sources. Rooms, bays and licensed beds retain their stated meaning; unknown before/after values remain explicit. Marker colors describe historical records, not current operating status.
+
+## Current eligibility review, 7 December 2026
+
+The map displays 1,993 hospital campuses. The evidence review hides 283 profiles without qualifying campus-specific neonatal intensive or intermediate care evidence from the previous 2,276-profile inventory. All 241 AHA-positive campuses under level review remain visible, including 81 with positive neonatal intensive-care beds. A verified care level is optional for display when there is other qualifying evidence.
+
+The review uses raw AHA neonatal intensive-care service and bed data, NICU Data, Neonatology Solutions, and campus-specific evidence from public agencies, hospitals, state reports and contemporaneous reporting. Obstetric, pediatric and basic newborn services alone do not establish a NICU. See [the current eligibility audit](eligibility-audit.json) for counts and exceptions. Earlier release counts and audits below describe their original snapshots.
+
+## Release history
 
 The combined release contains 3,439 source listings: 3,439 mapped and zero without a map point. It includes 2,186 listings without a recorded event. These are source listings, not a deduplicated national facility census. Existing campus identity links combine records; unresolved source identities remain separate. All 403 previously unmapped listings now have sourced locations: 383 campus coordinates and 20 Census street estimates. Two composite records retain both named campuses. The [coordinate review](facility-access/reviewed-coordinates.csv) provides 405 point rows for the 403 listings, with sources, precision and original fields. Unique street matches and state-checked Census ZCTA points supply supplementary display locations, labeled by precision and linked to their reference. Corrected source fields and multi-campus records are explained in the hospital details.
 

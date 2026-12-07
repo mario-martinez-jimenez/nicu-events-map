@@ -5,7 +5,7 @@
   const surveyURL = 'https://www.ahadata.com/aha-annual-survey-database';
   const normal = s => NICUHospitalIdentity.normal(s);
   const urlOK = s => {try{return ['https:','http:'].includes(new URL(s).protocol);}catch{return false;}};
-  const levelOK = s => /^(2|3|4|II[A-C]?|III[A-C]?|IV|Intermediate|Community|Regional)$/i.test(String(s||'').trim());
+  const levelOK = s => /^(2|3|4|II(?:[ABCE]|\+)?|III[A-C]?|IV|Intermediate|Community|Regional)$/i.test(String(s||'').trim());
   const category = s => /closure|interruption|admissions suspended|transfer out/i.test(s) ? 'closure' :
     /capacity|expansion|expanded|replacement unit|level change|level [iv0-9]+ (?:suspension|designation)|state recognition of level/i.test(s) ? 'capacity' :
     /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
@@ -58,7 +58,7 @@
     }
     const values=[...new Set(rows.map(r=>{
       const v=String(r.value).replace(/^level\s*/i,'').trim(),romans={'2':'II','3':'III','4':'IV'};
-      return /^(?:[IVX]+[A-C]?|[1-4])$/i.test(v)?'Level '+(romans[v]||v.toUpperCase()):v;
+      return /^(?:[IVX]+[ABCE]?|II\+|[1-4])$/i.test(v)?'Level '+(romans[v]||v.toUpperCase()):v;
     }))];
     const date=rows[0]?.start||'',qualifier=rows.some(r=>r.panel)?'panel estimate; see source basis':/snapshot|directory/i.test(rows.map(r=>r.basis+' '+r.source).join(' '))?'source snapshot':'source-reported';
     return {known:values.length>0,nurseryOnly:rows.length>0&&rows.every(r=>r.measure==='Newborn nursery level'),values,date,qualifier,rows,urls:[...new Set(rows.flatMap(r=>r.urls||[]))],
@@ -213,6 +213,8 @@
       s.events.push({kind:'closure',date:r.date,title:r.title,precision:r.precision,note:r.note,documented:true,links,milestones:[],origin:'timeline_review',year:Number(r.date.slice(0,4))});
       s.events.sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
     }
+    // Apply the evidence review to canonical profiles so aliases cannot reappear as markers.
+    for(const id of identityReviews.nicu_evidence_exclusions || []) result.delete(id);
     for(const s of result.values()){
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
       s.operating=statusAt(s);s.reportedLevel=levelAt(s);
