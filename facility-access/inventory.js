@@ -213,10 +213,6 @@
       s.events.push({kind:'closure',date:r.date,title:r.title,precision:r.precision,note:r.note,documented:true,links,milestones:[],origin:'timeline_review',year:Number(r.date.slice(0,4))});
       s.events.sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
     }
-    for(const review of data.external_web_hospital_reviews||[]){
-      const s=result.get(review.hospital_id);if(!s)throw new Error('External level review has no existing hospital: '+review.hospital_id);
-      (s.externalLevelReviews||=[]).push(review);
-    }
     for(const s of result.values()){
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
       s.operating=statusAt(s);s.reportedLevel=levelAt(s);
