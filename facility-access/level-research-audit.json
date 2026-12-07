@@ -6,27 +6,27 @@
     "The external review cohort includes cited neonatal evidence and older uncited inventory leads. A lead is not proof of an operating NICU.",
     "A source snapshot establishes what was observed on the review date, not when the designation began.",
     "Affiliated campus tiers and conflicts remain qualified; tiers are not inferred from bed counts or trauma levels.",
-    "December 7 follow-up: 13 operating numerical-tier questions remain (11 without a corroborated tier, one provider-native Intermediate category, one state authorization only). Seven additional numerical tiers are source-reported, including historical and secondary reports with visible qualifications. Indian Path is a documented 2018 basic nursery; its earlier service history still requires interpretation. No continuous study-period designation is inferred."
+    "December 7 follow-up: 12 operating numerical-tier questions remain (11 without a corroborated tier and one state authorization only). Eight additional numerical tiers are source-reported, including historical and secondary reports with visible qualifications. Santa Rosa is explicitly hospital-reported Level II. Indian Path is a documented 2018 basic nursery; its earlier service history still requires interpretation. No continuous study-period designation is inferred."
   ],
   "summary": {
     "all_map_profiles": 2312,
     "aha_profiles": 2080,
     "baseline_aha_without_public_level": 686,
     "externally_reviewed_profiles": 60,
-    "new_observations": 65,
-    "supported_own_hospital_levels": 34,
+    "new_observations": 66,
+    "supported_own_hospital_levels": 36,
     "affiliated_only_profiles": 3,
     "conflicting_profiles": 1,
-    "unresolved_reviewed_profiles": 13,
+    "unresolved_reviewed_profiles": 12,
     "followup_cases_reviewed": 22,
-    "followup_observations": 25,
-    "followup_source_reported_numeric_tiers": 7,
+    "followup_observations": 26,
+    "followup_source_reported_numeric_tiers": 8,
     "followup_duplicate_profiles_merged": 1,
     "followup_basic_nursery_not_nicu": 1,
-    "followup_native_category_only": 1,
+    "followup_native_category_only": 0,
     "followup_authorization_only": 1,
     "followup_without_verified_tier": 11,
-    "reviewed_evidence_records": 62
+    "reviewed_evidence_records": 63
   },
   "findings": [
     {
@@ -1620,11 +1620,10 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "supported_category",
-      "note": "The provider names an Intermediate Care Nursery; the unit architect also documents an intermediate neonatal unit. Retain the provider category as observed December 7, 2026. Neither this terminology nor Non-CCS status independently establishes numerical Level II.",
+      "assessment": "supported",
+      "note": "Kaiser explicitly lists a Level 2 Intermediate nursery at Santa Rosa. This confirms the numeric Level II category and corrects the previous numerical-tier-unverified review. Snapshot observed December 7, 2026; it is not a historical designation start date. Non-CCS status is a different classification and is retained.",
       "review_urls": [
         "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa",
-        "https://www.tlcd.com/design/kaiser-intermediate-neonatal-intensive-care-unit/",
         "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-santa-rosa",
         "https://mydoctor.kaiserpermanente.org/ncal/Images/NICU%20CDPH%20Program%20Flex%20Request_tcm75-2760556.pdf"
       ],
@@ -1637,15 +1636,14 @@
       ],
       "levels": [
         {
-          "level": "Intermediate",
+          "level": "II",
           "date": "2026-12-07",
-          "scope": "provider category; numerical tier unverified",
+          "scope": "hospital-reported intermediate care nursery",
           "source": "Kaiser Santa Rosa maternity services",
           "urls": [
-            "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa",
-            "https://www.tlcd.com/design/kaiser-intermediate-neonatal-intensive-care-unit/"
+            "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa"
           ],
-          "status": "supported_category"
+          "status": "supported"
         }
       ],
       "previous_review": {
@@ -1658,8 +1656,8 @@
         "levels": []
       },
       "reviewed_on": "2026-12-07",
-      "evidence_grade": "hospital webpage and unit architect",
-      "remaining_operating_tier_question": true
+      "evidence_grade": "hospital webpage; explicit numerical tier",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "SITE_38c0a58f545db005",
@@ -13428,8 +13426,7 @@
     "unresolved": 7,
     "duplicate_alias": 1,
     "reported_secondary": 3,
-    "supported": 1,
-    "supported_category": 1,
+    "supported": 2,
     "provider_classification": 1,
     "historical_primary": 1,
     "basic_nursery": 1,
@@ -13438,22 +13435,21 @@
   "validation": {
     "passed": true,
     "hospital_dots": 2312,
-    "only_new_identity_merge": "Oakland/Richmond alias into Oakland",
-    "original_direct_observations_preserved": 56123,
-    "original_source_history_records_preserved": 39843,
-    "annual_rows_preserved": 38010,
-    "operating_hospital_years_unchanged": 36992,
-    "original_source_tables_preserved": 20,
-    "followup_records": 22,
-    "followup_source_observations": 25,
-    "dated_snapshots_not_backdated": true,
-    "authorization_not_promoted_to_operating_level": true,
-    "basic_nursery_not_labeled_nicu": true,
-    "all_followup_citations_preserved": true
+    "original_direct_observations_preserved": 56148,
+    "source_observations_added": 14,
+    "timeline_review_records": 13,
+    "new_numeric_confirmations": 1,
+    "clinical_closure_records_added": 3,
+    "annual_rows_unchanged": 38010,
+    "unrelated_operating_hospital_years_unchanged": 36957,
+    "operating_hospital_years_changed_by_new_closure_evidence": 35,
+    "all_prior_events_measurements_and_references_preserved": true,
+    "closures_carried_forward_without_survey_reopening": true,
+    "whole_hospital_dates_not_assumed_nicu_dates": true
   },
   "coverage_after": {
-    "profiles_with_reported_nicu_level": 1629,
+    "profiles_with_reported_nicu_level": 1630,
     "profiles_with_basic_nursery_only": 1,
-    "profiles_without_reported_level": 682
+    "profiles_without_reported_level": 681
   }
 }

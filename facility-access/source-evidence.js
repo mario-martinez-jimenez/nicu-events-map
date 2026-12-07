@@ -6,7 +6,8 @@ globalThis.NICUSourceEvidence=(()=>{
     const annualRecords=new Map((annual?.hospitals||[]).map(h=>[h.id,h]));
     function add(id,r,source,start,end,measure,value,definition='',basis='',urls=[]){
       const s=sites.get(canonical(id));if(!s||!present(value))return;
-      s.observations.push({record:id,name:r.hospital_name||s.name,source,start:start||'Undated',end:end||start||'Undated',measure,value:String(value),definition,basis,urls:[...new Set(urls.filter(u=>/^https?:\/\//.test(u||'')))]});
+      const observation={record:id,name:r.hospital_name||s.name,source,start:start||'Undated',end:end||start||'Undated',measure,value:String(value),definition,basis,urls:[...new Set(urls.filter(u=>/^https?:\/\//.test(u||'')))]};
+      s.observations.push(observation);return observation;
     }
     for(const r of data.facility_directory||[]){
       const args=[r.site_id,r,'Directory snapshot',r.directory_observed_date,''];
@@ -55,12 +56,19 @@ globalThis.NICUSourceEvidence=(()=>{
       const numeric=['supported','affiliated_service','conflicting','duplicate_alias','reported_secondary','historical_primary','provider_classification','historical_manual','supported_category','basic_nursery','authorization_only'].includes(r.review_status)&&r.level;
       const value=numeric?r.level+(r.scope_label?' ('+r.scope_label+')':''):r.finding;
       const measure=r.review_status==='basic_nursery'?'Newborn nursery level':r.review_status==='authorization_only'?'Authorized care level':numeric?'Care level':r.review_status==='provisional'?'Provisional level':'Level review';
-      add(id,r,r.source,r.date,r.end,measure,value,r.definition,
+      const observation=add(id,r,r.source,r.date,r.end,measure,value,r.definition,
         'Evidence review · '+r.review_status+' · '+r.note,[1,2,3,4].map(i=>r['source_url_'+i]));
+      if(observation&&r.summary_replaces_value)observation.summaryReplacesValue=r.summary_replaces_value;
       const urls=[1,2,3,4].map(i=>r['source_url_'+i]);
       if(r.authorized_beds)add(id,r,r.source,r.date,r.end,'Authorized beds',r.authorized_beds,'Authorized Level III NICU beds; not observed operating beds',r.note,urls);
       if(r.intensive_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intensive_beds,'Historical Level III intensive nursery beds; undated clinical manual',r.note,urls);
       if(r.intermediate_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intermediate_beds,'Historical Level II intermediate nursery beds; undated clinical manual',r.note,urls);
+    }
+    for(const r of data.reviewed_timeline_observations||[]){
+      const hospital=annualRecords.get(r.record);
+      if(!hospital)throw new Error('Timeline review has no matching hospital-year record: '+r.record);
+      const id=identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id);
+      add(id,r,r.source,r.date,'','Service timeline review',r.note,'Hospital-specific service scope; review date, not clinical event date',r.assessment,[1,2,3,4].map(i=>r['source_url_'+i]));
     }
     for(const hospital of annual?.hospitals||[]){
       const s=sites.get(identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id));if(!s)continue;

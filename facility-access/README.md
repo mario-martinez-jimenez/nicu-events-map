@@ -50,3 +50,14 @@ The other eleven lack corroborated hospital-specific numerical tier evidence.
 All original measurements, citations, annual records and closure histories are
 retained. The map now contains 2,312 hospital dots. See level-research-audit.json
 for individual findings and source qualifications.
+
+
+Further December 7 source correction: Kaiser Santa Rosa's own page explicitly
+reports a Level 2 Intermediate nursery. The new Level II observation retains
+the prior category in source history. Twelve focused numerical-tier questions
+remain. See [the 13-case timeline review](timeline-claim-review.json) for source
+verification, corrections and the distinction between neonatal, maternity and
+whole-hospital dates. Added neonatal closure records establish Virginia Beach
+General's August 4, 2011 transfer and Providence DC's October 2017 service end.
+Garland's February 28, 2018 shutdown is an upper bound on the NICU end, whose
+exact earlier date remains unresolved; labor/delivery had ceased in 2014.

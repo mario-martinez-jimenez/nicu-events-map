@@ -4,10 +4,10 @@
   "passed": true,
   "summary": {
     "hospital_profiles": 2312,
-    "direct_observations": 56148,
+    "direct_observations": 56162,
     "annual_bed_level_measurements": 73148,
     "direct_undated_observations": 2409,
-    "history_contributors_checked": 128829,
+    "history_contributors_checked": 128843,
     "profiles_without_beds": 722,
     "profiles_without_levels": 682,
     "profiles_without_either": 636,

@@ -5,8 +5,8 @@
     "hospital_dots": 2312,
     "known_reported_levels": 1631,
     "unknown_levels": 681,
-    "profiles_with_closure_history": 55,
-    "closed_years_carried_forward": 255
+    "profiles_with_closure_history": 58,
+    "closed_years_carried_forward": 284
   },
   "rules": [
     "One reviewed hospital identity has one dot; replacement-campus history stays with its hospital.",
@@ -25988,11 +25988,10 @@
       "id": "SITE_65ee09fbaaceb704",
       "hospital": "KAISER FND HOSP - SANTA ROSA",
       "state": "CA",
-      "reported_level": "Intermediate (provider category; numerical tier unverified) · 2026-12-07 · source-reported",
+      "reported_level": "II (hospital-reported intermediate care nursery) · 2026-12-07 · source snapshot",
       "level_known": true,
       "level_sources": [
-        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa",
-        "https://www.tlcd.com/design/kaiser-intermediate-neonatal-intensive-care-unit/"
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa"
       ],
       "operating_status": "unknown",
       "status_evidence_date": "",
@@ -26557,9 +26556,85 @@
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
       "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "operating_status": "closed",
+      "status_evidence_date": "2017-10",
+      "status_sources": [
+        "https://dcha.org/2018-utilization-indicators-report/",
+        "https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2017",
+        "https://dhcf.dc.gov/sites/default/files/u23/MCAC%20Meeting%20Minutes%20-%20Oct%2025%2C%202017_Approved.pdf#page=4"
+      ],
+      "year_end_status": [
+        [
+          2011,
+          "unknown",
+          ""
+        ],
+        [
+          2012,
+          "unknown",
+          ""
+        ],
+        [
+          2013,
+          "unknown",
+          ""
+        ],
+        [
+          2014,
+          "unknown",
+          ""
+        ],
+        [
+          2015,
+          "unknown",
+          ""
+        ],
+        [
+          2016,
+          "unknown",
+          ""
+        ],
+        [
+          2017,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2018,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2019,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2020,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2021,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2022,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2023,
+          "closed",
+          "2017-10"
+        ],
+        [
+          2024,
+          "closed",
+          "2017-10"
+        ]
+      ]
     },
     {
       "id": "annual-point-437",
@@ -33094,9 +33169,85 @@
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
       "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "operating_status": "closed",
+      "status_evidence_date": "2018-02-28",
+      "status_sources": [
+        "https://www.dmagazine.com/healthcare-business/2017/12/baylor-scott-and-white-medical-center-garland-to-close-in-february/",
+        "https://icanfundtheusa.com/wp-content/uploads/2025/07/Baylor-Scott-TX-2018-2017.pdf#page=59",
+        "https://garlandtx.gov/CivicAlerts.aspx?AID=1827&ARC=5411"
+      ],
+      "year_end_status": [
+        [
+          2011,
+          "unknown",
+          ""
+        ],
+        [
+          2012,
+          "unknown",
+          ""
+        ],
+        [
+          2013,
+          "unknown",
+          ""
+        ],
+        [
+          2014,
+          "unknown",
+          ""
+        ],
+        [
+          2015,
+          "unknown",
+          ""
+        ],
+        [
+          2016,
+          "unknown",
+          ""
+        ],
+        [
+          2017,
+          "unknown",
+          ""
+        ],
+        [
+          2018,
+          "closed",
+          "2018-02-28"
+        ],
+        [
+          2019,
+          "closed",
+          "2018-02-28"
+        ],
+        [
+          2020,
+          "closed",
+          "2018-02-28"
+        ],
+        [
+          2021,
+          "closed",
+          "2018-02-28"
+        ],
+        [
+          2022,
+          "closed",
+          "2018-02-28"
+        ],
+        [
+          2023,
+          "closed",
+          "2018-02-28"
+        ],
+        [
+          2024,
+          "closed",
+          "2018-02-28"
+        ]
+      ]
     },
     {
       "id": "annual-point-5469",
@@ -34077,9 +34228,84 @@
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
       "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "operating_status": "closed",
+      "status_evidence_date": "2011-08-04",
+      "status_sources": [
+        "https://www.beckershospitalreview.com/hospital-management-administration/virginias-sentara-princess-anne-hospital-officially-opens-today/",
+        "https://sentarahistory.com/gallery/"
+      ],
+      "year_end_status": [
+        [
+          2011,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2012,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2013,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2014,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2015,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2016,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2017,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2018,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2019,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2020,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2021,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2022,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2023,
+          "closed",
+          "2011-08-04"
+        ],
+        [
+          2024,
+          "closed",
+          "2011-08-04"
+        ]
+      ]
     },
     {
       "id": "annual-84b7271f30384a06",

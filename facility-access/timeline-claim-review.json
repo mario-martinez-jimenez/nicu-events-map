@@ -1,0 +1,227 @@
+{
+  "reviewed_on": "2026-12-07",
+  "scope": "Hospital-specific verification of the supplied 13-case level and service timeline claims. General hospital founding dates are not used as NICU opening dates.",
+  "findings": [
+    {
+      "hospital_id": "SITE_65ee09fbaaceb704",
+      "hospital": "KAISER FND HOSP - SANTA ROSA",
+      "state": "CA",
+      "record": "65f6dc84b6d9e28a",
+      "date": "2026-12-07",
+      "assessment": "level_confirmed",
+      "note": "Kaiser explicitly lists a Level 2 Intermediate nursery at Santa Rosa. This confirms the numeric Level II category and corrects the previous numerical-tier-unverified review. Snapshot observed December 7, 2026; it is not a historical designation start date. Non-CCS status is a different classification and is retained.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa"
+      ]
+    },
+    {
+      "hospital_id": "SITE_be29b827e66d34d7",
+      "hospital": "South Fulton Medical Center",
+      "state": "GA",
+      "record": "057c718ed27dcbdf",
+      "date": "2026-12-07",
+      "assessment": "operating_level_unverified",
+      "note": "South Fulton: a four-bed Level III NICU was authorized March 23, 2010 after a 2009 application. The hospital operated neonatal services before the women’s program ended in 2012. The supplied claim of operating Level II in 2010 and an implemented upgrade to III remains unverified; the approval does not establish implementation. Keep the existing documented 2012 NICU closure without inventing its exact last day.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://dlg.usg.edu/record/dlg_ggpd_i-ga-bh720-b-pp1-bc4-b2010-s3-h30-belec-p-btext",
+        "https://www.ajc.com/business/south-fulton-medical-stop-delivering-babies-lay-off/tkOVT1LxOsA8ud5WMn8HlO/"
+      ]
+    },
+    {
+      "hospital_id": "SITE_cfa6ed871875786e",
+      "hospital": "Presbyterian Rust Medical Center",
+      "state": "NM",
+      "record": "0777fabf7a261811",
+      "date": "2026-12-07",
+      "assessment": "closure_plan_not_exact_end",
+      "note": "Rust: the original NICU was operating by 2011. On June 27, 2017, reporting citing KOB described a closure expected in about a month because of low volumes. The precise first-week-of-August closure and an operating Level II tier have not been independently verified. The earlier Presbyterian advertisement described planned I/II services. Preserve the 2017 closure announcement as a plan rather than assign an unsupported clinical end date.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.beckershospitalreview.com/care-coordination/presbyterian-rust-medical-center-to-close-nicu/",
+        "https://www.kob.com/albuquerque-news/rio-rancho-nicu-to-close-this-summer/4526108/",
+        "https://doczz.net/doc/664559/aps-employee-benefits-handbook"
+      ]
+    },
+    {
+      "hospital_id": "SITE_572687edafd76985",
+      "hospital": "CHRISTUS St. Catherine Hospital",
+      "state": "TX",
+      "record": "51f1b036a9ef9e14",
+      "date": "2026-12-07",
+      "assessment": "newborn_closure_confirmed",
+      "note": "CHRISTUS St. Catherine: the CEO’s statement gives December 30, 2013 at noon as the end of labor/delivery and all newborn nursery services. That clinical cutoff is already mapped. The later acute-care/ER conversion is a different event; a January 31 exact date is not established by the reviewed sources. The numerical NICU tier remains unverified.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.katymagazine.com/katy-tx-news-christus-st-catherine-hospital-announces-birthing-center-closure/",
+        "https://www.fox26houston.com/news/people-learn-hard-way-that-hospital-doesnt-have-emergency-room.amp"
+      ]
+    },
+    {
+      "hospital_id": "annual-906bd0e5a5ebfe5d",
+      "hospital": "CHI St. Vincent Infirmary",
+      "state": "AR",
+      "record": "906bd0e5a5ebfe5d",
+      "date": "2026-12-07",
+      "assessment": "closure_date_qualified",
+      "note": "St. Vincent Infirmary: December 2018 system material planned phase-out of labor/delivery and NICU by March 1, 2019. A January 15 nurses’ statement says the deadline was accelerated to early February. The existing 2019 NICU closure is retained; March 1 is not established as the actual last day. The numerical neonatal tier remains unverified.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://arkansashealthnetwork.com/wp-content/uploads/2021/12/2018-Winter-Value-Connection-Newsletter-Booklet-final.pdf#page=4",
+        "https://opeiu.org/MediaCenter/TabId/1637/ArtMID/5198/ArticleID/1629/Registered-Nurses-Express-Outrage-Over-Rushed-Closing-of-Labor-and-Delivery-Unit-at-St-Vincent%E2%80%99s-Hospital.aspx"
+      ]
+    },
+    {
+      "hospital_id": "SITE_61b157ce8f9ad638",
+      "hospital": "SETON MEDICAL CENTER",
+      "state": "CA",
+      "record": "304e8084f64c1cf0",
+      "date": "2026-12-07",
+      "assessment": "nicu_closure_date_corrected",
+      "note": "Seton Daly City: the California Attorney General impact report explicitly dates the NICU closure to July 1, 2015, rather than the supplied June date. The report lists three licensed neonatal intensive-care beds and fiscal-2014 activity. Keep the existing mapped July 1 NICU closure. A numerical care tier is still unverified.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/pdf/seton-medical-center.pdf#page=84"
+      ]
+    },
+    {
+      "hospital_id": "SITE_7420510c7277c77f",
+      "hospital": "WESTERN MEDICAL CENTER HOSPITAL - ANAHEIM",
+      "state": "CA",
+      "record": "dbe4f8250ec06d1b",
+      "date": "2026-12-07",
+      "assessment": "prior_review_corrected_announcement_only",
+      "note": "Western Medical Center–Anaheim: the March 22, 2012 nurses’ release announces a planned March 29 NICU closure. The earlier level-review note described this as a confirmed March closure; that wording overstated the source. The actual cessation date is unresolved. No reviewed source establishes the supplied spring-2021 NICU shutdown or an intervening reopening. Keep Anaheim distinct from Western Medical Center Santa Ana and from West Anaheim Medical Center.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.nationalnursesunited.org/cna-press-releases?page=147",
+        "https://lfis.hcai.ca.gov/Utilization/Report/60012",
+        "https://lfis.hcai.ca.gov/Utilization/Report/76903"
+      ]
+    },
+    {
+      "hospital_id": "annual-point-435",
+      "hospital": "Providence Hospital",
+      "state": "DC",
+      "record": "5caefe257876c12a",
+      "date": "2026-12-07",
+      "assessment": "neonatal_closure_month_confirmed",
+      "note": "Providence Washington DC: DCHA’s retrospective utilization report states maternal/newborn services ended in October 2017. The October 16 date also appears in the DC layoff notice, which is an employment date rather than independent clinical timing. Map the confirmed neonatal closure at month precision, October 2017. The later inpatient/ER hospital wind-down is separate. The numerical NICU tier remains unverified.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://dcha.org/2018-utilization-indicators-report/",
+        "https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2017",
+        "https://dhcf.dc.gov/sites/default/files/u23/MCAC%20Meeting%20Minutes%20-%20Oct%2025%2C%202017_Approved.pdf#page=4"
+      ]
+    },
+    {
+      "hospital_id": "annual-point-7220",
+      "hospital": "Lutheran Downtown Hospital",
+      "state": "IN",
+      "record": "360fa7768651793d",
+      "date": "2026-12-07",
+      "assessment": "maternity_date_corrected_nicu_end_unverified",
+      "note": "Former St. Joseph/Lutheran Downtown Fort Wayne: May 1, 2018 reporting states childbirth services would end May 6, 2018 and patients would move to Dupont or Lutheran Children’s Hospital. This contradicts the supplied March-2020 maternity date. It does not independently date the former St. Joseph NICU’s last patient or establish a numerical neonatal tier. The 2021 replacement-hospital opening is not a NICU reopening.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.beckershospitalreview.com/care-coordination/lutheran-health-network-to-halt-childbirth-services-at-st-joseph-hospital/"
+      ]
+    },
+    {
+      "hospital_id": "annual-point-3347",
+      "hospital": "St. Joseph Medical Center",
+      "state": "MO",
+      "record": "5bc56cb14ee5d88c",
+      "date": "2026-12-07",
+      "assessment": "whole_hospital_closure_claim_rejected",
+      "note": "St. Joseph Kansas City: the 2016 report dates the planned birthing-center closure to October 31, 2016. It does not independently give a NICU-specific last day or numerical tier. The supplied December 8, 2023 full-hospital closure is contradicted by 2024 hospital reporting and the hospital’s active emergency service at 1000 Carondelet Drive. Do not add that hospital closure or turn it into a neonatal closure.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.beckershospitalreview.com/care-coordination/st-joseph-medical-center-in-kansas-city-to-close-birthing-center/",
+        "https://er-scheduling.stjosephkc.com/en",
+        "https://www.hospitalinspections.org/state/mo"
+      ]
+    },
+    {
+      "hospital_id": "annual-cfcedec37ecd6bb2",
+      "hospital": "St. Mary's Medical Center",
+      "state": "MO",
+      "record": "cfcedec37ecd6bb2",
+      "date": "2026-12-07",
+      "assessment": "maternity_continuation_claim_rejected",
+      "note": "St. Mary’s Blue Springs: 2024 reporting explicitly states that after Providence Kansas City Kansas ended maternity services, none of Prime’s four Kansas City-area hospitals offered labor/delivery. Thus the supplied claim that this hospital’s birthing center remained open through 2024 is unsupported and conflicts with that report. The acute hospital remained open; the historical neonatal tier and exact neonatal cessation date remain unresolved.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.kansascity.com/news/business/health-care/article293601394.html",
+        "https://www.cms.gov/files/document/pac-snf-fy2025-excluded-apu.pdf#page=20"
+      ]
+    },
+    {
+      "hospital_id": "annual-ec99b84972bec854",
+      "hospital": "Baylor Medical Center-Garland",
+      "state": "TX",
+      "record": "ec99b84972bec854",
+      "date": "2026-12-07",
+      "assessment": "hospital_closure_upper_bound_only",
+      "note": "Baylor Garland: the hospital’s quoted statement says labor/delivery was discontinued in 2014, before the whole-hospital closure at 11:59 p.m. February 28, 2018. Therefore February 2018 is not established as the maternity/NICU closure date. The hospital shutdown proves neonatal care had ended by February 28, 2018, an upper bound only. The exact earlier NICU end date and numerical tier remain unverified. The later VA facility is not a neonatal reopening.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.dmagazine.com/healthcare-business/2017/12/baylor-scott-and-white-medical-center-garland-to-close-in-february/",
+        "https://icanfundtheusa.com/wp-content/uploads/2025/07/Baylor-Scott-TX-2018-2017.pdf#page=59",
+        "https://garlandtx.gov/CivicAlerts.aspx?AID=1827&ARC=5411"
+      ]
+    },
+    {
+      "hospital_id": "identity-sentara-virginia-beach-general",
+      "hospital": "Sentara Virginia Beach General Hospital",
+      "state": "VA",
+      "record": "eaeea517fe3be26b",
+      "date": "2026-12-07",
+      "assessment": "neonatal_transfer_confirmed",
+      "note": "Sentara Virginia Beach General: contemporaneous August 4, 2011 reporting explicitly identifies transfer of its neonatal specialty nursery and obstetrics unit to the newly opened Sentara Princess Anne. Map the sending-campus neonatal closure/transfer on August 4, 2011. Keep both physical hospitals distinct; Princess Anne’s tier cannot establish the former Virginia Beach General tier. The later AHA service flag is not a documented reopening.",
+      "source": "Hospital-specific timeline evidence review",
+      "urls": [
+        "https://www.beckershospitalreview.com/hospital-management-administration/virginias-sentara-princess-anne-hospital-officially-opens-today/",
+        "https://sentarahistory.com/gallery/"
+      ]
+    }
+  ],
+  "closures": [
+    {
+      "hospital_id": "annual-point-435",
+      "date": "2017-10",
+      "title": "Neonatal service closure",
+      "precision": "Documented month",
+      "note": "DCHA retrospectively confirms the end of maternal/newborn services in October 2017. The exact NICU last day is not established; October 16 is separately a layoff date. This is the neonatal service end, not the later whole-hospital/ER closure.",
+      "sources": [
+        "https://dcha.org/2018-utilization-indicators-report/",
+        "https://does.dc.gov/page/industry-closings-and-layoffs-warn-notifications-2017",
+        "https://dhcf.dc.gov/sites/default/files/u23/MCAC%20Meeting%20Minutes%20-%20Oct%2025%2C%202017_Approved.pdf#page=4"
+      ]
+    },
+    {
+      "hospital_id": "identity-sentara-virginia-beach-general",
+      "date": "2011-08-04",
+      "title": "Neonatal specialty nursery transferred out",
+      "precision": "Documented day",
+      "note": "Virginia Beach General’s neonatal specialty nursery and obstetrics moved to Sentara Princess Anne on August 4, 2011. This closes the sending-campus service. A later survey flag or receiving-campus tier does not establish a neonatal reopening here.",
+      "sources": [
+        "https://www.beckershospitalreview.com/hospital-management-administration/virginias-sentara-princess-anne-hospital-officially-opens-today/",
+        "https://sentarahistory.com/gallery/"
+      ]
+    },
+    {
+      "hospital_id": "annual-ec99b84972bec854",
+      "date": "2018-02-28",
+      "title": "NICU closed by hospital shutdown; earlier end unresolved",
+      "precision": "Latest possible end date; exact NICU date unknown",
+      "note": "Baylor Garland ceased all hospital operations at 11:59 p.m. February 28, 2018. Its statement separately says labor/delivery had ended in 2014. February 28 is a conservative upper bound on the NICU end, not evidence that the NICU operated until that day. The later VA use does not establish neonatal reopening.",
+      "sources": [
+        "https://www.dmagazine.com/healthcare-business/2017/12/baylor-scott-and-white-medical-center-garland-to-close-in-february/",
+        "https://icanfundtheusa.com/wp-content/uploads/2025/07/Baylor-Scott-TX-2018-2017.pdf#page=59",
+        "https://garlandtx.gov/CivicAlerts.aspx?AID=1827&ARC=5411"
+      ]
+    }
+  ]
+}

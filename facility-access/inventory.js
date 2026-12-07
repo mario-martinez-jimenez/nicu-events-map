@@ -47,6 +47,10 @@
     }
     const dated=rows.filter(r=>period(r.start));
     if(dated.length){const last=dated.map(r=>r.start).sort().at(-1);rows=dated.filter(r=>r.start===last);}
+    // A documented numeric confirmation can replace an earlier category-only
+    // summary from that same source; both observations remain in source history.
+    const confirmations=rows.filter(r=>r.summaryReplacesValue);
+    rows=rows.filter(r=>!confirmations.some(c=>c!==r&&c.source===r.source&&c.summaryReplacesValue===r.value));
     if(!rows.length){
       const years=(site.annualRows||[]).filter(r=>r.year<=Number(until.slice(0,4))).sort((a,b)=>b.year-a.year);
       const year=years.find(r=>r.groups.some(g=>g.some(m=>m[0]==='level')))?.year;
@@ -198,6 +202,13 @@
     }
     if(!combine)return sites;
     const result=NICUHospitalIdentity.consolidate(sites,identityReviews);
+    for(const r of data.reviewed_service_closures||[]){
+      const s=result.get(r.hospital_id);if(!s)throw new Error('Reviewed closure has no existing hospital: '+r.hospital_id);
+      const links=[1,2,3,4].map(i=>r['source_url_'+i]).filter(urlOK).map(url=>({url,label:'Hospital-specific closure evidence'}));
+      if(!period(r.date)||!links.length)throw new Error('Reviewed closure lacks date or sources');
+      s.events.push({kind:'closure',date:r.date,title:r.title,precision:r.precision,note:r.note,documented:true,links,milestones:[],origin:'timeline_review',year:Number(r.date.slice(0,4))});
+      s.events.sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
+    }
     for(const s of result.values()){
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
       s.operating=statusAt(s);s.reportedLevel=levelAt(s);
