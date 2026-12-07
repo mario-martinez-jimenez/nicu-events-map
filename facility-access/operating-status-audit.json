@@ -3,10 +3,10 @@
   "passed": true,
   "summary": {
     "hospital_dots": 2312,
-    "known_reported_levels": 1630,
-    "unknown_levels": 682,
-    "profiles_with_closure_history": 54,
-    "closed_years_carried_forward": 245
+    "known_reported_levels": 1631,
+    "unknown_levels": 681,
+    "profiles_with_closure_history": 55,
+    "closed_years_carried_forward": 255
   },
   "rules": [
     "One reviewed hospital identity has one dot; replacement-campus history stays with its hospital.",
@@ -2291,9 +2291,16 @@
         "https://nicudata.com/entry/kaiser-permanente-moreno-valley-medical-center/",
         "https://nicudata.com/entry/"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "operating_status": "open",
+      "status_evidence_date": "2023-08",
+      "status_sources": [
+        "https://www.youtube.com/watch?v=U4NmQeNvy6c",
+        "https://moval.gov/news/news_23/0629-kaiser-building.html",
+        "https://hcai.ca.gov/facility/kaiser-foundation-hospital-moreno-valley/",
+        "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/2b63a9e4-f695-4ea1-b229-5dff70f04ae8/download/hosp22_util_data_final_revised_11.28.2023.xlsx",
+        "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/d7b1bd2c-fd8c-4ebe-b1ac-1de197c01e5e/download/hosp23_util_data_final.xlsx",
+        "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/e4f70066-c0ca-40f9-8f54-0ea033f900d9/download/hosp24_util_data_final.xlsx"
+      ]
     },
     {
       "id": "SITE_765d823c935292b3",
@@ -12737,9 +12744,13 @@
         "https://nicudata.com/entry/truman-medical-center-lakewood/",
         "https://nicudata.com/entry/"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "operating_status": "open",
+      "status_evidence_date": "2013",
+      "status_sources": [
+        "https://med.umkc.edu/documents/alumni-and-giving/som-magazine/panorama_fall_2013.pdf#page=6",
+        "https://www.universityhealthkc.org/locations/university-health-womens-care-lakewood-family-birthplace/",
+        "https://healthykcmag.com/baby-steps/"
+      ]
     },
     {
       "id": "annual-point-3366",
@@ -14232,9 +14243,15 @@
         "https://nicudata.com/entry/capital-health/",
         "https://nicudata.com/entry/"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "operating_status": "open",
+      "status_evidence_date": "2015",
+      "status_sources": [
+        "https://www.nj.gov/health/bc/documents/shpb/cn/cn_letters_chs.pdf#page=8",
+        "https://990s.foundationcenter.org/990_pdf_archive/223/223548695_201412_990.pdf#page=88",
+        "https://projects.propublica.org/nonprofits/organizations/223548695#financials",
+        "https://web.doh.nj.gov/apps2/documents/bc/12-11-14%20SHPB%20Meeting%20minutes.pdf#page=92",
+        "https://www.capitalhealth.org/sites/default/files/2018-07/Trenton%20Times-Health%20Headlines-February%202016.pdf#page=1"
+      ]
     },
     {
       "id": "SITE_91ed09f05efb7ca2",
@@ -30389,12 +30406,95 @@
       "id": "annual-point-3643",
       "hospital": "Capital Health Regional Medical Center",
       "state": "NJ",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
+      "reported_level": "Level III · 2014-12 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://web.doh.nj.gov/apps2/documents/bc/12-11-14%20SHPB%20Meeting%20minutes.pdf#page=92",
+        "https://web.doh.nj.gov/apps2/documents/bc/Staff%20Recommendations%20for%20Mercer%20Maternal%20Child%20Health.pdf#page=3"
+      ],
+      "operating_status": "closed",
+      "status_evidence_date": "2015",
+      "status_sources": [
+        "https://www.nj.gov/health/bc/documents/shpb/cn/cn_letters_chs.pdf#page=8",
+        "https://990s.foundationcenter.org/990_pdf_archive/223/223548695_201412_990.pdf#page=88",
+        "https://projects.propublica.org/nonprofits/organizations/223548695#financials",
+        "https://web.doh.nj.gov/apps2/documents/bc/12-11-14%20SHPB%20Meeting%20minutes.pdf#page=92",
+        "https://www.capitalhealth.org/sites/default/files/2018-07/Trenton%20Times-Health%20Headlines-February%202016.pdf#page=1",
+        "https://www.nj.gov/health/bc/documents/shpb/cn/cn_letters_chs.pdf",
+        "https://www.capitalhealth.org/medical-services/maternity/neonatal-intensive-care"
+      ],
+      "year_end_status": [
+        [
+          2011,
+          "unknown",
+          ""
+        ],
+        [
+          2012,
+          "unknown",
+          ""
+        ],
+        [
+          2013,
+          "unknown",
+          ""
+        ],
+        [
+          2014,
+          "unknown",
+          ""
+        ],
+        [
+          2015,
+          "closed",
+          "2015"
+        ],
+        [
+          2016,
+          "closed",
+          "2015"
+        ],
+        [
+          2017,
+          "closed",
+          "2015"
+        ],
+        [
+          2018,
+          "closed",
+          "2015"
+        ],
+        [
+          2019,
+          "closed",
+          "2015"
+        ],
+        [
+          2020,
+          "closed",
+          "2015"
+        ],
+        [
+          2021,
+          "closed",
+          "2015"
+        ],
+        [
+          2022,
+          "closed",
+          "2015"
+        ],
+        [
+          2023,
+          "closed",
+          "2015"
+        ],
+        [
+          2024,
+          "closed",
+          "2015"
+        ]
+      ]
     },
     {
       "id": "annual-point-3650",

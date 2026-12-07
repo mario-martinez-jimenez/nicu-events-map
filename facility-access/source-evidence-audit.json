@@ -5,17 +5,17 @@
   "summary": {
     "hospital_profiles": 2312,
     "direct_observations": 56148,
-    "annual_bed_level_measurements": 73130,
+    "annual_bed_level_measurements": 73148,
     "direct_undated_observations": 2409,
-    "history_contributors_checked": 128811,
-    "profiles_without_beds": 723,
-    "profiles_without_levels": 683,
-    "profiles_without_either": 637,
-    "capacity_events": 1788,
-    "documented_capacity_events": 60,
+    "history_contributors_checked": 128829,
+    "profiles_without_beds": 722,
+    "profiles_without_levels": 682,
+    "profiles_without_either": 636,
+    "capacity_events": 1789,
+    "documented_capacity_events": 61,
     "survey_capacity_signals": 1728,
     "documented_with_bed_numbers": 37,
-    "documented_with_level_transition": 13,
+    "documented_with_level_transition": 14,
     "documented_without_numeric_beds_or_level_change": 14
   },
   "qualifications": [
@@ -3248,13 +3248,6 @@
     {
       "id": "annual-point-3636",
       "hospital": "AtlantiCare Regional Medical Center, Atlantic City Campus",
-      "state": "NJ",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-point-3643",
-      "hospital": "Capital Health Regional Medical Center",
       "state": "NJ",
       "beds_available": false,
       "level_available": false
@@ -19792,6 +19785,23 @@
       "bed_numbers_reported": false,
       "level_transition_reported": false,
       "level_change_reported": false
+    },
+    {
+      "id": "SITE_64ebeeb68bd3559e",
+      "hospital": "Princeton medical center",
+      "date": "2016-01",
+      "title": "Capacity change · Increase",
+      "documented": true,
+      "beds": "Six intensive bassinets authorized for conversion from intermediate use. Opening-day staffed count unknown.",
+      "level": "Intermediate → Level III",
+      "note": "The hospital dates Level III admissions to January 2016.",
+      "sources": [
+        "https://www.princetonhcs.org/-/media/files/community-wellness/pmph-2018-chna-report.pdf?la=en#page=126",
+        "https://www.nj.gov/health/bc/documents/shpb/cn/cn_letters_chs.pdf#page=2"
+      ],
+      "bed_numbers_reported": false,
+      "level_transition_reported": true,
+      "level_change_reported": true
     },
     {
       "id": "SITE_dadf22c3bda9ab9d",
