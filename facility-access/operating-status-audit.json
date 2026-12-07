@@ -3,8 +3,8 @@
   "passed": true,
   "summary": {
     "hospital_dots": 2276,
-    "known_reported_levels": 1631,
-    "unknown_levels": 645,
+    "known_reported_levels": 1709,
+    "unknown_levels": 567,
     "profiles_with_closure_history": 58,
     "closed_years_carried_forward": 284
   },
@@ -25130,9 +25130,11 @@
       "id": "annual-point-1202",
       "hospital": "Athens-Limestone Hospital",
       "state": "AL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.alabamapublichealth.gov/perinatal/hospital-neonatal.html"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25176,9 +25178,11 @@
       "id": "annual-point-1244",
       "hospital": "Gadsden Regional Medical Center",
       "state": "AL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.alabamapublichealth.gov/perinatal/hospital-neonatal.html"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25187,9 +25191,11 @@
       "id": "annual-163df41efce42d46",
       "hospital": "North Alabama Medical Center",
       "state": "AL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024-03-01 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.namccares.com/news/2024/03/01/north-alabama-medical-center-celebrates-leap-day-babies"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25198,9 +25204,11 @@
       "id": "annual-2cb0c3fbf8f94e5b",
       "hospital": "Thomas Hospital",
       "state": "AL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.infirmaryhealth.org/services/womens-health/birth-services/thomas-hospital-birth-center/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25209,9 +25217,11 @@
       "id": "annual-2f4a58000cc631e1",
       "hospital": "USA Health Providence Hospital",
       "state": "AL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.alabamapublichealth.gov/perinatal/hospital-neonatal.html"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25220,9 +25230,11 @@
       "id": "annual-point-1552",
       "hospital": "Baptist Health Medical Center - North Little Rock",
       "state": "AR",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.baptist-health.org/center-details/labor-delivery-north-little-rock"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25816,9 +25828,11 @@
       "id": "annual-point-4",
       "hospital": "Emanuel Medical Center",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2023-09-14 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.cvdoctorshealthsystem.com/news/newsroom/emanuel-medical-center-hosts-nicu-reunion-for-local-families"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25979,9 +25993,11 @@
       "id": "annual-point-38",
       "hospital": "Mercy Medical Center Merced",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.commonspirit.org/find-a-location/family-birth-center-dignity-health-mercy-medical-center-3612"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26341,9 +26357,11 @@
       "id": "annual-1825fc6f18fd42e3",
       "hospital": "Montrose Regional Health",
       "state": "CO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://montrosehealth.com/medical-services/family-center/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26903,9 +26921,11 @@
       "id": "annual-point-849",
       "hospital": "Piedmont Cartersville",
       "state": "GA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-03-06 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.piedmont.org/news/piedmont-cartersville-hosts-heartwarming-nicu-reunion-for-graduates-and-families"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27095,9 +27115,11 @@
       "id": "annual-point-3746",
       "hospital": "CHI Health Mercy Council Bluffs",
       "state": "IA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2022 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.chihealth.com/content/dam/chihealthcom/documents/about-us/publications/better-you/2022-better-you-womens-maternity.pdf#page=8"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27238,9 +27260,11 @@
       "id": "annual-point-3813",
       "hospital": "MercyOne North Iowa Medical Center",
       "state": "IA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2025-09-12 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.mercyone.org/foundation-news/new-monitoring-system-in-mercyone-north-iowa-nicu"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27260,9 +27284,11 @@
       "id": "annual-point-3818",
       "hospital": "Methodist Jennie Edmundson Hospital",
       "state": "IA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://bestcare.org/locations/methodist-jennie-edmundson-women-and-newborns"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27370,9 +27396,11 @@
       "id": "annual-point-3845",
       "hospital": "UnityPoint Health - Trinity Regional Medical Center",
       "state": "IA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.unitypoint.org/locations/unitypoint-health---trinity-regional-medical-center/birth-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27425,9 +27453,11 @@
       "id": "annual-point-978",
       "hospital": "Mountain View Hospital",
       "state": "ID",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.mountainviewhospital.org/services/womens-center/nicu/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27616,9 +27646,11 @@
       "id": "annual-point-1093",
       "hospital": "Memorial Hospital of Carbondale",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II-E · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.sih.net/maternity-care"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27638,9 +27670,11 @@
       "id": "annual-79e31cb0636ae98b",
       "hospital": "Northwestern Medicine Kishwaukee Hospital",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://news.nm.org/ann--robert-h-lurie-childrens-hospital-doctors-now-available-to-dekalb-and-kendall-county-residents-through-northwestern-medicine/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27798,9 +27832,11 @@
       "id": "annual-point-1069",
       "hospital": "UChicago Medicine Ingalls Memorial",
       "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.uchicagomedicine.org/comer/conditions-services/neonatology/nicu"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27886,9 +27922,11 @@
       "id": "annual-point-2748",
       "hospital": "Hancock Regional Hospital",
       "state": "IN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.hancockhealth.org/2024/07/hancock-regional-hospital-receives-level-ii-obstetric-and-neonatal-care-certification/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27965,9 +28003,11 @@
       "id": "annual-dfad83a41595a15e",
       "hospital": "Northwest Health - La Porte",
       "state": "IN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.nwhealthlaporte.com/our-services-maternity-care"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28031,9 +28071,11 @@
       "id": "annual-point-2892",
       "hospital": "Riverview Health",
       "state": "IN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.riverview.org/maternity-services"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28042,9 +28084,11 @@
       "id": "annual-point-2932",
       "hospital": "AdventHealth South Overland Park",
       "state": "KS",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2021-10-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.adventhealth.com/news/adventhealth-south-overland-park-hospital-now-open-0"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28196,9 +28240,11 @@
       "id": "annual-653e82fede3dd0f6",
       "hospital": "Newman Regional Health",
       "state": "KS",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.newmanrh.org/services/womens-health/womens-life-center/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28301,9 +28347,11 @@
       "id": "annual-point-3080",
       "hospital": "Ephraim McDowell Regional Medical Center",
       "state": "KY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://emhealth.org/service/maternity-care-obstetrics/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28334,9 +28382,11 @@
       "id": "annual-6c04b5d9c86773c5",
       "hospital": "Lake Cumberland Regional Hospital",
       "state": "KY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.lakecumberlandhospital.com/about"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28424,9 +28474,11 @@
       "id": "annual-point-3102",
       "hospital": "T.J. Samson Community Hospital",
       "state": "KY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.tjregionalhealth.org/services/maternity/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28468,9 +28520,11 @@
       "id": "annual-point-3133",
       "hospital": "Beauregard Health System",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.beauregard.org/services/maternal-child-services/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28625,9 +28679,11 @@
       "id": "annual-f8a2f9d6735f2b55",
       "hospital": "Minden Medical Center",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2022-04-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://mindenmedicalcenter.com/prenatal-prepare-and-the-importance-of-both-for-a-happy-healthy-pregnancy/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28647,9 +28703,11 @@
       "id": "annual-point-3233",
       "hospital": "Ochsner LSU Health Shreveport - Monroe Medical Center",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.ochsnerlsuhs.org/services-departments/obgyn-maternity-and-pregnancy"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28797,9 +28855,11 @@
       "id": "annual-point-2018",
       "hospital": "West Calcasieu Cameron Hospital",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.wcch.com/services/womens-health/labor-delivery/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29222,9 +29282,11 @@
       "id": "annual-point-2148",
       "hospital": "Sanford Bemidji Medical Center",
       "state": "MN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.sanfordhealth.org/locations/sanford-bemidji-medical-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29349,9 +29411,11 @@
       "id": "annual-69f31688959a7293",
       "hospital": "Mercy Hospital Washington",
       "state": "MO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.mercy.net/practice/mercy-childbirth-center-washington/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29470,9 +29534,11 @@
       "id": "annual-6766ba776b682fd4",
       "hospital": "Baptist Memorial Hospital-Golden Triangle",
       "state": "MS",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2020-06-01 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://cheerequity.org/cheer-champions/cheer-hospital-of-the-week-baptist-memorial-hospital-golden-triangle/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29626,9 +29692,11 @@
       "id": "annual-5738fb9dc82885d1",
       "hospital": "Singing River Gulfport",
       "state": "MS",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2021-10 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://singingriverhealthsystem.com/2021/10/singing-river-gulfport-one-year-anniversary/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29648,9 +29716,11 @@
       "id": "annual-point-2268",
       "hospital": "South Central Regional Medical Center",
       "state": "MS",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://scrmc.com/services/womens-and-childrens-unit/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29751,9 +29821,11 @@
       "id": "annual-b0506d1c9314ada5",
       "hospital": "Atrium Health Lincoln",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://atriumhealth.org/locations/detail/atrium-health-lincoln/medical-services/maternity-services"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29762,9 +29834,11 @@
       "id": "annual-a6c9a8f2a606e2c5",
       "hospital": "Atrium Health Wake Forest Baptist High Point Medical Center",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.wakehealth.edu/locations/clinics/m/maternity-center-at-high-point-medical-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29795,9 +29869,11 @@
       "id": "annual-point-4704",
       "hospital": "Central Carolina Hospital",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.centralcarolinahosp.com/labor-delivery/nursery-and-neonatal-care"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29828,9 +29904,11 @@
       "id": "annual-point-4080",
       "hospital": "Harris Regional Hospital",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.myharrisregional.com/labor-delivery/nursery"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29850,9 +29928,11 @@
       "id": "annual-9c0c37c84848ce70",
       "hospital": "Northern Regional Hospital",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2018-06-04 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://choosenorthern.org/your-babys-best-start-the-birthing-center-at-northern-hospital/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29861,9 +29941,11 @@
       "id": "annual-point-4800",
       "hospital": "Novant Health Rowan Medical Center",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2017-09-02 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.novanthealth.org/newsroom/novant-health-rowan-medical-center-to-host-free-maternity-event"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29960,9 +30042,11 @@
       "id": "annual-point-4719",
       "hospital": "Wilson Medical Center",
       "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2013 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://info.ncdhhs.gov/dhsr/coneed/decisions/2013/mar/0410_wilson_wmc_find.pdf"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30184,9 +30268,11 @@
       "id": "annual-point-3472",
       "hospital": "Regional West Medical Center",
       "state": "NE",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.rwhs.org/services/family-children/birth-infant-care-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30404,9 +30490,11 @@
       "id": "annual-point-3674",
       "hospital": "Hunterdon Healthcare",
       "state": "NJ",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2019 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.hunterdonhealth.org/sites/default/files/2022-10/HMC%20990%202019.pdf#page=136"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30573,9 +30661,11 @@
       "id": "annual-point-4477",
       "hospital": "San Juan Regional Medical Center",
       "state": "NM",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.sanjuanregional.com/ourservices/childbirth-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30730,9 +30820,11 @@
       "id": "annual-point-4538",
       "hospital": "Highland Hospital",
       "state": "NY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.urmc.rochester.edu/childrens-hospital/neonatology/nicu-services"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -31111,9 +31203,11 @@
       "id": "annual-point-5128",
       "hospital": "OhioHealth Mansfield Hospital",
       "state": "OH",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://newsroom.ohiohealth.com/ohiohealth-mansfield-hospital-expands-its-lactation-services/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -31190,9 +31284,11 @@
       "id": "annual-point-5200",
       "hospital": "West Chester Hospital",
       "state": "OH",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level IIB · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.uchealth.com/en/womens-care/special-care-nursery-west-chester-hospital"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -31326,9 +31422,11 @@
       "id": "annual-c9c6f6945d36d496",
       "hospital": "Mercy Hospital Ada",
       "state": "OK",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2022-06-29 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.mercy.net/newsroom/2022-06-29/mercy-to-host-annual-golf-tournament-in-august-to-support-birthp/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32264,9 +32362,11 @@
       "id": "annual-point-4054",
       "hospital": "AnMed Medical Center",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://anmed.org/locations/anmed-maternity-center"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32297,9 +32397,11 @@
       "id": "annual-point-4083",
       "hospital": "Carolina Pines Regional Medical Center",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.cprmc.com/services/labor-and-delivery"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32411,9 +32513,11 @@
       "id": "annual-point-4129",
       "hospital": "Prisma Health Oconee Memorial Hospital",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024-03-20 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://wsnwradio.com/new-nicu-at-prisma-health-oconee-memorial-hospital/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32945,9 +33049,12 @@
       "id": "annual-point-5469",
       "hospital": "Baylor Scott & White Medical Center - Round Rock",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level III / Level I (sources differ) · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.bswhealth.com/locations/hospital/round-rock/womens-health/labor-and-delivery",
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32989,9 +33096,11 @@
       "id": "annual-7c5464c996607380",
       "hospital": "CHRISTUS Spohn Hospital Kleberg",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33000,9 +33109,11 @@
       "id": "annual-point-5553",
       "hospital": "Cogdell Memorial Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33025,9 +33136,11 @@
       "id": "annual-7a78c761a239eb84",
       "hospital": "Covenant Hospital Plainview",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33091,9 +33204,11 @@
       "id": "annual-9f5723c6569194af",
       "hospital": "Fort Duncan Regional Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33102,9 +33217,11 @@
       "id": "annual-a94a89d489dab55e",
       "hospital": "Golden Plains Community Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33113,9 +33230,12 @@
       "id": "annual-point-5639",
       "hospital": "Guadalupe Regional Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II / Level I (sources differ) · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.grmedcenter.com/yes/",
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33157,9 +33277,11 @@
       "id": "annual-point-5681",
       "hospital": "Huntsville Memorial Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33168,9 +33290,11 @@
       "id": "annual-point-5705",
       "hospital": "Lake Granbury Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33212,9 +33336,11 @@
       "id": "annual-point-5745",
       "hospital": "Medical City Weatherford",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33256,9 +33382,11 @@
       "id": "annual-8fe3f2301b7ee6d6",
       "hospital": "Methodist Hospital Hill Country",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33278,9 +33406,11 @@
       "id": "annual-d1af9f49315f8f68",
       "hospital": "Navarro Regional Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33300,9 +33430,11 @@
       "id": "annual-4250d20f2c92b326",
       "hospital": "Palestine Regional Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33311,9 +33443,11 @@
       "id": "annual-149ac6926d1083ae",
       "hospital": "Palo Pinto General Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33333,9 +33467,11 @@
       "id": "annual-5e6c412e86aeec32",
       "hospital": "Paris Regional Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33362,9 +33498,11 @@
       "id": "annual-point-6051",
       "hospital": "Pecos County Memorial Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33373,9 +33511,11 @@
       "id": "annual-point-6052",
       "hospital": "Permian Regional Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33384,9 +33524,11 @@
       "id": "annual-point-6053",
       "hospital": "Peterson Health",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33461,9 +33603,11 @@
       "id": "annual-fb3f5784259cded9",
       "hospital": "St. Luke's Health - Memorial Livingston",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33472,9 +33616,11 @@
       "id": "annual-4bcef4c2e0d4c03e",
       "hospital": "Texas Children's Hospital North Austin Campus",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level IV · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33494,9 +33640,11 @@
       "id": "annual-point-6138",
       "hospital": "Texas Health Harris Methodist Hospital Stephenville",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33544,9 +33692,11 @@
       "id": "annual-point-6203",
       "hospital": "UT Health Jacksonville",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33603,9 +33753,11 @@
       "id": "annual-point-6209",
       "hospital": "Uvalde Memorial Hospital",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33614,9 +33766,11 @@
       "id": "annual-point-6210",
       "hospital": "Val Verde Regional Medical Center",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level I · 2026-11-30 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.dshs.texas.gov/dshs-ems-trauma-systems/neonatal-system-development/texas-neonatal-facilities"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -34150,9 +34304,11 @@
       "id": "annual-2d19ed5459b76159",
       "hospital": "Trios Health",
       "state": "WA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2024-11 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://doh.wa.gov/sites/default/files/2024-11/420643-IQICDOH-HospitalHighlights-TriosHealth.pdf#page=1"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -34241,9 +34397,11 @@
       "id": "annual-point-8057",
       "hospital": "Froedtert and the Medical College of Wisconsin Froedtert Hospital",
       "state": "WI",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.froedtert.com/videos/froedtert-hospital-birth-center-virtual-tour"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []

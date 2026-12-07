@@ -49,7 +49,7 @@ globalThis.NICUSourceEvidence=(()=>{
       add(r.candidate_site_id,r,'California hospital financial report',r.report_period_end,'','Care level',r.ccs_category_reported,'Reported CCS category',r.link_status,[sources.get(r.source_id)]);
       add(r.candidate_site_id,r,'California hospital financial report',r.report_period_end,'','Beds',r.licensed_neonatal_beds_period_end,'Licensed neonatal beds at period end',r.link_status,[sources.get(r.source_id)]);
     }
-    for(const r of [...data.reviewed_level_observations||[],...data.level_followup_observations||[]]){
+    for(const r of [...data.reviewed_level_observations||[],...data.level_followup_observations||[],...data.external_web_level_observations||[]]){
       const hospital=annualRecords.get(r.record);
       if(!hospital&&!r.site_id)throw new Error('Reviewed level has no matching hospital-year record: '+r.record);
       const id=r.site_id||identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id);
@@ -60,6 +60,7 @@ globalThis.NICUSourceEvidence=(()=>{
         'Evidence review · '+r.review_status+' · '+r.note,[1,2,3,4].map(i=>r['source_url_'+i]));
       if(observation&&r.summary_replaces_value)observation.summaryReplacesValue=r.summary_replaces_value;
       const urls=[1,2,3,4].map(i=>r['source_url_'+i]);
+      if(r.source_review==='external_web_review'&&r.beds)add(id,r,r.source,r.date,r.end,'Beds',r.beds,r.beds_definition,r.note,[1,2,3,4].map(i=>r['source_url_'+i]));
       if(r.authorized_beds)add(id,r,r.source,r.date,r.end,'Authorized beds',r.authorized_beds,'Authorized Level III NICU beds; not observed operating beds',r.note,urls);
       if(r.intensive_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intensive_beds,'Historical Level III intensive nursery beds; undated clinical manual',r.note,urls);
       if(r.intermediate_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intermediate_beds,'Historical Level II intermediate nursery beds; undated clinical manual',r.note,urls);
@@ -112,6 +113,14 @@ globalThis.NICUSourceEvidence=(()=>{
     return [...groups.values()];
   }
   function section(detail,s,{node,link}){
+    for(const r of s.externalLevelReviews||[]){
+      const review=node('section',undefined,'external-level-review');
+      const status={verified_level_ii_plus:'Level II or above: source evidence found',level_i_basic_nursery:'Level I / basic newborn care',conflicting:'Conflicting neonatal classifications',specific_lead_requires_verification:'Specific evidence lead: verification pending',no_verified_level_from_first_search:'No verified neonatal level from the first web search'}[r.review_status]||r.review_status;
+      review.append(node('h3','External care-level evidence'),node('strong',status),node('p',r.review_note,'meta'));
+      link(review,{url:r.google_search_url,label:'Google search · hospital neonatal care level'});
+      for(const url of String(r.primary_source_urls||'').split(' | ').filter(Boolean))link(review,{url,label:'Reviewed level evidence'});
+      detail.append(review);
+    }
     const section=node('section',undefined,'source-evidence');section.append(node('h3','Beds & care levels by source'));
     const observations=historyObservations(s);
     section.append(node('p','All available source years are included below. Matching values share their references; distinct dates, bed definitions and conflicting values remain separate. Panel years retain their original observed, assumed, carried or backfilled basis; an assigned year is not a clinical observation date.','meta'));
