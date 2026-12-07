@@ -3,8 +3,8 @@
   "passed": true,
   "summary": {
     "hospital_dots": 2276,
-    "known_reported_levels": 1709,
-    "unknown_levels": 567,
+    "known_reported_levels": 1712,
+    "unknown_levels": 564,
     "profiles_with_closure_history": 58,
     "closed_years_carried_forward": 284
   },
@@ -25534,9 +25534,11 @@
       "id": "annual-point-1443",
       "hospital": "HonorHealth Sonoran Crossing Medical Center",
       "state": "AZ",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.honorhealth.com/medical-services/maternity/honorhealth-phoenix-childrens-collaboration"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25567,9 +25569,11 @@
       "id": "annual-point-1480",
       "hospital": "Yavapai Regional  Medical Center - East",
       "state": "AZ",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.commonspirit.org/find-a-location/maternity-department-at-yavapai-regional-medical-center-1422"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33823,9 +33827,11 @@
       "id": "annual-point-6346",
       "hospital": "Castleview Hospital",
       "state": "UT",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.castleviewhospital.net/labor-delivery/nursery-and-neonatal-care"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []

@@ -4,13 +4,13 @@
   "passed": true,
   "summary": {
     "hospital_profiles": 2276,
-    "direct_observations": 56246,
+    "direct_observations": 56249,
     "annual_bed_level_measurements": 73134,
     "direct_undated_observations": 2409,
-    "history_contributors_checked": 128913,
+    "history_contributors_checked": 128916,
     "profiles_without_beds": 684,
-    "profiles_without_levels": 591,
-    "profiles_without_either": 549,
+    "profiles_without_levels": 588,
+    "profiles_without_either": 546,
     "capacity_events": 1789,
     "documented_capacity_events": 61,
     "survey_capacity_signals": 1728,
@@ -583,7 +583,7 @@
       "hospital": "HonorHealth Sonoran Crossing Medical Center",
       "state": "AZ",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-1355",
@@ -604,7 +604,7 @@
       "hospital": "Yavapai Regional  Medical Center - East",
       "state": "AZ",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "SITE_61b157ce8f9ad638",
@@ -4741,7 +4741,7 @@
       "hospital": "Castleview Hospital",
       "state": "UT",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-6332",
