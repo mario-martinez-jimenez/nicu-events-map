@@ -11,7 +11,7 @@
     /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
   // These are proposals, unrelated service changes or unreviewed claims, not NICU events.
   const excluded = /announcement|under review|proposed|scheduled|obstetric|hospital reopening|campus opening|announced effective/i;
-  const asOf='2026-12-04';
+  const asOf='2026-12-07';
   function period(date){
     const value=String(date||'');if(!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(value))return null;
     const start=value.length===4?value+'-01-01':value.length===7?value+'-01':value;
@@ -73,6 +73,11 @@
     const eligible = new Set(Object.keys(data.map_overview_evidence).map(canonical));
     for(const r of [...data.ca_tx_facility_month_evidence,...data.additional_states_facility_month_evidence]){
       if([r.level,r.clinical_level_in_month].some(levelOK) && (r.source_url || r.clinical_url))eligible.add(canonical(r.site_id || [r.state,r.roster_key || r.hospital_name].join('|')));
+    }
+    // A verified closure keeps a historical directory campus eligible even when
+    // its dated state filing is administrative and its clinical date is year-only.
+    for(const review of data.closure_reviews || []){
+      if(review.decision==='Verified' && review.site_id && urlOK(review.source_url_1))eligible.add(canonical(review.site_id));
     }
     for(const r of data.dated_service_events){
       if(r.site_id && category(r.kind) && !excluded.test(r.kind) && urlOK(r.source_url_1))eligible.add(canonical(r.site_id));

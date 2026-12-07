@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "scope": "All profiles and capacity cards in this public map snapshot",
   "passed": true,
   "summary": {
     "hospital_profiles": 2313,
-    "direct_observations": 56121,
-    "annual_bed_level_measurements": 73123,
+    "direct_observations": 56123,
+    "annual_bed_level_measurements": 73130,
     "direct_undated_observations": 2402,
-    "history_contributors_checked": 128777,
-    "profiles_without_beds": 726,
-    "profiles_without_levels": 693,
-    "profiles_without_either": 643,
+    "history_contributors_checked": 128786,
+    "profiles_without_beds": 724,
+    "profiles_without_levels": 692,
+    "profiles_without_either": 642,
     "capacity_events": 1788,
     "documented_capacity_events": 60,
     "survey_capacity_signals": 1728,
@@ -80,13 +80,6 @@
       "state": "NM",
       "beds_available": false,
       "level_available": false
-    },
-    {
-      "id": "SITE_79abdc50fdd46ceb",
-      "hospital": "Mount Sinai Beth Israel",
-      "state": "NY",
-      "beds_available": false,
-      "level_available": true
     },
     {
       "id": "SITE_9f2b6a9860635d2d",
@@ -4326,13 +4319,6 @@
     {
       "id": "annual-point-4140",
       "hospital": "MUSC Health Lancaster Medical Center",
-      "state": "SC",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-point-4147",
-      "hospital": "MUSC Health Marion Medical Center",
       "state": "SC",
       "beds_available": false,
       "level_available": false

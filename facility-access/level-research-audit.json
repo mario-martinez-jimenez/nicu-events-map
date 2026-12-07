@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-04",
-  "scope": "Reconciliation of every AHA-linked map profile; external verification prioritized 59 profiles without a linked public level, including one non-AHA California financial aggregate. Existing known-level profiles were reconciled, not re-designated.",
+  "reviewed_on": "2026-12-07",
+  "scope": "Reconciliation of every AHA-linked map profile; the original external review prioritized 59 profiles without a linked public level, including one non-AHA California financial aggregate. Existing known-level profiles were reconciled, not re-designated.",
   "limitations": [
     "AHA linkage identifies a reporting hospital, not a certified NICU tier.",
     "The external review cohort includes cited neonatal evidence and older uncited inventory leads. A lead is not proof of an operating NICU.",
@@ -11,9 +11,9 @@
     "all_map_profiles": 2313,
     "aha_profiles": 2080,
     "baseline_aha_without_public_level": 686,
-    "externally_reviewed_profiles": 59,
-    "new_observations": 38,
-    "supported_own_hospital_levels": 33,
+    "externally_reviewed_profiles": 60,
+    "new_observations": 40,
+    "supported_own_hospital_levels": 34,
     "affiliated_only_profiles": 3,
     "conflicting_profiles": 1,
     "unresolved_reviewed_profiles": 22
@@ -320,9 +320,10 @@
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
       "assessment": "supported",
-      "note": "The hospital’s neonatology site director describes the Beth Israel NICU as Level III. The observation year is the 2016 program year, not its later web-upload date; this is the Manhattan campus, not Boston or Newark.",
+      "note": "The hospital’s neonatology site director describes the Beth Israel NICU as Level III. The observation year is the 2016 program year, not its later web-upload date; this is the Manhattan campus, not Boston or Newark. | Spring 2012 facility survey, published August 2012. NYS Level III, national IIIB; staffed and equipped NICU beds.",
       "review_urls": [
-        "https://naspog.org/wp-content/uploads/2026/02/NASPOG-2016-On-site-Program-Book.pdf#page=13"
+        "https://naspog.org/wp-content/uploads/2026/02/NASPOG-2016-On-site-Program-Book.pdf#page=13",
+        "https://web.archive.org/web/20160207155605id_/http://www.nyc.gov:80/html/doh/downloads/pdf/em/dir-nyc-nicu-hosp.pdf#page=28"
       ],
       "existing_source_urls": [
         "https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=171126",
@@ -339,6 +340,15 @@
           "source": "NASPOG 2016 conference program, hospital neonatology site director biography",
           "urls": [
             "https://naspog.org/wp-content/uploads/2026/02/NASPOG-2016-On-site-Program-Book.pdf#page=13"
+          ]
+        },
+        {
+          "level": "III",
+          "date": "2012-08",
+          "scope": "",
+          "source": "NYC NICU resource directory",
+          "urls": [
+            "https://web.archive.org/web/20160207155605id_/http://www.nyc.gov:80/html/doh/downloads/pdf/em/dir-nyc-nicu-hosp.pdf#page=28"
           ]
         }
       ]
@@ -10279,14 +10289,26 @@
       "aha_linked": true,
       "review_cohort": false,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "no_independent_level_evidence",
-      "note": "No corroborated numerical tier was recovered from the linked public observations or cited event inventory. This does not establish that the hospital lacks a NICU.",
-      "review_urls": [],
+      "assessment": "supported",
+      "note": "June 2017 board package. State service level and existing bassinets; publication month, not designation start.",
+      "review_urls": [
+        "https://dph.sc.gov/sites/scdph/files/media/document/Board%20Minutes/062017%20Board%20Package.pdf#page=92"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/4147"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "II",
+          "date": "2017-06",
+          "scope": "",
+          "source": "South Carolina state bed inventory",
+          "urls": [
+            "https://dph.sc.gov/sites/scdph/files/media/document/Board%20Minutes/062017%20Board%20Package.pdf#page=92"
+          ]
+        }
+      ]
     },
     {
       "hospital_id": "annual-point-4071",
@@ -12964,16 +12986,12 @@
   "validation": {
     "passed": true,
     "hospital_dots": 2313,
-    "original_direct_observations_preserved": 56083,
-    "new_source_observations": 38,
-    "operating_hospital_years_unchanged": 37008,
-    "original_tables_preserved": 19,
-    "annual_source_data_unchanged": true,
+    "new_source_observations": 40,
     "identity_and_locations_unchanged": true,
-    "all_new_dates_scopes_and_citations_verified": true
+    "closure_reviews_updated": 2
   },
   "coverage_after": {
-    "profiles_with_a_reported_level": 1620,
-    "profiles_without_public_level": 693
+    "profiles_with_a_reported_level": 1621,
+    "profiles_without_public_level": 692
   }
 }

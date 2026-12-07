@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "passed": true,
   "summary": {
     "hospital_dots": 2313,
-    "known_reported_levels": 1620,
-    "unknown_levels": 693,
+    "known_reported_levels": 1621,
+    "unknown_levels": 692,
     "profiles_with_closure_history": 54,
     "closed_years_carried_forward": 245
   },
@@ -15715,11 +15715,17 @@
         "https://naspog.org/wp-content/uploads/2026/02/NASPOG-2016-On-site-Program-Book.pdf#page=13"
       ],
       "operating_status": "closed",
-      "status_evidence_date": "2017-08-02",
+      "status_evidence_date": "2017",
       "status_sources": [
+        "https://web.archive.org/web/20160207155605id_/http://www.nyc.gov:80/html/doh/downloads/pdf/em/dir-nyc-nicu-hosp.pdf#page=28",
+        "https://naspog.org/wp-content/uploads/2026/02/NASPOG-2016-On-site-Program-Book.pdf#page=13",
         "https://health.data.ny.gov/resource/h343-jwie.json?con_project_number=171126",
+        "https://nyhealthfoundation.org/wp-content/uploads/2018/05/empowering-new-york-consumers-era-of-hospital-consolidaiton-full-report.pdf#page=65",
+        "https://westviewnews.org/2019/05/04/note-to-mt-sinai-we-care-about-beth-israel/gcapsis/",
+        "https://health.mountsinai.org/blog/music-therapy-healing-rhythm-melody-words/",
         "https://nyhealthfoundation.org/wp-content/uploads/2018/05/empowering-new-york-consumers-era-of-hospital-consolidaiton-full-report.pdf",
-        "https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2017-06-08_full_council/docs/transformation_of_mount_sinai_beth_israel.pdf"
+        "https://www.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2017-06-08_full_council/docs/transformation_of_mount_sinai_beth_israel.pdf",
+        "https://nyhealthfoundation.org/wp-content/uploads/2018/05/empowering-new-york-consumers-era-of-hospital-consolidaiton-full-report.pdf#page=66"
       ],
       "year_end_status": [
         [
@@ -15755,42 +15761,42 @@
         [
           2017,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2018,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2019,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2020,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2021,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2022,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2023,
           "closed",
-          "2017-08-02"
+          "2017"
         ],
         [
           2024,
           "closed",
-          "2017-08-02"
+          "2017"
         ]
       ]
     },
@@ -32476,9 +32482,11 @@
       "id": "annual-point-4147",
       "hospital": "MUSC Health Marion Medical Center",
       "state": "SC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Level II · 2017-06 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://dph.sc.gov/sites/scdph/files/media/document/Board%20Minutes/062017%20Board%20Package.pdf#page=92"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
