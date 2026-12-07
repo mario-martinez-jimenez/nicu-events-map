@@ -3,14 +3,14 @@
   "scope": "All profiles and capacity cards in this public map snapshot",
   "passed": true,
   "summary": {
-    "hospital_profiles": 2313,
-    "direct_observations": 56123,
+    "hospital_profiles": 2312,
+    "direct_observations": 56148,
     "annual_bed_level_measurements": 73130,
-    "direct_undated_observations": 2402,
-    "history_contributors_checked": 128786,
-    "profiles_without_beds": 724,
-    "profiles_without_levels": 692,
-    "profiles_without_either": 642,
+    "direct_undated_observations": 2409,
+    "history_contributors_checked": 128811,
+    "profiles_without_beds": 723,
+    "profiles_without_levels": 683,
+    "profiles_without_either": 637,
     "capacity_events": 1788,
     "documented_capacity_events": 60,
     "survey_capacity_signals": 1728,
@@ -768,36 +768,8 @@
       "level_available": false
     },
     {
-      "id": "SITE_b631c3634048d79a",
-      "hospital": "KAISER FND HOSP - OAKLAND/RICHMOND",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_10cabed37a9e5f18",
-      "hospital": "KAISER FND HOSP - REDWOOD CITY",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
       "id": "annual-2385facf5ffaedd2",
       "hospital": "KAISER FND HOSP-MANTECA",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_83331758804d4671",
-      "hospital": "KAISER FND HOSP - SAN JOSE",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_65ee09fbaaceb704",
-      "hospital": "KAISER FND HOSP - SANTA ROSA",
       "state": "CA",
       "beds_available": true,
       "level_available": false
@@ -1031,7 +1003,7 @@
       "hospital": "Hospital of Saint Raphael",
       "state": "CT",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-1902",
@@ -2340,7 +2312,7 @@
       "hospital": "Slidell Memorial Hospital East",
       "state": "LA",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-3292",
@@ -3194,7 +3166,7 @@
       "hospital": "CHI Health Creighton University Medical Center",
       "state": "NE",
       "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-c55394872fa571cb",
@@ -5021,14 +4993,7 @@
       "hospital": "University Medical Center-Brackenridge",
       "state": "TX",
       "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-point-6198",
-      "hospital": "University Medical Center of El Paso",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
+      "level_available": true
     },
     {
       "id": "annual-point-6209",

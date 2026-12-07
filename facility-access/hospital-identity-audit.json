@@ -1,13 +1,14 @@
 {
+  "comparison_basis": "Prior published map plus 25 follow-up observations; original records conserved by audit_followup.cjs",
   "source_listings": 3439,
-  "hospital_locations": 2313,
-  "mapped": 2313,
-  "source_observations_before": 56083,
-  "source_observations_after": 56083,
-  "display_observations": 50953,
-  "repeated_observation_copies_combined": 5130,
-  "hospital_years_before": 37968,
-  "hospital_years_after": 37968,
+  "hospital_locations": 2312,
+  "mapped": 2312,
+  "source_observations_before": 56123,
+  "source_observations_after": 56148,
+  "followup_source_observations_added": 25,
+  "display_observations": 51018,
+  "hospital_years_before": 38010,
+  "hospital_years_after": 38010,
   "review_entries_before": 917,
   "review_entries_after": 917,
   "aha_survey_reviews_before": 917,
@@ -1387,6 +1388,11 @@
       "left": "SITE_d92f9d1860e8681b",
       "right": "annual-e9e393764eb32270",
       "basis": "Reviewed identity: Prince George’s Hospital Center in Cheverly was replaced by UM Capital Region Medical Center in Largo on June 12, 2021. Keep one replacement-hospital dot, retaining the old-campus closure, Level III suspension and continuing Level II nursery as history."
+    },
+    {
+      "left": "SITE_d734af1f4c36d7eb",
+      "right": "SITE_b631c3634048d79a",
+      "basis": "Reviewed identity: DHCS explicitly names Kaiser Foundation Hospital–Oakland/Richmond as an alias of Kaiser Permanente Oakland Medical Center, Regional NICU, at 275 West MacArthur. Merge with the existing Oakland hospital profile and preserve all reporting-entity observations. Kaiser reports Level 3 at Oakland in the webpage snapshot observed December 7, 2026. This does not assign a NICU to Richmond or allocate combined financial values to a campus. DHCS 7.12.17 is a center identifier, not a date."
     },
     {
       "left": "SITE_acbdbe1d6bcb1910",
@@ -5628,5 +5634,6 @@
       "right": "SITE_7068e85d3cf2ce39",
       "basis": "Same standardized hospital street address and city"
     }
-  ]
+  ],
+  "repeated_observation_copies_combined": 5130
 }

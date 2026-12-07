@@ -2,9 +2,9 @@
   "checked": "2026-12-07",
   "passed": true,
   "summary": {
-    "hospital_dots": 2313,
-    "known_reported_levels": 1621,
-    "unknown_levels": 692,
+    "hospital_dots": 2312,
+    "known_reported_levels": 1630,
+    "unknown_levels": 682,
     "profiles_with_closure_history": 54,
     "closed_years_carried_forward": 245
   },
@@ -2033,11 +2033,11 @@
       "id": "SITE_d734af1f4c36d7eb",
       "hospital": "Kaiser Permanente Oakland Medical Center",
       "state": "CA",
-      "reported_level": "Level III · 2026-10-27 · source snapshot",
+      "reported_level": "III (Oakland clinical campus; current provider snapshot) · 2026-12-07 · source snapshot",
       "level_known": true,
       "level_sources": [
-        "https://nicudata.com/entry/kaiser-permanente-oakland-medical-center/",
-        "https://nicudata.com/entry/"
+        "https://cmsprovider.cahwnet.gov/scc/7.12.17.pdf",
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/oakland/delivery"
       ],
       "operating_status": "unknown",
       "status_evidence_date": "",
@@ -25930,23 +25930,15 @@
       "status_sources": []
     },
     {
-      "id": "SITE_b631c3634048d79a",
-      "hospital": "KAISER FND HOSP - OAKLAND/RICHMOND",
-      "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "SITE_10cabed37a9e5f18",
       "hospital": "KAISER FND HOSP - REDWOOD CITY",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (AMN-reported special care nursery) · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.amnhealthcare.com/careers/facility-type/short-term-acute-care-hospitals-in-redwood-city-ca/",
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/redwood-city"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25966,9 +25958,11 @@
       "id": "SITE_83331758804d4671",
       "hospital": "KAISER FND HOSP - SAN JOSE",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (hospital-reported intermediate care nursery) · 2026-12-07 · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/san-jose"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -25977,9 +25971,12 @@
       "id": "SITE_65ee09fbaaceb704",
       "hospital": "KAISER FND HOSP - SANTA ROSA",
       "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "Intermediate (provider category; numerical tier unverified) · 2026-12-07 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa",
+        "https://www.tlcd.com/design/kaiser-intermediate-neonatal-intensive-care-unit/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26482,9 +26479,12 @@
       "id": "annual-point-7617",
       "hospital": "Hospital of Saint Raphael",
       "state": "CT",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "II (historical 2004 employer advertisement; reproduced) · 2004-11-02 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://forums.studentdoctor.net/threads/pa-nps-in-surgery.161388/",
+        "https://dorotadesigner.wordpress.com/wp-content/uploads/2012/07/horizons-winter-2012.pdf#page=3"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -28823,9 +28823,12 @@
       "id": "annual-point-3238",
       "hospital": "Slidell Memorial Hospital East",
       "state": "LA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III (Louisiana Medicaid NICU 3 specialty classification) · 2010-08-01 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://ldh.la.gov/assets/docs/Making_Medicaid_Better/Publications/HospProvider.pdf#page=4",
+        "https://ldh.la.gov/assets/docs/LegisReports/Act540_UCC_ReportJuly12022_June302023.pdf#page=3"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -30228,9 +30231,11 @@
       "id": "annual-a7a40edcbe3e7444",
       "hospital": "CHI Health Creighton University Medical Center",
       "state": "NE",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III (original Creighton campus; historical 2006 report) · 2006 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://dhhs.ne.gov/licensure/Documents/Fall06.pdf#page=13"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -32797,9 +32802,11 @@
       "id": "annual-point-4268",
       "hospital": "Indian Path Community Hospital",
       "state": "TN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "I (well-baby nursery; not a NICU) · 2018 · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://www.tn.gov/content/dam/tn/health/documents/copa/20181228131010022.pdf#page=8"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33715,9 +33722,11 @@
       "id": "annual-0e7c47dd32396f1e",
       "hospital": "University Medical Center-Brackenridge",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III (historical Brackenridge directory report; undated) · Undated · source snapshot",
+      "level_known": true,
+      "level_sources": [
+        "https://www.mapsofaustin.com/austin-area-hospitals/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -33726,9 +33735,11 @@
       "id": "annual-point-6198",
       "hospital": "University Medical Center of El Paso",
       "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
+      "reported_level": "III intensive / II intermediate (historical Thomason manual; undated indexed reproduction) · Undated · source-reported",
+      "level_known": true,
+      "level_sources": [
+        "https://studyres.com/doc/4464161/"
+      ],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []

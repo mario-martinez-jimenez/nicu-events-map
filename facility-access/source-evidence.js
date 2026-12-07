@@ -48,14 +48,19 @@ globalThis.NICUSourceEvidence=(()=>{
       add(r.candidate_site_id,r,'California hospital financial report',r.report_period_end,'','Care level',r.ccs_category_reported,'Reported CCS category',r.link_status,[sources.get(r.source_id)]);
       add(r.candidate_site_id,r,'California hospital financial report',r.report_period_end,'','Beds',r.licensed_neonatal_beds_period_end,'Licensed neonatal beds at period end',r.link_status,[sources.get(r.source_id)]);
     }
-    for(const r of data.reviewed_level_observations||[]){
+    for(const r of [...data.reviewed_level_observations||[],...data.level_followup_observations||[]]){
       const hospital=annualRecords.get(r.record);
-      if(!hospital)throw new Error('Reviewed level has no matching hospital-year record: '+r.record);
-      const id=identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id);
-      const numeric=['supported','affiliated_service','conflicting'].includes(r.review_status)&&r.level;
+      if(!hospital&&!r.site_id)throw new Error('Reviewed level has no matching hospital-year record: '+r.record);
+      const id=r.site_id||identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id);
+      const numeric=['supported','affiliated_service','conflicting','duplicate_alias','reported_secondary','historical_primary','provider_classification','historical_manual','supported_category','basic_nursery','authorization_only'].includes(r.review_status)&&r.level;
       const value=numeric?r.level+(r.scope_label?' ('+r.scope_label+')':''):r.finding;
-      add(id,r,r.source,r.date,r.end,numeric?'Care level':r.review_status==='provisional'?'Provisional level':'Level review',value,r.definition,
+      const measure=r.review_status==='basic_nursery'?'Newborn nursery level':r.review_status==='authorization_only'?'Authorized care level':numeric?'Care level':r.review_status==='provisional'?'Provisional level':'Level review';
+      add(id,r,r.source,r.date,r.end,measure,value,r.definition,
         'Evidence review · '+r.review_status+' · '+r.note,[1,2,3,4].map(i=>r['source_url_'+i]));
+      const urls=[1,2,3,4].map(i=>r['source_url_'+i]);
+      if(r.authorized_beds)add(id,r,r.source,r.date,r.end,'Authorized beds',r.authorized_beds,'Authorized Level III NICU beds; not observed operating beds',r.note,urls);
+      if(r.intensive_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intensive_beds,'Historical Level III intensive nursery beds; undated clinical manual',r.note,urls);
+      if(r.intermediate_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intermediate_beds,'Historical Level II intermediate nursery beds; undated clinical manual',r.note,urls);
     }
     for(const hospital of annual?.hospitals||[]){
       const s=sites.get(identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id));if(!s)continue;
@@ -106,7 +111,7 @@ globalThis.NICUSourceEvidence=(()=>{
     const byMeasure=new Map();
     for(const r of observations){if(!byMeasure.has(r.measure))byMeasure.set(r.measure,[]);byMeasure.get(r.measure).push(r);}
     for(const [measure,rows] of [...byMeasure].sort(([a],[b])=>['Beds','Care level','Admissions'].indexOf(a)-['Beds','Care level','Admissions'].indexOf(b))){
-      const group=node('details');group.open=['Beds','Care level'].includes(measure);group.append(node('summary',measure));
+      const group=node('details');group.open=['Beds','Care level','Newborn nursery level'].includes(measure);group.append(node('summary',measure));
       // Repeated monthly copies of the same evidence form one dated history row.
       // Keep every actual period and each source's original fields in the details.
       const combined=new Map();

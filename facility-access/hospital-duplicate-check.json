@@ -1,8 +1,8 @@
 {
-  "reviewed_on": "2026-12-04",
-  "hospital_profiles_scanned": 2313,
+  "reviewed_on": "2026-12-07",
+  "hospital_profiles_scanned": 2312,
   "source_records_retained": 3439,
-  "review_decisions": 447,
+  "review_decisions": 448,
   "candidate_pairs_checked": 82,
   "unreviewed_candidate_pairs": 0,
   "candidates": [

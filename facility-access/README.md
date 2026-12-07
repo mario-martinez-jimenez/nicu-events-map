@@ -38,3 +38,15 @@ On December 4, 2026 the AHA review was extended to all 917 hospital-year transit
 The December 4, 2026 level review adds 38 cited observations to 37 existing profiles: 33 hospital-specific levels, three explicitly affiliated services and a two-source conflict for one hospital. Source dates, historical scope and references remain visible. No hospital, opening, closure or capacity change is added by these level observations. The 59-profile external review leaves 22 numerical tiers unresolved; other AHA-linked profiles without independently recovered levels remain in the documented queue. A missing tier does not establish that a hospital lacks a NICU. See [the level evidence review](level-research-audit.json) for all findings and validation.
 
 7 December 2026 follow-up. New York City's 2012 Petrie campus profile and South Carolina's 2017 Marion bed inventory bring the reviewed level file to 40 observations for 38 hospitals. The 2017 Beth Israel NICU closure has year precision. Marion's March 8, 2018 authorization concerned two intermediate bassinets. The panel keeps both AHA signals and links the clinical review for each.
+
+
+December 7 follow-up: all 22 pending cases have evidence-review entries. Seven
+additional numerical tiers are source-reported with historical/source scope;
+Oakland/Richmond is merged into the existing Oakland hospital. Indian Path's
+2018 Level I well-baby nursery is explicitly distinguished from a NICU.
+Thirteen numerical operating-tier questions remain, including Santa Rosa's
+native Intermediate category and South Fulton's approved-only Level III unit.
+The other eleven lack corroborated hospital-specific numerical tier evidence.
+All original measurements, citations, annual records and closure histories are
+retained. The map now contains 2,312 hospital dots. See level-research-audit.json
+for individual findings and source qualifications.

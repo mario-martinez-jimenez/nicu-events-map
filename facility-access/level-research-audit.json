@@ -5,18 +5,28 @@
     "AHA linkage identifies a reporting hospital, not a certified NICU tier.",
     "The external review cohort includes cited neonatal evidence and older uncited inventory leads. A lead is not proof of an operating NICU.",
     "A source snapshot establishes what was observed on the review date, not when the designation began.",
-    "Affiliated campus tiers and conflicts remain qualified; tiers are not inferred from bed counts or trauma levels."
+    "Affiliated campus tiers and conflicts remain qualified; tiers are not inferred from bed counts or trauma levels.",
+    "December 7 follow-up: 13 operating numerical-tier questions remain (11 without a corroborated tier, one provider-native Intermediate category, one state authorization only). Seven additional numerical tiers are source-reported, including historical and secondary reports with visible qualifications. Indian Path is a documented 2018 basic nursery; its earlier service history still requires interpretation. No continuous study-period designation is inferred."
   ],
   "summary": {
-    "all_map_profiles": 2313,
+    "all_map_profiles": 2312,
     "aha_profiles": 2080,
     "baseline_aha_without_public_level": 686,
     "externally_reviewed_profiles": 60,
-    "new_observations": 40,
+    "new_observations": 65,
     "supported_own_hospital_levels": 34,
     "affiliated_only_profiles": 3,
     "conflicting_profiles": 1,
-    "unresolved_reviewed_profiles": 22
+    "unresolved_reviewed_profiles": 13,
+    "followup_cases_reviewed": 22,
+    "followup_observations": 25,
+    "followup_source_reported_numeric_tiers": 7,
+    "followup_duplicate_profiles_merged": 1,
+    "followup_basic_nursery_not_nicu": 1,
+    "followup_native_category_only": 1,
+    "followup_authorization_only": 1,
+    "followup_without_verified_tier": 11,
+    "reviewed_evidence_records": 62
   },
   "findings": [
     {
@@ -176,16 +186,39 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "proposal_only",
-      "note": "State CON records proposed a four-bed Level III NICU. A proposal does not establish an operating unit. Staff self-reports remain unverified leads.",
+      "assessment": "authorization_only",
+      "note": "CON 2009-095 approved a four-bed Level III NICU at 1170 Cleveland Avenue on March 23, 2010. This corrects the previous proposal-only finding. Approval is not a clinical opening date or verification of the operating tier in 2011–2024.",
       "review_urls": [
+        "https://dlg.usg.edu/record/dlg_ggpd_i-ga-bh720-b-pp1-bc4-b2010-s3-h30-belec-p-btext",
         "https://dch.georgia.gov/sites/dch.georgia.gov/files/imported/vgn/images/portal/cit_1210/44/32/15698014020100223CONTrackingReport.pdf#page=5"
       ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/7033"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III",
+          "date": "2010-03-23",
+          "scope": "state authorization; operating tier unverified",
+          "source": "Georgia DCH CON tracking report, March 30 2010",
+          "urls": [
+            "https://dlg.usg.edu/record/dlg_ggpd_i-ga-bh720-b-pp1-bc4-b2010-s3-h30-belec-p-btext"
+          ],
+          "status": "authorization_only"
+        }
+      ],
+      "previous_review": {
+        "assessment": "proposal_only",
+        "note": "State CON records proposed a four-bed Level III NICU. A proposal does not establish an operating unit. Staff self-reports remain unverified leads.",
+        "review_urls": [
+          "https://dch.georgia.gov/sites/dch.georgia.gov/files/imported/vgn/images/portal/cit_1210/44/32/15698014020100223CONTrackingReport.pdf#page=5"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "state authorization",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "SITE_5435b52d05ac2e34",
@@ -296,9 +329,11 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "level_not_stated",
-      "note": "Rust-specific service material does not state a numerical tier. Levels reported for other Presbyterian campuses cannot establish Rust’s tier.",
-      "review_urls": [],
+      "assessment": "provisional",
+      "note": "The 2012 handbook reproduces a Presbyterian advertisement saying Rust will have a Level I and II neonatal unit. Future-tense planning is not an observed operating tier. Campus-specific archives confirm later NICU services but do not resolve the numerical level.",
+      "review_urls": [
+        "https://doczz.net/doc/664559/aps-employee-benefits-handbook"
+      ],
       "existing_source_urls": [
         "https://web.archive.org/web/20150919093837/https://rust-medical-center.phs.org/services/Pages/medical-specialties.aspx",
         "https://web.archive.org/web/20160627210948/https://rust-medical-center.phs.org/services/Pages/medical-specialties.aspx",
@@ -308,7 +343,27 @@
         "https://www.phs.org/rust-medical-center",
         "https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "I / II",
+          "date": "2012",
+          "scope": "planned services only",
+          "source": "Presbyterian advertisement in APS employee benefits handbook",
+          "urls": [
+            "https://doczz.net/doc/664559/aps-employee-benefits-handbook"
+          ],
+          "status": "provisional"
+        }
+      ],
+      "previous_review": {
+        "assessment": "level_not_stated",
+        "note": "Rust-specific service material does not state a numerical tier. Levels reported for other Presbyterian campuses cannot establish Rust’s tier.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "reproduced provider advertisement",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "SITE_79abdc50fdd46ceb",
@@ -394,16 +449,38 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "historical_level_unverified",
-      "note": "The historical closure confirms a NICU but no operating-unit designation was verified. Nursery billing codes are not unit designations.",
-      "review_urls": [],
+      "assessment": "provisional",
+      "note": "A job applicant refers to Nursery/Level II NICU at CHRISTUS St. Catherine in Katy. This is an unverified lead, not an employer or regulator designation. Retain the documented historical unit and closure; do not infer the tier from nursery billing codes.",
+      "review_urls": [
+        "https://allnurses.com/new-grad-positions-houston-tx-t421318/"
+      ],
       "existing_source_urls": [
         "https://data.cms.gov/sites/default/files/2021-01/POS_OTHER_DEC14.csv",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/5673",
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "II",
+          "date": "2012",
+          "scope": "unverified applicant report",
+          "source": "Historical job-applicant forum lead",
+          "urls": [
+            "https://allnurses.com/new-grad-positions-houston-tx-t421318/"
+          ],
+          "status": "provisional"
+        }
+      ],
+      "previous_review": {
+        "assessment": "historical_level_unverified",
+        "note": "The historical closure confirms a NICU but no operating-unit designation was verified. Nursery billing codes are not unit designations.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "unverified forum lead",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-point-1202",
@@ -624,16 +701,38 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "staff_lead_only",
-      "note": "A former nurse describes Level III NICU experience in 2009–2013. Institutional confirmation is needed. Trauma Level II and Level IV-equivalent capabilities are excluded.",
-      "review_urls": [],
+      "assessment": "provisional",
+      "note": "A former nurse describes Level III NICU work at St. Vincent Infirmary, Little Rock, September 2009–May 2013. Institutional confirmation remains missing. This is a staff self-report and does not establish a certified tier.",
+      "review_urls": [
+        "https://us.bold.pro/my/kaylis-byrnes"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html",
         "https://www.commonspirit.org/find-a-location/chi-st-vincent-infirmary-1390",
         "https://uamshealth.com/location/uams-medical-center/nicu/"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III",
+          "date": "2009",
+          "scope": "unverified staff report",
+          "source": "Former NICU nurse professional work history",
+          "urls": [
+            "https://us.bold.pro/my/kaylis-byrnes"
+          ],
+          "status": "provisional"
+        }
+      ],
+      "previous_review": {
+        "assessment": "staff_lead_only",
+        "note": "A former nurse describes Level III NICU experience in 2009–2013. Institutional confirmation is needed. Trauma Level II and Level IV-equivalent capabilities are excluded.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "staff self-report",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-point-1509",
@@ -1016,9 +1115,10 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "beds_without_level",
-      "note": "The 2015 AG report and attached Daly City license identify three newborn intensive-care beds but no numerical NICU tier. The older uncited Level II estimate remains unverified.",
+      "assessment": "unresolved",
+      "note": "The reports identify three newborn intensive-care beds and the historical NICU closure in fiscal 2015. Neither establishes a numerical neonatal tier. A licensed bed category cannot establish Level II.",
       "review_urls": [
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/nonprofithosp/seton-health-impact-report.pdf#page=48",
         "https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/pdf/seton-medical-center.pdf#page=105"
       ],
       "existing_source_urls": [
@@ -1027,7 +1127,18 @@
         "https://www.ahmchealth.com/smc/",
         "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "beds_without_level",
+        "note": "The 2015 AG report and attached Daly City license identify three newborn intensive-care beds but no numerical NICU tier. The older uncited Level II estimate remains unverified.",
+        "review_urls": [
+          "https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/pdf/seton-medical-center.pdf#page=105"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "state report",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-point-157",
@@ -1056,9 +1167,11 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "campus_scope_unresolved",
-      "note": "Western Medical Center Anaheim and Santa Ana are distinct hospitals. Santa Ana neonatal and trauma levels do not establish Anaheim’s tier.",
+      "assessment": "unresolved",
+      "note": "Anaheim-specific records confirm the NICU and its March 2012 closure but no numerical tier was verified. Western Medical Center Santa Ana is a different hospital; its levels must not be assigned here.",
       "review_urls": [
+        "https://www.nationalnursesunited.org/cna-press-releases?page=147",
+        "https://www.anaheim.net/DocumentCenter/View/2934/Appendix-M-Technical-Memorandum---Safety-and-Security",
         "https://lfis.hcai.ca.gov/Utilization/Report/76903"
       ],
       "existing_source_urls": [
@@ -1067,7 +1180,18 @@
         "https://anaheimglobalmedicalcenter.com/",
         "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "campus_scope_unresolved",
+        "note": "Western Medical Center Anaheim and Santa Ana are distinct hospitals. Santa Ana neonatal and trauma levels do not establish Anaheim’s tier.",
+        "review_urls": [
+          "https://lfis.hcai.ca.gov/Utilization/Report/76903"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "union and city reports",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-point-299",
@@ -1335,16 +1459,41 @@
       "aha_linked": false,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "combined_reporting_entity",
-      "note": "California financial aggregate, not a uniquely matched AHA hospital. Oakland Level III cannot be assigned across an Oakland/Richmond reporting entity.",
-      "review_urls": [],
+      "assessment": "duplicate_alias",
+      "note": "DHCS explicitly names Kaiser Foundation Hospital–Oakland/Richmond as an alias of Kaiser Permanente Oakland Medical Center, Regional NICU, at 275 West MacArthur. Merge with the existing Oakland hospital profile and preserve all reporting-entity observations. Kaiser reports Level 3 at Oakland in the webpage snapshot observed December 7, 2026. This does not assign a NICU to Richmond or allocate combined financial values to a campus. DHCS 7.12.17 is a center identifier, not a date.",
+      "review_urls": [
+        "https://cmsprovider.cahwnet.gov/scc/7.12.17.pdf",
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/oakland/delivery"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://www.medicare.gov/care-compare/details/hospital/050075",
         "https://healthy.kaiserpermanente.org/northern-california/facilities/oakland-medical-center-100344",
         "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III",
+          "date": "2026-12-07",
+          "scope": "Oakland clinical campus; current provider snapshot",
+          "source": "California DHCS alias record and Kaiser Oakland maternity service",
+          "urls": [
+            "https://cmsprovider.cahwnet.gov/scc/7.12.17.pdf",
+            "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/oakland/delivery"
+          ],
+          "status": "duplicate_alias"
+        }
+      ],
+      "previous_review": {
+        "assessment": "combined_reporting_entity",
+        "note": "California financial aggregate, not a uniquely matched AHA hospital. Oakland Level III cannot be assigned across an Oakland/Richmond reporting entity.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "state identity record and hospital webpage",
+      "remaining_operating_tier_question": false,
+      "canonical_hospital_id": "SITE_d734af1f4c36d7eb"
     },
     {
       "hospital_id": "SITE_10cabed37a9e5f18",
@@ -1355,9 +1504,11 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "non_ccs_not_numeric_level",
-      "note": "The California NICU directory reports Non-CCS. This is not a numerical tier. Referral to regional Kaiser Level III units does not establish Redwood City’s tier.",
+      "assessment": "reported_secondary",
+      "note": "AMN lists NICU-Level II for Kaiser–Redwood City Medical Center at 1150 Veterans Boulevard. The provider itself calls the service a Special Care Nursery without a numeric tier. This is a clinical staffing-directory report observed December 7, 2026, not a state/AAP designation or a historical start date.",
       "review_urls": [
+        "https://www.amnhealthcare.com/careers/facility-type/short-term-acute-care-hospitals-in-redwood-city-ca/",
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/redwood-city",
         "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-redwood-city"
       ],
       "existing_source_urls": [
@@ -1372,7 +1523,30 @@
         "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/272"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "II",
+          "date": "2026-12-07",
+          "scope": "AMN-reported special care nursery",
+          "source": "AMN Healthcare Redwood City facility directory",
+          "urls": [
+            "https://www.amnhealthcare.com/careers/facility-type/short-term-acute-care-hospitals-in-redwood-city-ca/",
+            "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/redwood-city"
+          ],
+          "status": "reported_secondary"
+        }
+      ],
+      "previous_review": {
+        "assessment": "non_ccs_not_numeric_level",
+        "note": "The California NICU directory reports Non-CCS. This is not a numerical tier. Referral to regional Kaiser Level III units does not establish Redwood City’s tier.",
+        "review_urls": [
+          "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-redwood-city"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "clinical staffing directory; provider corroborates nursery",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-2385facf5ffaedd2",
@@ -1401,9 +1575,10 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "non_ccs_not_numeric_level",
-      "note": "The campus-specific California NICU directory reports Non-CCS. A numerical designation was not verified.",
+      "assessment": "supported",
+      "note": "The hospital explicitly describes a Level 2 intermediate care nursery at San Jose. Webpage snapshot observed December 7, 2026; designation start and earlier tiers are not established.",
       "review_urls": [
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/san-jose",
         "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-san-jose"
       ],
       "existing_source_urls": [
@@ -1412,7 +1587,29 @@
         "https://healthy.kaiserpermanente.org/northern-california/facilities/San-Jose-Medical-Center-100322",
         "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "II",
+          "date": "2026-12-07",
+          "scope": "hospital-reported intermediate care nursery",
+          "source": "Kaiser San Jose maternity services",
+          "urls": [
+            "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/san-jose"
+          ],
+          "status": "supported"
+        }
+      ],
+      "previous_review": {
+        "assessment": "non_ccs_not_numeric_level",
+        "note": "The campus-specific California NICU directory reports Non-CCS. A numerical designation was not verified.",
+        "review_urls": [
+          "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-san-jose"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "hospital webpage",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "SITE_65ee09fbaaceb704",
@@ -1423,9 +1620,11 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": true,
-      "assessment": "non_ccs_not_numeric_level",
-      "note": "The directory reports Non-CCS. A staffing-flex application discusses Level I/II patient categories but does not establish the unit’s numerical designation.",
+      "assessment": "supported_category",
+      "note": "The provider names an Intermediate Care Nursery; the unit architect also documents an intermediate neonatal unit. Retain the provider category as observed December 7, 2026. Neither this terminology nor Non-CCS status independently establishes numerical Level II.",
       "review_urls": [
+        "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa",
+        "https://www.tlcd.com/design/kaiser-intermediate-neonatal-intensive-care-unit/",
         "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-santa-rosa",
         "https://mydoctor.kaiserpermanente.org/ncal/Images/NICU%20CDPH%20Program%20Flex%20Request_tcm75-2760556.pdf"
       ],
@@ -1436,7 +1635,31 @@
         "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx",
         "https://data.cms.gov/sites/default/files/2026-01/c500f848-83b3-4f29-a677-562243a2f23b/Hospital_and_other.DATA.Q4_2025.csv"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "Intermediate",
+          "date": "2026-12-07",
+          "scope": "provider category; numerical tier unverified",
+          "source": "Kaiser Santa Rosa maternity services",
+          "urls": [
+            "https://healthy.kaiserpermanente.org/northern-california/health-wellness/maternity/find-hospital/santa-rosa",
+            "https://www.tlcd.com/design/kaiser-intermediate-neonatal-intensive-care-unit/"
+          ],
+          "status": "supported_category"
+        }
+      ],
+      "previous_review": {
+        "assessment": "non_ccs_not_numeric_level",
+        "note": "The directory reports Non-CCS. A staffing-flex application discusses Level I/II patient categories but does not establish the unit’s numerical designation.",
+        "review_urls": [
+          "https://nicu-directory.canneo.org/centers/kaiser-permanente-medical-center-%E2%80%93-santa-rosa",
+          "https://mydoctor.kaiserpermanente.org/ncal/Images/NICU%20CDPH%20Program%20Flex%20Request_tcm75-2760556.pdf"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "hospital webpage and unit architect",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "SITE_38c0a58f545db005",
@@ -2038,14 +2261,38 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "historical_level_unverified",
-      "note": "The original Saint Raphael unit needs a dated nursery designation. Modern Yale NICU levels and Saint Raphael’s trauma Level II are excluded.",
-      "review_urls": [],
+      "assessment": "reported_secondary",
+      "note": "A reproduced employer advertisement dated November 2, 2004 describes a Level II nursery at Hospital of Saint Raphael with Level III rotations at Yale New Haven. The 2012 hospital foundation newsletter separately confirms the original neonatal unit, without a tier. The numerical report predates the study and is not verification of the 2011–2024 tier or of a second Yale Level III unit.",
+      "review_urls": [
+        "https://forums.studentdoctor.net/threads/pa-nps-in-surgery.161388/",
+        "https://dorotadesigner.wordpress.com/wp-content/uploads/2012/07/horizons-winter-2012.pdf#page=3"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/7617"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "II",
+          "date": "2004-11-02",
+          "scope": "historical 2004 employer advertisement; reproduced",
+          "source": "Reproduced Hospital of Saint Raphael employer advertisement",
+          "urls": [
+            "https://forums.studentdoctor.net/threads/pa-nps-in-surgery.161388/",
+            "https://dorotadesigner.wordpress.com/wp-content/uploads/2012/07/horizons-winter-2012.pdf#page=3"
+          ],
+          "status": "reported_secondary"
+        }
+      ],
+      "previous_review": {
+        "assessment": "historical_level_unverified",
+        "note": "The original Saint Raphael unit needs a dated nursery designation. Modern Yale NICU levels and Saint Raphael’s trauma Level II are excluded.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "reproduced employer advertisement",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-point-1902",
@@ -2128,16 +2375,40 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "beds_without_level",
-      "note": "The AMA Providence Washington DC institution profile reports NICU beds but no numerical tier. HRSA closure context does not resolve the tier.",
+      "assessment": "provisional",
+      "note": "A 2009 parent forum reproduces a local directory claiming Level II at Providence Hospital, 1150 Varnum Street. The AMA record confirms NICU beds but not a tier. No institutional confirmation of the numerical level was recovered.",
       "review_urls": [
+        "https://www.dcurbanmom.com/jforum/posts/list/60715.page",
         "https://freida.ama-assn.org/institution/100412"
       ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/435"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "II",
+          "date": "2009",
+          "scope": "unverified copied directory",
+          "source": "Historical Washington DC parent-forum directory lead",
+          "urls": [
+            "https://www.dcurbanmom.com/jforum/posts/list/60715.page",
+            "https://freida.ama-assn.org/institution/100412"
+          ],
+          "status": "provisional"
+        }
+      ],
+      "previous_review": {
+        "assessment": "beds_without_level",
+        "note": "The AMA Providence Washington DC institution profile reports NICU beds but no numerical tier. HRSA closure context does not resolve the tier.",
+        "review_urls": [
+          "https://freida.ama-assn.org/institution/100412"
+        ],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "unverified forum lead",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-point-437",
@@ -4250,14 +4521,25 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "campus_scope_unresolved",
-      "note": "The former Saint Joseph/Lutheran Downtown site is distinct from Lutheran Hospital and Dupont Hospital. Their NICU tiers cannot establish a unit at this site.",
-      "review_urls": [],
+      "assessment": "unresolved",
+      "note": "The 2014 inspection documents the Birthplace at the former Saint Joseph hospital but does not establish a NICU numerical tier. Lutheran Hospital on West Jefferson Boulevard and Dupont are different campuses; their tiers are excluded.",
+      "review_urls": [
+        "https://www.in.gov/health/reports/QAMIS/hosrpt/qr2911_sod.pdf"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/7220"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "campus_scope_unresolved",
+        "note": "The former Saint Joseph/Lutheran Downtown site is distinct from Lutheran Hospital and Dupont Hospital. Their NICU tiers cannot establish a unit at this site.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "state inspection; tier not stated",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-c0c2b84919a83083",
@@ -5408,14 +5690,38 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "campus_scope_unresolved",
-      "note": "Slidell Memorial main and East/former Northshore Regional are distinct campuses. Main-campus Level III cannot establish East’s tier.",
-      "review_urls": [],
+      "assessment": "provider_classification",
+      "note": "The state table explicitly classifies Northshore Regional Medical Center, CCN 190204, as NICU 3. Later state reporting matches CCN 190204 to Ochsner Northshore at 100 Medical Center Drive, now Slidell Memorial East. Date is the table rate basis, not NICU opening. This is a Louisiana Medicaid specialty classification, not an independently verified AAP designation. The indexed table row was checked; the source PDF could not be downloaded for visual verification.",
+      "review_urls": [
+        "https://ldh.la.gov/assets/docs/Making_Medicaid_Better/Publications/HospProvider.pdf#page=4",
+        "https://ldh.la.gov/assets/docs/LegisReports/Act540_UCC_ReportJuly12022_June302023.pdf#page=3"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/3238"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III",
+          "date": "2010-08-01",
+          "scope": "Louisiana Medicaid NICU 3 specialty classification",
+          "source": "Louisiana Medicaid hospital provider rate table, revised August 28 2010",
+          "urls": [
+            "https://ldh.la.gov/assets/docs/Making_Medicaid_Better/Publications/HospProvider.pdf#page=4",
+            "https://ldh.la.gov/assets/docs/LegisReports/Act540_UCC_ReportJuly12022_June302023.pdf#page=3"
+          ],
+          "status": "provider_classification"
+        }
+      ],
+      "previous_review": {
+        "assessment": "campus_scope_unresolved",
+        "note": "Slidell Memorial main and East/former Northshore Regional are distinct campuses. Main-campus Level III cannot establish East’s tier.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "state provider classification; indexed table",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-point-3292",
@@ -6469,14 +6775,25 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "historical_level_unverified",
-      "note": "No dated nursery designation was verified for Saint Joseph in Kansas City. Similarly named hospitals elsewhere are excluded.",
-      "review_urls": [],
+      "assessment": "unresolved",
+      "note": "No hospital-specific dated numerical nursery tier was recovered for St. Joseph Medical Center, 1000 Carondelet Drive, Kansas City. Survey/service evidence is retained. Similarly named hospitals and Tucson Carondelet levels are excluded.",
+      "review_urls": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/3347"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "historical_level_unverified",
+        "note": "No dated nursery designation was verified for Saint Joseph in Kansas City. Similarly named hospitals elsewhere are excluded.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "no numerical source recovered",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-cfcedec37ecd6bb2",
@@ -6487,14 +6804,25 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "historical_level_unverified",
-      "note": "No dated nursery designation was verified for Saint Mary’s in Blue Springs. Other Saint Mary’s hospitals are excluded.",
-      "review_urls": [],
+      "assessment": "unresolved",
+      "note": "No hospital-specific numerical nursery tier was recovered for St. Mary’s Medical Center, Blue Springs. The old uncited Level I suggestion is not adopted. Service evidence and all original measurements remain visible.",
+      "review_urls": [
+        "https://www.ahadata.com/aha-annual-survey-database"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "historical_level_unverified",
+        "note": "No dated nursery designation was verified for Saint Mary’s in Blue Springs. Other Saint Mary’s hospitals are excluded.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "no numerical source recovered",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-6b977c2154f83b23",
@@ -7531,14 +7859,36 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "campus_scope_unresolved",
-      "note": "The record identifies the former 601 North 30th Street campus. Current Creighton–Bergan Mercy Level III at Mercy Road does not establish the old campus’s tier.",
-      "review_urls": [],
+      "assessment": "historical_primary",
+      "note": "The Board of Nursing publication explicitly lists Creighton University Medical Center among Nebraska’s Level 3 NICUs and separately lists Bergan Mercy. This identifies the original Creighton campus, not the later Creighton–Bergan Mercy combination. Fall 2006 is the historical observation period; continuous 2011–2024 designation is not established.",
+      "review_urls": [
+        "https://dhhs.ne.gov/licensure/Documents/Fall06.pdf#page=13"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III",
+          "date": "2006",
+          "scope": "original Creighton campus; historical 2006 report",
+          "source": "Nebraska Board of Nursing, Nebraska Nursing News, Fall 2006",
+          "urls": [
+            "https://dhhs.ne.gov/licensure/Documents/Fall06.pdf#page=13"
+          ],
+          "status": "historical_primary"
+        }
+      ],
+      "previous_review": {
+        "assessment": "campus_scope_unresolved",
+        "note": "The record identifies the former 601 North 30th Street campus. Current Creighton–Bergan Mercy Level III at Mercy Road does not establish the old campus’s tier.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "state board publication",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-c55394872fa571cb",
@@ -10685,14 +11035,36 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "historical_level_unverified",
-      "note": "The older inventory suggests Level II without a usable citation. Other Ballad neonatal centers cannot establish Indian Path’s historical tier.",
-      "review_urls": [],
+      "assessment": "basic_nursery",
+      "note": "The FY2018 delivery-hospital table identifies Indian Path Community Hospital as Level I. The accompanying discussion describes transfer of infants requiring higher care to Niswonger. Level I is a well-baby nursery, not a NICU. This does not resolve earlier AHA intermediate-service reports or establish that no NICU ever operated during the entire study. The table and dated cover were visually verified.",
+      "review_urls": [
+        "https://www.tn.gov/content/dam/tn/health/documents/copa/20181228131010022.pdf#page=8"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/4268"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "I",
+          "date": "2018",
+          "scope": "well-baby nursery; not a NICU",
+          "source": "Ballad Health filing to Tennessee Department of Health, December 28 2018",
+          "urls": [
+            "https://www.tn.gov/content/dam/tn/health/documents/copa/20181228131010022.pdf#page=8"
+          ],
+          "status": "basic_nursery"
+        }
+      ],
+      "previous_review": {
+        "assessment": "historical_level_unverified",
+        "note": "The older inventory suggests Level II without a usable citation. Other Ballad neonatal centers cannot establish Indian Path’s historical tier.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "provider filing to state; table visually verified",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-334c1bad44828b21",
@@ -10937,16 +11309,28 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "campus_scope_unresolved",
-      "note": "Combined Garland/McKinney tax narratives describe McKinney’s Level III service. Garland-specific evidence is still needed.",
-      "review_urls": [],
+      "assessment": "unresolved",
+      "note": "Garland-specific institutional history and the Baylor article confirm a neonatal unit but do not state a numerical tier. Combined Garland/McKinney tax narratives describe McKinney’s Level III service and do not establish Garland’s tier.",
+      "review_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200659/",
+        "https://www.garlandtx.gov/DocumentCenter/View/22903/Garland-Health-and-Hospitals#page=3"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2300+Marie+Curie+Boulevard%2C+Garland%2C+TX%2C+75042&benchmark=Public_AR_Current&format=json",
         "https://garlandtx.gov/CivicAlerts.aspx?AID=1826&ARC=1629",
         "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2019.html"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "campus_scope_unresolved",
+        "note": "Combined Garland/McKinney tax narratives describe McKinney’s Level III service. Garland-specific evidence is still needed.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "clinical article and city history; tier not stated",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-point-5469",
@@ -11875,14 +12259,36 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "historical_level_unverified",
-      "note": "The reviewed 2008 Seton network passage describes two Level III referral units without unambiguously identifying Brackenridge. Institutional confirmation is needed.",
-      "review_urls": [],
+      "assessment": "reported_secondary",
+      "note": "The University Medical Center Brackenridge section explicitly lists Level III neonatal maternity services. This is an undated historical area-hospital directory, not a state designation record. Publication date, duration and continuity through the study remain unverified; no reopening is inferred.",
+      "review_urls": [
+        "https://www.mapsofaustin.com/austin-area-hospitals/"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/7324"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III",
+          "date": "Undated",
+          "scope": "historical Brackenridge directory report; undated",
+          "source": "Austin area hospital directory, Brackenridge service list",
+          "urls": [
+            "https://www.mapsofaustin.com/austin-area-hospitals/"
+          ],
+          "status": "reported_secondary"
+        }
+      ],
+      "previous_review": {
+        "assessment": "historical_level_unverified",
+        "note": "The reviewed 2008 Seton network passage describes two Level III referral units without unambiguously identifying Brackenridge. Institutional confirmation is needed.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "secondary area-hospital directory",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-point-6198",
@@ -11893,14 +12299,36 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "campus_scope_unresolved",
-      "note": "Current Level IV applies to El Paso Children’s after the 2012 transfer. The historical UMC/Thomason NICU needs its own dated level source.",
-      "review_urls": [],
+      "assessment": "historical_manual",
+      "note": "The indexed reproduction of a TTUHSC clinical manual describes Thomason Hospital’s special care nursery as an 18-bed Level III intensive nursery and a separate 28-bed Level II intermediate nursery. These are parallel units, not a level change or expansion. The historical manual is undated and the original PDF was not recovered; the indexed passage explicitly identifies Thomason. It is not evidence of current UMC Level IV or of post-transfer reopening.",
+      "review_urls": [
+        "https://studyres.com/doc/4464161/"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/6198"
       ],
-      "levels": []
+      "levels": [
+        {
+          "level": "III intensive / II intermediate",
+          "date": "Undated",
+          "scope": "historical Thomason manual; undated indexed reproduction",
+          "source": "Reproduced TTUHSC neonatal clinical manual, Thomason Hospital",
+          "urls": [
+            "https://studyres.com/doc/4464161/"
+          ],
+          "status": "historical_manual"
+        }
+      ],
+      "previous_review": {
+        "assessment": "campus_scope_unresolved",
+        "note": "Current Level IV applies to El Paso Children’s after the 2012 transfer. The historical UMC/Thomason NICU needs its own dated level source.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "clinical manual reproduction; original not recovered",
+      "remaining_operating_tier_question": false
     },
     {
       "hospital_id": "annual-point-6209",
@@ -12217,15 +12645,26 @@
       "aha_linked": true,
       "review_cohort": true,
       "independent_nicu_evidence_cohort": false,
-      "assessment": "level_not_stated",
-      "note": "The hospital’s widely reported Level III is a trauma designation. NICU service evidence does not establish a numerical neonatal tier.",
-      "review_urls": [],
+      "assessment": "unresolved",
+      "note": "A clinical staff biography mentions prior work in Virginia Beach General’s Special Care Nursery but no numerical neonatal tier. The hospital’s widely reported Level III is trauma. Princess Anne is a distinct receiving hospital and its tier cannot be copied here.",
+      "review_urls": [
+        "https://jordanandassociates.org/natalie-zabelka/"
+      ],
       "existing_source_urls": [
         "https://www.ahadata.com/aha-annual-survey-database",
         "https://www.sentara.com/en/health-care/services/laboratory-services/locations-and-drawsites",
         "https://services2.arcgis.com/RQcpPaCpMAXzUI5g/arcgis/rest/services/US_Hospitals/FeatureServer/0/6558"
       ],
-      "levels": []
+      "levels": [],
+      "previous_review": {
+        "assessment": "level_not_stated",
+        "note": "The hospital’s widely reported Level III is a trauma designation. NICU service evidence does not establish a numerical neonatal tier.",
+        "review_urls": [],
+        "levels": []
+      },
+      "reviewed_on": "2026-12-07",
+      "evidence_grade": "clinical employment history; tier not stated",
+      "remaining_operating_tier_question": true
     },
     {
       "hospital_id": "annual-84b7271f30384a06",
@@ -12983,15 +13422,38 @@
       "levels": []
     }
   ],
+  "followup_counts_by_evidence_status": {
+    "authorization_only": 1,
+    "provisional": 4,
+    "unresolved": 7,
+    "duplicate_alias": 1,
+    "reported_secondary": 3,
+    "supported": 1,
+    "supported_category": 1,
+    "provider_classification": 1,
+    "historical_primary": 1,
+    "basic_nursery": 1,
+    "historical_manual": 1
+  },
   "validation": {
     "passed": true,
-    "hospital_dots": 2313,
-    "new_source_observations": 40,
-    "identity_and_locations_unchanged": true,
-    "closure_reviews_updated": 2
+    "hospital_dots": 2312,
+    "only_new_identity_merge": "Oakland/Richmond alias into Oakland",
+    "original_direct_observations_preserved": 56123,
+    "original_source_history_records_preserved": 39843,
+    "annual_rows_preserved": 38010,
+    "operating_hospital_years_unchanged": 36992,
+    "original_source_tables_preserved": 20,
+    "followup_records": 22,
+    "followup_source_observations": 25,
+    "dated_snapshots_not_backdated": true,
+    "authorization_not_promoted_to_operating_level": true,
+    "basic_nursery_not_labeled_nicu": true,
+    "all_followup_citations_preserved": true
   },
   "coverage_after": {
-    "profiles_with_a_reported_level": 1621,
-    "profiles_without_public_level": 692
+    "profiles_with_reported_nicu_level": 1629,
+    "profiles_with_basic_nursery_only": 1,
+    "profiles_without_reported_level": 682
   }
 }
