@@ -145,7 +145,7 @@
         }
         if(!documented)s.events.at(-1).links=[{url:surveyURL,label:'AHA survey'}];
       }
-      reference(s,surveyURL,'AHA survey');
+      if(!(identityReviews.non_aha_annual_records||[]).includes(h.id))reference(s,surveyURL,'AHA survey');
     }
     const seen=new Set();
     for(const r of [...data.dated_service_events,...data.service_history_events]){
@@ -201,6 +201,10 @@
       s.search=normal([s.name,s.address,s.city,s.state,s.zip,...s.aliases].join(' '));
     }
     if(!combine)return sites;
+    // Apply reviewed eligibility before identity consolidation so excluded source IDs
+    // cannot reappear as dots through aliases. Original payloads remain archived.
+    const excludedIds=new Set(identityReviews.eligibility_exclusions||[]);
+    for(const id of excludedIds)sites.delete(id);
     const result=NICUHospitalIdentity.consolidate(sites,identityReviews);
     for(const r of data.reviewed_service_closures||[]){
       const s=result.get(r.hospital_id);if(!s)throw new Error('Reviewed closure has no existing hospital: '+r.hospital_id);

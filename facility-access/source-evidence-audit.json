@@ -3,14 +3,14 @@
   "scope": "All profiles and capacity cards in this public map snapshot",
   "passed": true,
   "summary": {
-    "hospital_profiles": 2312,
+    "hospital_profiles": 2276,
     "direct_observations": 56162,
-    "annual_bed_level_measurements": 73148,
+    "annual_bed_level_measurements": 73134,
     "direct_undated_observations": 2409,
-    "history_contributors_checked": 128843,
-    "profiles_without_beds": 722,
-    "profiles_without_levels": 682,
-    "profiles_without_either": 636,
+    "history_contributors_checked": 128829,
+    "profiles_without_beds": 688,
+    "profiles_without_levels": 646,
+    "profiles_without_either": 602,
     "capacity_events": 1789,
     "documented_capacity_events": 61,
     "survey_capacity_signals": 1728,
@@ -516,22 +516,8 @@
       "level_available": false
     },
     {
-      "id": "annual-31ef395769af3ad7",
-      "hospital": "ST. VINCENT DOCTORS HOSPITAL",
-      "state": "AR",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-4dc3e21608510a9c",
       "hospital": "Southwest Arkansas Regional Medical Center",
-      "state": "AR",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-33f706b3f87cc8fb",
-      "hospital": "St Bernards Regional Medical Center",
       "state": "AR",
       "beds_available": false,
       "level_available": false
@@ -607,22 +593,8 @@
       "level_available": false
     },
     {
-      "id": "annual-16ea16ee8b6541ff",
-      "hospital": "MARYVALE SAMARITAN MEDICAL CENTER",
-      "state": "AZ",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-83571bdb45161532",
       "hospital": "Sonora Behavioral Health Hospital",
-      "state": "AZ",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-85826efe43b6fda4",
-      "hospital": "TMC for CHILDREN, at TUCSON MEDICAL CENTER",
       "state": "AZ",
       "beds_available": false,
       "level_available": false
@@ -721,20 +693,6 @@
     {
       "id": "annual-point-4",
       "hospital": "Emanuel Medical Center",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_1348bdc5674350fd",
-      "hospital": "FREMONT MEDICAL CENTER",
-      "state": "CA",
-      "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "SITE_55201b7991f8a1fb",
-      "hospital": "GENERAL HOSPITAL, THE",
       "state": "CA",
       "beds_available": true,
       "level_available": false
@@ -943,13 +901,6 @@
       "level_available": false
     },
     {
-      "id": "annual-0b77add89f3d6420",
-      "hospital": "MEMORIAL HOSPITAL NORTH",
-      "state": "CO",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-1825fc6f18fd42e3",
       "hospital": "Montrose Regional Health",
       "state": "CO",
@@ -959,20 +910,6 @@
     {
       "id": "annual-point-1829",
       "hospital": "Prowers Medical Center",
-      "state": "CO",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-point-8162",
-      "hospital": "ST. FRANCIS HOSPITAL - INTERQUEST",
-      "state": "CO",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-49175ccd4bdcc850",
-      "hospital": "St Francis Medical Center",
       "state": "CO",
       "beds_available": false,
       "level_available": false
@@ -1076,13 +1013,6 @@
       "level_available": false
     },
     {
-      "id": "annual-435b54efb82f343b",
-      "hospital": "FLORIDA MEMORIAL MEDICAL PARKWAY",
-      "state": "FL",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-e956faf1d2d07b44",
       "hospital": "Gulf Coast Medical Center",
       "state": "FL",
@@ -1146,20 +1076,6 @@
       "level_available": false
     },
     {
-      "id": "annual-4698af6055a510cf",
-      "hospital": "SARASOTA MEMORIAL",
-      "state": "FL",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-3f994cbd244377a0",
-      "hospital": "ST. JOSEPH'S WOMEN'S HOSPITAL",
-      "state": "FL",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-696",
       "hospital": "South Florida Baptist Hospital",
       "state": "FL",
@@ -1169,13 +1085,6 @@
     {
       "id": "annual-point-487",
       "hospital": "Tampa General Hospital Brooksville",
-      "state": "FL",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-0ae5a68ae345b6c0",
-      "hospital": "WOLFSON CHILDREN'S HOSPITAL",
       "state": "FL",
       "beds_available": false,
       "level_available": false
@@ -1284,13 +1193,6 @@
       "state": "GA",
       "beds_available": false,
       "level_available": true
-    },
-    {
-      "id": "annual-56b9845df026ed94",
-      "hospital": "THE MEDICAL CENTER OF COLUMBUS GEORGIA",
-      "state": "GA",
-      "beds_available": false,
-      "level_available": false
     },
     {
       "id": "annual-532f2b09b479ceff",
@@ -1641,13 +1543,6 @@
       "state": "IL",
       "beds_available": false,
       "level_available": true
-    },
-    {
-      "id": "annual-5de02241116a3408",
-      "hospital": "EDWARD HOSPITAL & HEALTH SERVICES",
-      "state": "IL",
-      "beds_available": false,
-      "level_available": false
     },
     {
       "id": "annual-point-1172",
@@ -2357,13 +2252,6 @@
       "level_available": false
     },
     {
-      "id": "annual-2873580987e25bd0",
-      "hospital": "UNIVERSITY OF MARYLAND SCHOOL OF MEDICINE",
-      "state": "MD",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-2484",
       "hospital": "University of Maryland Upper Chesapeake Medical Center",
       "state": "MD",
@@ -2602,13 +2490,6 @@
       "level_available": false
     },
     {
-      "id": "annual-5cbc5e5a4918567b",
-      "hospital": "ST. MARY'S MEDICAL CENTER",
-      "state": "MN",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-2148",
       "hospital": "Sanford Bemidji Medical Center",
       "state": "MN",
@@ -2658,13 +2539,6 @@
       "level_available": false
     },
     {
-      "id": "annual-4b3eb746966bb720",
-      "hospital": "COX HEALTH",
-      "state": "MO",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-325bf2b1c1f5c258",
       "hospital": "Capital Region Medical Center",
       "state": "MO",
@@ -2709,13 +2583,6 @@
     {
       "id": "annual-b92e4f0c3e6fc097",
       "hospital": "Poplar Bluff Regional Medical Center",
-      "state": "MO",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-31124ecbfc634c9a",
-      "hospital": "SOUTHEAST MISSOURI HOSPITAL",
       "state": "MO",
       "beds_available": false,
       "level_available": false
@@ -2952,13 +2819,6 @@
       "level_available": false
     },
     {
-      "id": "annual-c5aef740a1d4f5b8",
-      "hospital": "CAROLINAS MEDICAL CENTER - PINEVILLE HOSPITAL",
-      "state": "NC",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-7111",
       "hospital": "Carolinas Medical Center-Mercy",
       "state": "NC",
@@ -3015,13 +2875,6 @@
       "level_available": false
     },
     {
-      "id": "annual-5c4bcd290f9d32cd",
-      "hospital": "REX HOSPITAL",
-      "state": "NC",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-b40b5be694bfe5f9",
       "hospital": "Randolph Health",
       "state": "NC",
@@ -3066,13 +2919,6 @@
     {
       "id": "annual-fa71ba160f7af1bb",
       "hospital": "UNC Health Rockingham",
-      "state": "NC",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-31b78ba198c7fad0",
-      "hospital": "WOMEN'S HOSPITAL OF GREENSBORO/Cone Health Women’s Hospital",
       "state": "NC",
       "beds_available": false,
       "level_available": false
@@ -3554,13 +3400,6 @@
       "level_available": false
     },
     {
-      "id": "annual-e6c68a042f70569d",
-      "hospital": "SISTERS HOSPITAL",
-      "state": "NY",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-6ad5cc55eee401a8",
       "hospital": "SVCMC-ST VINCENT'S CTRS  NY & WEST BRANCHES",
       "state": "NY",
@@ -3626,20 +3465,6 @@
     {
       "id": "annual-point-4899",
       "hospital": "Bluffton Hospital",
-      "state": "OH",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-2ef3f5cb614ce48f",
-      "hospital": "CHILDREN'S HOSPITAL AKRON",
-      "state": "OH",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-229d956876194a68",
-      "hospital": "CLEVELAND CLINIC formally MERIDIA HILLCREST HOSPITAL",
       "state": "OH",
       "beds_available": false,
       "level_available": false
@@ -4006,13 +3831,6 @@
       "hospital": "Regional Hospital of Scranton",
       "state": "PA",
       "beds_available": true,
-      "level_available": false
-    },
-    {
-      "id": "annual-c08c88c7fef3f3f8",
-      "hospital": "ST. LUKE'S HOSPITAL",
-      "state": "PA",
-      "beds_available": false,
       "level_available": false
     },
     {
@@ -4464,13 +4282,6 @@
       "level_available": false
     },
     {
-      "id": "annual-8f0fd4b2a60bbfa4",
-      "hospital": "ST. MARY'S MEDICAL CENTER",
-      "state": "TN",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-0e22b10587c1f174",
       "hospital": "Starr Regional Medical Center-Athens",
       "state": "TN",
@@ -4534,13 +4345,6 @@
       "level_available": false
     },
     {
-      "id": "annual-4b76c9394395f812",
-      "hospital": "BAYLOR MEDICAL CENTER Carrollton",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-7647",
       "hospital": "Baptist Orange Hospital",
       "state": "TX",
@@ -4562,22 +4366,8 @@
       "level_available": false
     },
     {
-      "id": "annual-e6cbb1cf76109ef3",
-      "hospital": "Bush Renner",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-171dfd00db1befdb",
       "hospital": "CHRISTUS Good Shepherd Medical Center-Marshall",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-ec31ed7c2a108109",
-      "hospital": "CHRISTUS Hospital-St Mary",
       "state": "TX",
       "beds_available": false,
       "level_available": false
@@ -4599,13 +4389,6 @@
     {
       "id": "annual-7c5464c996607380",
       "hospital": "CHRISTUS Spohn Hospital Kleberg",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-07d4c2fd71ae7031",
-      "hospital": "COVENANT HOSPITAL",
       "state": "TX",
       "beds_available": false,
       "level_available": false
@@ -4641,13 +4424,6 @@
     {
       "id": "annual-ac53b97166d67cf0",
       "hospital": "East Houston Regional Medical Center",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-5b8164f660a6bc04",
-      "hospital": "East Texas Medical Center",
       "state": "TX",
       "beds_available": false,
       "level_available": false
@@ -4828,13 +4604,6 @@
       "level_available": false
     },
     {
-      "id": "annual-83ca3d7e0dfea365",
-      "hospital": "Paris Regional Medical Center South Campus",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-6051",
       "hospital": "Pecos County Memorial Hospital",
       "state": "TX",
@@ -4912,13 +4681,6 @@
       "level_available": false
     },
     {
-      "id": "annual-76f421d762010dca",
-      "hospital": "Texas Childrens Hospital-Pavilion for Women",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-6133",
       "hospital": "Texas Health Harris Methodist Hospital Cleburne",
       "state": "TX",
@@ -4940,13 +4702,6 @@
       "level_available": false
     },
     {
-      "id": "annual-86c49eee7b66e15a",
-      "hospital": "Texas Regional Medical Center Sunnyvale",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
       "id": "annual-point-5798",
       "hospital": "The Woodlands Specialty Hospital",
       "state": "TX",
@@ -4963,13 +4718,6 @@
     {
       "id": "annual-72473b5aede73e55",
       "hospital": "UT Health North Campus Tyler",
-      "state": "TX",
-      "beds_available": false,
-      "level_available": false
-    },
-    {
-      "id": "annual-d4e8a9688432d371",
-      "hospital": "UT Southwestern University Hospital-St Paul",
       "state": "TX",
       "beds_available": false,
       "level_available": false
@@ -26548,7 +26296,7 @@
     },
     {
       "id": "SITE_3e0cce130605818d",
-      "hospital": "Richardson Regional Medical Center (Methodist Richardson Medical Center)",
+      "hospital": "Methodist Richardson Medical Center",
       "date": "2019",
       "title": "Capacity change · Increase",
       "documented": false,
@@ -26564,7 +26312,7 @@
     },
     {
       "id": "SITE_3e0cce130605818d",
-      "hospital": "Richardson Regional Medical Center (Methodist Richardson Medical Center)",
+      "hospital": "Methodist Richardson Medical Center",
       "date": "2018",
       "title": "Capacity change · Increase",
       "documented": false,
@@ -26580,7 +26328,7 @@
     },
     {
       "id": "SITE_3e0cce130605818d",
-      "hospital": "Richardson Regional Medical Center (Methodist Richardson Medical Center)",
+      "hospital": "Methodist Richardson Medical Center",
       "date": "2016",
       "title": "Capacity change · Increase",
       "documented": false,
@@ -26596,7 +26344,7 @@
     },
     {
       "id": "SITE_3e0cce130605818d",
-      "hospital": "Richardson Regional Medical Center (Methodist Richardson Medical Center)",
+      "hospital": "Methodist Richardson Medical Center",
       "date": "2015",
       "title": "Capacity change · Increase",
       "documented": false,

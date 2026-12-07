@@ -1,0 +1,27 @@
+{
+  "reviewed_on": "2026-12-07",
+  "before": {
+    "hospitals": 2312,
+    "observations": 56162,
+    "annualRows": 38010,
+    "sourceHistory": 39843,
+    "unlocated": 0,
+    "unknownLevels": 681
+  },
+  "after": {
+    "hospitals": 2276,
+    "observations": 56162,
+    "annualRows": 37940,
+    "sourceHistory": 39773,
+    "unlocated": 0,
+    "unknownLevels": 645
+  },
+  "reviewed": {
+    "reviewed": 43,
+    "excluded": 5,
+    "aliases_consolidated": 31,
+    "retained_with_qualification": 7
+  },
+  "retained_profiles_checked": 2307,
+  "all_retained_observations_annual_rows_histories_events_and_references_preserved": true
+}

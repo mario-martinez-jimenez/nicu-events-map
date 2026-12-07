@@ -1,14 +1,13 @@
 {
-  "comparison_basis": "Prior published map plus 25 follow-up observations; original records conserved by audit_followup.cjs",
   "source_listings": 3439,
-  "hospital_locations": 2312,
-  "mapped": 2312,
-  "source_observations_before": 56123,
-  "source_observations_after": 56148,
-  "followup_source_observations_added": 25,
-  "display_observations": 51018,
-  "hospital_years_before": 38010,
-  "hospital_years_after": 38010,
+  "hospital_locations": 2276,
+  "mapped": 2276,
+  "source_observations_before": 56162,
+  "source_observations_after": 56162,
+  "display_observations": 51032,
+  "repeated_observation_copies_combined": 5130,
+  "hospital_years_before": 37968,
+  "hospital_years_after": 37898,
   "review_entries_before": 917,
   "review_entries_after": 917,
   "aha_survey_reviews_before": 917,
@@ -1395,6 +1394,241 @@
       "basis": "Reviewed identity: DHCS explicitly names Kaiser Foundation Hospital–Oakland/Richmond as an alias of Kaiser Permanente Oakland Medical Center, Regional NICU, at 275 West MacArthur. Merge with the existing Oakland hospital profile and preserve all reporting-entity observations. Kaiser reports Level 3 at Oakland in the webpage snapshot observed December 7, 2026. This does not assign a NICU to Richmond or allocate combined financial values to a campus. DHCS 7.12.17 is a center identifier, not a date."
     },
     {
+      "left": "SITE_be6f3db1cec711af",
+      "right": "annual-69c41203d83456b8",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_be6f3db1cec711af",
+      "right": "SITE_46e7f07dcb489335",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_be6f3db1cec711af",
+      "right": "annual-33f706b3f87cc8fb",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "annual-point-7219",
+      "right": "annual-16ea16ee8b6541ff",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Maryvale Samaritan and Abrazo Maryvale are the same hospital. Retain the existing AHA-linked profile and original dates; this identity match does not independently establish NICU level."
+    },
+    {
+      "left": "SITE_c3e07ce9e08d07fb",
+      "right": "annual-85826efe43b6fda4",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_edc50d8b8d29c880",
+      "right": "SITE_eb19fd33d1dabaa6",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Fremont was a campus of the same hospital. The 2017 California Attorney General report documents transfer of its NICU to Rideout and expansion to six beds. Preserve the former campus history at the continuing hospital profile."
+    },
+    {
+      "left": "SITE_edc50d8b8d29c880",
+      "right": "SITE_1348bdc5674350fd",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Fremont was a campus of the same hospital. The 2017 California Attorney General report documents transfer of its NICU to Rideout and expansion to six beds. Preserve the former campus history at the continuing hospital profile."
+    },
+    {
+      "left": "SITE_72b8e17e689228b1",
+      "right": "annual-0b77add89f3d6420",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same Memorial Hospital North campus. Preserve directory Level III reports and all other source values; current UCHealth information describes North as Level II special care. Do not infer a dated level-change event from conflicting snapshots."
+    },
+    {
+      "left": "SITE_bc2642bda3c2a83a",
+      "right": "annual-49175ccd4bdcc850",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_64bc23c9dc437d19",
+      "right": "annual-435b54efb82f343b",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_781cbcf33722db3c",
+      "right": "annual-4698af6055a510cf",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_9824ef7899b6da44",
+      "right": "annual-3f994cbd244377a0",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_a0abf04ac9c94f14",
+      "right": "annual-0ae5a68ae345b6c0",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_3acf3820e6514bc1",
+      "right": "annual-point-850",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_3acf3820e6514bc1",
+      "right": "annual-56b9845df026ed94",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_c5b3049cc0d078f4",
+      "right": "annual-5de02241116a3408",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_a632078c4afe99aa",
+      "right": "annual-2873580987e25bd0",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: University of Maryland School of Medicine is an academic reporting label for clinical neonatal services at University of Maryland Medical Center, not an additional hospital dot."
+    },
+    {
+      "left": "SITE_97a2a4c1a1537e91",
+      "right": "annual-a0440d880e32b0c8",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_97a2a4c1a1537e91",
+      "right": "annual-5cbc5e5a4918567b",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_5dc8a182f694ed5e",
+      "right": "annual-4b3eb746966bb720",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: The legacy Cox Health network label is consolidated into the documented Cox South neonatal service profile; source scope and reporting names remain in history."
+    },
+    {
+      "left": "SITE_87889d1f37c3fbf8",
+      "right": "annual-31124ecbfc634c9a",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_18b9d5eb4ecfdff9",
+      "right": "annual-c5aef740a1d4f5b8",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_754241dab557385a",
+      "right": "annual-5c4bcd290f9d32cd",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_8d34f9ccf31989e6",
+      "right": "annual-06b898971c14fb0f",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Former Women’s Hospital and the relocated Cone Women’s service are retained in one continuing service profile, with former campus names and dates preserved."
+    },
+    {
+      "left": "SITE_8d34f9ccf31989e6",
+      "right": "annual-31b78ba198c7fad0",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Former Women’s Hospital and the relocated Cone Women’s service are retained in one continuing service profile, with former campus names and dates preserved."
+    },
+    {
+      "left": "SITE_86cc9731f01ca3c4",
+      "right": "annual-e6c68a042f70569d",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_4569b50aab6e1efb",
+      "right": "SITE_e70213c64fa135c2",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_4569b50aab6e1efb",
+      "right": "annual-2ef3f5cb614ce48f",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_ef00143ac632901f",
+      "right": "annual-229d956876194a68",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_276ccb4357f59861",
+      "right": "annual-c08c88c7fef3f3f8",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "annual-334c1bad44828b21",
+      "right": "annual-c20bb68709663134",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: St. Mary’s Knoxville was renamed Physicians Regional. Tennova explicitly documented its NICU in January 2018. This is distinct from North Knoxville Medical Center."
+    },
+    {
+      "left": "annual-334c1bad44828b21",
+      "right": "annual-ebb2854cef081eba",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: St. Mary’s Knoxville was renamed Physicians Regional. Tennova explicitly documented its NICU in January 2018. This is distinct from North Knoxville Medical Center."
+    },
+    {
+      "left": "annual-334c1bad44828b21",
+      "right": "annual-8f0fd4b2a60bbfa4",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: St. Mary’s Knoxville was renamed Physicians Regional. Tennova explicitly documented its NICU in January 2018. This is distinct from North Knoxville Medical Center."
+    },
+    {
+      "left": "SITE_464db17868e0b12e",
+      "right": "annual-4b76c9394395f812",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "SITE_3e0cce130605818d",
+      "right": "annual-2ffd4a5409bb27b1",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Bush/Renner is a location label for Methodist Richardson’s hospital at 2831 E President George Bush Highway. Retain the former Campbell campus address as historical reporting information."
+    },
+    {
+      "left": "SITE_3e0cce130605818d",
+      "right": "annual-e6cbb1cf76109ef3",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Bush/Renner is a location label for Methodist Richardson’s hospital at 2831 E President George Bush Highway. Retain the former Campbell campus address as historical reporting information."
+    },
+    {
+      "left": "SITE_4cbbbd8ee846c060",
+      "right": "SITE_87e23936e9a39c63",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: The network label Covenant Hospital is consolidated with the documented Covenant Children’s neonatal service. Preserve reporting scope and all original source measurements."
+    },
+    {
+      "left": "SITE_4cbbbd8ee846c060",
+      "right": "annual-61035259aabb904c",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: The network label Covenant Hospital is consolidated with the documented Covenant Children’s neonatal service. Preserve reporting scope and all original source measurements."
+    },
+    {
+      "left": "SITE_4cbbbd8ee846c060",
+      "right": "annual-9a39ece3b880ea8f",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: The network label Covenant Hospital is consolidated with the documented Covenant Children’s neonatal service. Preserve reporting scope and all original source measurements."
+    },
+    {
+      "left": "SITE_4cbbbd8ee846c060",
+      "right": "TX|TX_COVENANTCHILDRENSHOSPITAL|LUBBOCK|79410",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: The network label Covenant Hospital is consolidated with the documented Covenant Children’s neonatal service. Preserve reporting scope and all original source measurements."
+    },
+    {
+      "left": "SITE_4cbbbd8ee846c060",
+      "right": "annual-07d4c2fd71ae7031",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: The network label Covenant Hospital is consolidated with the documented Covenant Children’s neonatal service. Preserve reporting scope and all original source measurements."
+    },
+    {
+      "left": "annual-bf32490866360189",
+      "right": "TX|TX_UTHEALTHEASTTEXASTYLERREGIONALHOSPITAL|TYLER|75701",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "annual-bf32490866360189",
+      "right": "annual-5b8164f660a6bc04",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Same documented hospital under an abbreviated, former or network reporting name. Retain all source measurements, dates, definitions, references and historical campus information."
+    },
+    {
+      "left": "annual-5e6c412e86aeec32",
+      "right": "annual-83ca3d7e0dfea365",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: North and South are reporting campuses of Paris Regional Medical Center. Consolidate into its existing hospital profile, retaining campus-specific history. This identity match does not independently establish an intensive-care tier; current Level I basic nursery is not Level II NICU."
+    },
+    {
+      "left": "SITE_fe686784e8f1a2eb",
+      "right": "SITE_634aec998657ab0a",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Pavilion for Women is part of the Texas Children’s hospital complex. Preserve Pavilion-specific Level III and bed measurements separately from the main hospital’s Level IV unit observations."
+    },
+    {
+      "left": "SITE_fe686784e8f1a2eb",
+      "right": "annual-76f421d762010dca",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: Pavilion for Women is part of the Texas Children’s hospital complex. Preserve Pavilion-specific Level III and bed measurements separately from the main hospital’s Level IV unit observations."
+    },
+    {
+      "left": "SITE_371149a550b98285",
+      "right": "annual-d4e8a9688432d371",
+      "basis": "Reviewed identity: 2026-12-07 eligibility/identity review: UT Southwestern documents the December 2014 transfer, including NICU infants, from St. Paul to its replacement Clements University Hospital. Preserve the former campus and service chronology in one hospital profile."
+    },
+    {
       "left": "SITE_acbdbe1d6bcb1910",
       "right": "SITE_7a15e62710d87468",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
@@ -1418,11 +1652,6 @@
       "left": "SITE_547dd749d642b093",
       "right": "SITE_5e7257bbdbbabbef",
       "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "SITE_46e7f07dcb489335",
-      "right": "SITE_be6f3db1cec711af",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
       "left": "SITE_1abc3b0e2f928035",
@@ -1493,11 +1722,6 @@
       "left": "SITE_1f81ecff146c2abf",
       "right": "SITE_63551dd2242a4273",
       "basis": "Same hospital name tokens and city, with campus coordinates within 250 metres"
-    },
-    {
-      "left": "SITE_edc50d8b8d29c880",
-      "right": "SITE_eb19fd33d1dabaa6",
-      "basis": "Same standardized hospital street address and city"
     },
     {
       "left": "SITE_98147392adeb4bf0",
@@ -2005,11 +2229,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "SITE_e70213c64fa135c2",
-      "right": "SITE_4569b50aab6e1efb",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
       "left": "SITE_d449e58fc7247def",
       "right": "SITE_1b639005ffc095e5",
       "basis": "Same standardized hospital street address and city"
@@ -2115,11 +2334,6 @@
       "basis": "Same standardized hospital street address and ZIP"
     },
     {
-      "left": "SITE_87e23936e9a39c63",
-      "right": "SITE_4cbbbd8ee846c060",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
       "left": "SITE_1b05f97b4d492207",
       "right": "SITE_007cdea3fd64b5c1",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
@@ -2168,11 +2382,6 @@
       "left": "SITE_82cca422466fee6d",
       "right": "SITE_d974cc87953dfc29",
       "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "SITE_fe686784e8f1a2eb",
-      "right": "SITE_634aec998657ab0a",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
       "left": "SITE_32df2b30d5d83064",
@@ -2580,11 +2789,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "TX|TX_COVENANTCHILDRENSHOSPITAL|LUBBOCK|79410",
-      "right": "SITE_4cbbbd8ee846c060",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
       "left": "TX|TX_ODESSAREGIONALMEDICALCENTER|ODESSA|79760",
       "right": "SITE_8d4dba1534bdcf16",
       "basis": "Same standardized hospital street address and city"
@@ -2772,11 +2976,6 @@
     {
       "left": "annual-866055784c531546",
       "right": "SITE_ed1932ac18b812db",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "annual-69c41203d83456b8",
-      "right": "SITE_be6f3db1cec711af",
       "basis": "Same standardized hospital street address and city"
     },
     {
@@ -3910,11 +4109,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "annual-point-850",
-      "right": "SITE_3acf3820e6514bc1",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
       "left": "annual-point-856",
       "right": "SITE_f202f724f7ed6a5d",
       "basis": "Same standardized hospital street address and city"
@@ -4200,11 +4394,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "annual-a0440d880e32b0c8",
-      "right": "SITE_a0c93c228a5e4c26",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
       "left": "annual-1056692045fe68af",
       "right": "SITE_3a9d89a9cb881f8a",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
@@ -4288,11 +4477,6 @@
       "left": "annual-efcd20f0a35aa89c",
       "right": "SITE_dfd0aaa81d95c431",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
-      "left": "annual-06b898971c14fb0f",
-      "right": "SITE_0d609a2a7aada852",
-      "basis": "Same standardized hospital street address and city"
     },
     {
       "left": "annual-effcb40f813edefa",
@@ -4790,16 +4974,6 @@
       "basis": "Same standardized hospital street address and city"
     },
     {
-      "left": "annual-334c1bad44828b21",
-      "right": "annual-c20bb68709663134",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "annual-ebb2854cef081eba",
-      "right": "annual-c20bb68709663134",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
       "left": "annual-1972357867ebe90e",
       "right": "SITE_78f978759ed37e85",
       "basis": "Same standardized hospital street address and city"
@@ -4932,16 +5106,6 @@
     {
       "left": "annual-5aa0a768033905d2",
       "right": "SITE_04209952c2d4f362",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "annual-61035259aabb904c",
-      "right": "SITE_4cbbbd8ee846c060",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
-      "left": "annual-9a39ece3b880ea8f",
-      "right": "SITE_87e23936e9a39c63",
       "basis": "Same standardized hospital street address and city"
     },
     {
@@ -5245,11 +5409,6 @@
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
-      "left": "annual-2ffd4a5409bb27b1",
-      "right": "SITE_72ec20c31851b1dd",
-      "basis": "Same standardized hospital street address and city"
-    },
-    {
       "left": "annual-db10c4ec3f045c9f",
       "right": "annual-point-5405",
       "basis": "Same standardized hospital street address and city"
@@ -5392,11 +5551,6 @@
     {
       "left": "annual-3a5701eab7e60215",
       "right": "TX|TX_UNIVERSITYOFTEXASMEDICALBRANCHCLEARLAKECAMPUS|WEBSTER|77598",
-      "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
-    },
-    {
-      "left": "annual-bf32490866360189",
-      "right": "TX|TX_UTHEALTHEASTTEXASTYLERREGIONALHOSPITAL|TYLER|75701",
       "basis": "Same full hospital name, city, state and ZIP; source addresses retained in history"
     },
     {
@@ -5634,6 +5788,5 @@
       "right": "SITE_7068e85d3cf2ce39",
       "basis": "Same standardized hospital street address and city"
     }
-  ],
-  "repeated_observation_copies_combined": 5130
+  ]
 }

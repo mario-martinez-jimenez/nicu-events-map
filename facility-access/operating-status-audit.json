@@ -2,9 +2,9 @@
   "checked": "2026-12-07",
   "passed": true,
   "summary": {
-    "hospital_dots": 2312,
+    "hospital_dots": 2276,
     "known_reported_levels": 1631,
-    "unknown_levels": 681,
+    "unknown_levels": 645,
     "profiles_with_closure_history": 58,
     "closed_years_carried_forward": 284
   },
@@ -21230,7 +21230,7 @@
     },
     {
       "id": "SITE_3e0cce130605818d",
-      "hospital": "Richardson Regional Medical Center (Methodist Richardson Medical Center)",
+      "hospital": "Methodist Richardson Medical Center",
       "state": "TX",
       "reported_level": "Level III · 2026-10-28 · source-reported",
       "level_known": true,
@@ -25414,30 +25414,8 @@
       "status_sources": []
     },
     {
-      "id": "annual-31ef395769af3ad7",
-      "hospital": "ST. VINCENT DOCTORS HOSPITAL",
-      "state": "AR",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-4dc3e21608510a9c",
       "hospital": "Southwest Arkansas Regional Medical Center",
-      "state": "AR",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-33f706b3f87cc8fb",
-      "hospital": "St Bernards Regional Medical Center",
       "state": "AR",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -25563,30 +25541,8 @@
       "status_sources": []
     },
     {
-      "id": "annual-16ea16ee8b6541ff",
-      "hospital": "MARYVALE SAMARITAN MEDICAL CENTER",
-      "state": "AZ",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-83571bdb45161532",
       "hospital": "Sonora Behavioral Health Hospital",
-      "state": "AZ",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-85826efe43b6fda4",
-      "hospital": "TMC for CHILDREN, at TUCSON MEDICAL CENTER",
       "state": "AZ",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -25876,28 +25832,6 @@
       "level_sources": [
         "https://data.chhs.ca.gov/api/3/action/datastore_search_sql?sql=SELECT+%2A+FROM+%22e3acc50e-7dc7-4396-9076-85ad04a9bd8e%22+WHERE+%22PageColumnLine%22+IN+%28%271.1.45%27%2C%271.1.50%27%2C%271.1.55%27%2C%274.1.20%27%2C%274.2.20%27%2C%274.3.20%27%29+ORDER+BY+%22OSHPD_ID%22%2C%22RPE%22%2C%22PageColumnLine%22+LIMIT+10000"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "SITE_1348bdc5674350fd",
-      "hospital": "FREMONT MEDICAL CENTER",
-      "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "SITE_55201b7991f8a1fb",
-      "hospital": "GENERAL HOSPITAL, THE",
-      "state": "CA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -26404,17 +26338,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-0b77add89f3d6420",
-      "hospital": "MEMORIAL HOSPITAL NORTH",
-      "state": "CO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-1825fc6f18fd42e3",
       "hospital": "Montrose Regional Health",
       "state": "CO",
@@ -26428,28 +26351,6 @@
     {
       "id": "annual-point-1829",
       "hospital": "Prowers Medical Center",
-      "state": "CO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-point-8162",
-      "hospital": "ST. FRANCIS HOSPITAL - INTERQUEST",
-      "state": "CO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-49175ccd4bdcc850",
-      "hospital": "St Francis Medical Center",
       "state": "CO",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -26718,17 +26619,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-435b54efb82f343b",
-      "hospital": "FLORIDA MEMORIAL MEDICAL PARKWAY",
-      "state": "FL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-e956faf1d2d07b44",
       "hospital": "Gulf Coast Medical Center",
       "state": "FL",
@@ -26854,28 +26744,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-4698af6055a510cf",
-      "hospital": "SARASOTA MEMORIAL",
-      "state": "FL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-3f994cbd244377a0",
-      "hospital": "ST. JOSEPH'S WOMEN'S HOSPITAL",
-      "state": "FL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-point-696",
       "hospital": "South Florida Baptist Hospital",
       "state": "FL",
@@ -26906,17 +26774,6 @@
       "level_sources": [
         "https://ahca.myflorida.com/content/download/9584/file/July2017_HospitalBedsandServicesList.pdf#page=18"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-0ae5a68ae345b6c0",
-      "hospital": "WOLFSON CHILDREN'S HOSPITAL",
-      "state": "FL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27084,17 +26941,6 @@
       "level_sources": [
         "https://www.sghs.org/locations/miriam-hugh-nunnally-maternity-care-center/"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-56b9845df026ed94",
-      "hospital": "THE MEDICAL CENTER OF COLUMBUS GEORGIA",
-      "state": "GA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -27740,17 +27586,6 @@
       "level_sources": [
         "https://ilpqc.org/ILPQC%202020%2B/COVID19/May%201_COVID-19%20Strategies%20for%20OB%20%20Neonatal%20Units_5.1.2020_FINAL%2011am.pdf#page=33"
       ],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-5de02241116a3408",
-      "hospital": "EDWARD HOSPITAL & HEALTH SERVICES",
-      "state": "IL",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
       "operating_status": "unknown",
       "status_evidence_date": "",
       "status_sources": []
@@ -29006,17 +28841,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-2873580987e25bd0",
-      "hospital": "UNIVERSITY OF MARYLAND SCHOOL OF MEDICINE",
-      "state": "MD",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-point-2484",
       "hospital": "University of Maryland Upper Chesapeake Medical Center",
       "state": "MD",
@@ -29395,17 +29219,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-5cbc5e5a4918567b",
-      "hospital": "ST. MARY'S MEDICAL CENTER",
-      "state": "MN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-point-2148",
       "hospital": "Sanford Bemidji Medical Center",
       "state": "MN",
@@ -29476,17 +29289,6 @@
     {
       "id": "annual-8de1d3f776647d50",
       "hospital": "Bothwell Regional Health Center",
-      "state": "MO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-4b3eb746966bb720",
-      "hospital": "COX HEALTH",
       "state": "MO",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -29590,17 +29392,6 @@
     {
       "id": "annual-b92e4f0c3e6fc097",
       "hospital": "Poplar Bluff Regional Medical Center",
-      "state": "MO",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-31124ecbfc634c9a",
-      "hospital": "SOUTHEAST MISSOURI HOSPITAL",
       "state": "MO",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -29990,17 +29781,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-c5aef740a1d4f5b8",
-      "hospital": "CAROLINAS MEDICAL CENTER - PINEVILLE HOSPITAL",
-      "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-point-7111",
       "hospital": "Carolinas Medical Center-Mercy",
       "state": "NC",
@@ -30089,17 +29869,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-5c4bcd290f9d32cd",
-      "hospital": "REX HOSPITAL",
-      "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-b40b5be694bfe5f9",
       "hospital": "Randolph Health",
       "state": "NC",
@@ -30168,17 +29937,6 @@
     {
       "id": "annual-fa71ba160f7af1bb",
       "hospital": "UNC Health Rockingham",
-      "state": "NC",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-31b78ba198c7fad0",
-      "hospital": "WOMEN'S HOSPITAL OF GREENSBORO/Cone Health Women’s Hospital",
       "state": "NC",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -31133,17 +30891,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-e6c68a042f70569d",
-      "hospital": "SISTERS HOSPITAL",
-      "state": "NY",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-6ad5cc55eee401a8",
       "hospital": "SVCMC-ST VINCENT'S CTRS  NY & WEST BRANCHES",
       "state": "NY",
@@ -31273,28 +31020,6 @@
     {
       "id": "annual-point-4899",
       "hospital": "Bluffton Hospital",
-      "state": "OH",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-2ef3f5cb614ce48f",
-      "hospital": "CHILDREN'S HOSPITAL AKRON",
-      "state": "OH",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-229d956876194a68",
-      "hospital": "CLEVELAND CLINIC formally MERIDIA HILLCREST HOSPITAL",
       "state": "OH",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -32130,17 +31855,6 @@
     {
       "id": "annual-dae97bfa0227249b",
       "hospital": "Regional Hospital of Scranton",
-      "state": "PA",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-c08c88c7fef3f3f8",
-      "hospital": "ST. LUKE'S HOSPITAL",
       "state": "PA",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -33031,17 +32745,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-8f0fd4b2a60bbfa4",
-      "hospital": "ST. MARY'S MEDICAL CENTER",
-      "state": "TN",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-0e22b10587c1f174",
       "hospital": "Starr Regional Medical Center-Athens",
       "state": "TN",
@@ -33132,17 +32835,6 @@
     {
       "id": "annual-f332223173b02b52",
       "hospital": "Ascension Seton Southwest",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-4b76c9394395f812",
-      "hospital": "BAYLOR MEDICAL CENTER Carrollton",
       "state": "TX",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -33261,30 +32953,8 @@
       "status_sources": []
     },
     {
-      "id": "annual-e6cbb1cf76109ef3",
-      "hospital": "Bush Renner",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-171dfd00db1befdb",
       "hospital": "CHRISTUS Good Shepherd Medical Center-Marshall",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-ec31ed7c2a108109",
-      "hospital": "CHRISTUS Hospital-St Mary",
       "state": "TX",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -33318,17 +32988,6 @@
     {
       "id": "annual-7c5464c996607380",
       "hospital": "CHRISTUS Spohn Hospital Kleberg",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-07d4c2fd71ae7031",
-      "hospital": "COVENANT HOSPITAL",
       "state": "TX",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -33398,17 +33057,6 @@
     {
       "id": "annual-ac53b97166d67cf0",
       "hospital": "East Houston Regional Medical Center",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-5b8164f660a6bc04",
-      "hospital": "East Texas Medical Center",
       "state": "TX",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
@@ -33693,17 +33341,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-83ca3d7e0dfea365",
-      "hospital": "Paris Regional Medical Center South Campus",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-db10d181af3d3c1f",
       "hospital": "Parkland Health",
       "state": "TX",
@@ -33843,17 +33480,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-76f421d762010dca",
-      "hospital": "Texas Childrens Hospital-Pavilion for Women",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-point-6133",
       "hospital": "Texas Health Harris Methodist Hospital Cleburne",
       "state": "TX",
@@ -33904,17 +33530,6 @@
       "status_sources": []
     },
     {
-      "id": "annual-86c49eee7b66e15a",
-      "hospital": "Texas Regional Medical Center Sunnyvale",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
       "id": "annual-point-5798",
       "hospital": "The Woodlands Specialty Hospital",
       "state": "TX",
@@ -33939,17 +33554,6 @@
     {
       "id": "annual-72473b5aede73e55",
       "hospital": "UT Health North Campus Tyler",
-      "state": "TX",
-      "reported_level": "Unknown · no linked public level measurement",
-      "level_known": false,
-      "level_sources": [],
-      "operating_status": "unknown",
-      "status_evidence_date": "",
-      "status_sources": []
-    },
-    {
-      "id": "annual-d4e8a9688432d371",
-      "hospital": "UT Southwestern University Hospital-St Paul",
       "state": "TX",
       "reported_level": "Unknown · no linked public level measurement",
       "level_known": false,
