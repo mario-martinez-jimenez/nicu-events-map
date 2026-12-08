@@ -217,6 +217,14 @@
       const s=result.get(r.hospital_id);if(!s)throw new Error('Reviewed closure has no existing hospital: '+r.hospital_id);
       const links=[1,2,3,4].map(i=>r['source_url_'+i]).filter(urlOK).map(url=>({url,label:'Hospital-specific closure evidence'}));
       if(!period(r.date)||!links.length)throw new Error('Reviewed closure lacks date or sources');
+      const existing = s.events.find(e => e.documented && e.kind === 'closure' && e.date === r.date &&
+        links.some(link => e.links.some(source => source.url === link.url)));
+      if (existing) {
+        for (const link of links) {
+          if (!existing.links.some(source => source.url === link.url)) existing.links.push(link);
+        }
+        continue;
+      }
       s.events.push({kind:'closure',date:r.date,title:r.title,precision:r.precision,note:r.note,documented:true,links,milestones:[],origin:'timeline_review',year:Number(r.date.slice(0,4))});
       s.events.sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
     }
