@@ -66,7 +66,7 @@ globalThis.NICUAnnual = (() => {
     const status=y=>profile&&globalThis.NICUInventory?NICUInventory.statusAt(profile,String(y)):null;
     const yearLabel=r=>{
       const access=profile&&globalThis.NICUInventory?.studyAccessAt(profile,String(r.year));
-      if(access)return (access.excluded?'Excluded from NICU access':'Included in NICU access')+ (access.date.length===4?' during the year':' at year end');
+      if(access)return (access.uncertain?'NICU access unresolved':access.excluded?'Excluded from NICU access':'Included in NICU access')+ (access.date.length===4?' during the year':' at year end');
       const state=status(r.year);return state&&state.state!=='unknown'?state.label:change(r.event==='Established'?'No new event':r.event,r.direction);};
     function syncYears(prefer){
       const available=byRecord.get(selected).map(r=>r.year).sort((a,b)=>b-a);
@@ -81,7 +81,7 @@ globalThis.NICUAnnual = (() => {
       const operating=status(r.year);
       summary.append(node('strong',r.year+' · '+yearLabel(r)));
       const access=profile&&globalThis.NICUInventory?.studyAccessAt(profile,String(r.year));
-      if(access)summary.append(node('p',(access.date.length===4?'Study access during the year: ':'Study access on December 31: ')+(access.excluded?'excluded':'included')+(access.level?' · Level '+access.level:'')+(access.beds?' · '+access.beds+' NICU beds':'')+'.'));
+      if(access)summary.append(node('p',(access.date.length===4?'Study access during the year: ':'Study access on December 31: ')+(access.uncertain?'unresolved':access.excluded?'excluded':'included')+(access.level?' · Level '+access.level:'')+(access.beds?' · '+access.beds+' NICU beds':'')+'.'));
       if(operating){
         summary.append(node('p','NICU operating status at year end: '+operating.label));
         summary.append(node('p',operating.note));

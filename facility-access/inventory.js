@@ -24,6 +24,9 @@
   }
   function statusAt(site,when=asOf){
     const until=period(when)?.end||asOf;
+    const last=(site.studyAccess||[]).at(-1);
+    const access=studyAccessAt(site,when) || (last?.uncertain && until>last.end && !(site.events||[]).some(e=>e.documented && period(e.date)?.end>last.end && period(e.date)?.end<=until) ? last : null);
+    if(access?.uncertain)return {state:'unknown',label:'Operating status unresolved',note:access.note};
     const events=[...(site.events||[]),...(site.operatingEvents||[])].filter(e=>e.documented&&['opening','closure'].includes(e.kind)&&period(e.date)?.end<=until&&e.links?.some(l=>urlOK(l.url)));
     const openings=events.filter(e=>e.kind==='opening');
     // A survey opening, directory listing, capacity change or silent year cannot
@@ -302,6 +305,7 @@
     }
     function eventDescription(s){
       const last=s.studyAccess?.at(-1);
+      if(last?.uncertain)return 'Latest study access unresolved';
       if(last?.excluded)return 'Excluded from study NICU access from '+last.date;
       return s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
     function description(s){return eventDescription(s)+(s.reportedLevel.nurseryOnly?' · Newborn nursery level: ':' · Reported NICU level: ')+s.reportedLevel.text;}
@@ -396,7 +400,7 @@
       if(s.studyAccess.length){
         const box=node('section');box.append(node('h3','NICU access in the study'));
         for(const row of s.studyAccess){
-          box.append(node('strong',row.date+' to '+row.end+' · '+(row.excluded?'Excluded':'Included')+(row.level?' · Level '+row.level:'')+(row.beds?' · '+row.beds+' NICU beds':'')),node('p',row.note));
+          box.append(node('strong',row.date+' to '+row.end+' · '+(row.uncertain?'Unresolved':row.excluded?'Excluded':'Included')+(row.level?' · Level '+row.level:'')+(row.beds?' · '+row.beds+' NICU beds':'')),node('p',row.note));
           for(const url of row.citation.split(' | '))link(box,{url,label:new URL(url).hostname});
         }
         detail.append(box);
