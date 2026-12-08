@@ -185,6 +185,22 @@
         "https://www.beckershospitalreview.com/hospital-management-administration/virginias-sentara-princess-anne-hospital-officially-opens-today/",
         "https://sentarahistory.com/gallery/"
       ]
+    },
+    {
+      "hospital_id": "SITE_0896f0d8f55da0b2",
+      "hospital": "Mercy Hospital Southwest",
+      "state": "CA",
+      "record": "0e9528d1d316a30f",
+      "date": "2025-12-08",
+      "assessment": "capacity_change",
+      "note": "The California NICU Directory attributes a change from 9 to 18 beds on December 8, 2025 to the reporting clinician. The hospital describes 18 private NICU suites. HCAI recorded 12 licensed NICU beds for Southwest at year end 2025. The clinical count, suites and licensed beds are separate measures.",
+      "source": "California NICU Directory, hospital and HCAI",
+      "urls": [
+        "https://nicu-directory.canneo.org/centers/mercy-hospital-southwest-bakersfield",
+        "https://www.commonspirit.org/find-a-location/dignity-health-mercy-hospital-southwest-2202",
+        "https://data.chhs.ca.gov/dataset/1902083c-f16a-434d-b8ac-f7a573a305df/resource/355051b2-a10c-4429-9da6-69edc65b7834/download/hosp25_util_data_final.xlsx"
+      ],
+      "date_basis": "Clinician-reported date of the capacity increase"
     }
   ],
   "closures": [

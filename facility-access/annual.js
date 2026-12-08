@@ -4,7 +4,7 @@ globalThis.NICUAnnual = (() => {
   const selectOption=(select,value,text)=>select.add(new Option(text,value));
   const clean=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const documented=r=>r.basis.startsWith('Documented');
-  const labels={'AHA inference':'Survey inference','Documented':'Independent documentation','Documented + AHA':'Independent documentation and AHA signal','Reviewed AHA signal':'Survey signal reviewed'};
+  const labels={'AHA inference':'Survey inference','Documented':'Independent documentation','Documented + AHA':'Independent documentation and AHA signal','Reviewed AHA signal':'Survey signal reviewed','Study access cutoff':'Study access cutoff at the change of reporting facility'};
   const change=(event,direction)=>event==='Capacity change' && direction?'Capacity '+direction.toLowerCase():event;
   const citations=(parent,urls)=>{
     for(const url of new Set(urls)){
@@ -21,10 +21,10 @@ globalThis.NICUAnnual = (() => {
     Object.assign(model.locations,payload.points);
     for(const hospital of payload.hospitals){
       const id=hospital.campus||'annual-'+hospital.id;
-      const rows=hospital.years.map(([loc,event,basis,direction,date,precision,signals,milestones,urls,note,nicu,neo,other,ahaBasis,audit],i)=>{
+      const rows=hospital.years.map(([loc,event,basis,direction,date,precision,signals,milestones,urls,note,nicu,neo,other,ahaBasis,audit,panelSummary],i)=>{
         const [name,state,address,zip,county,city]=payload.locations[loc];
         return {year:payload.start+i,name,state,address,zip,county,city,event,basis,direction,date,precision,signals,milestones,urls,note,
-          groups:[nicu,neo,other].map(n=>payload.measurements[n]),ahaBasis,audit,record:hospital.id};
+          groups:[nicu,neo,other].map(n=>payload.measurements[n]),ahaBasis,audit,panelSummary,record:hospital.id};
       });
       if(!groups.has(id))groups.set(id,[]);
       groups.get(id).push(...rows);
@@ -64,7 +64,10 @@ globalThis.NICUAnnual = (() => {
     const yl=node('label','Year ');yl.append(year);box.append(yl,body);
     let selected=first.record;
     const status=y=>profile&&globalThis.NICUInventory?NICUInventory.statusAt(profile,String(y)):null;
-    const yearLabel=r=>{const state=status(r.year);return state&&state.state!=='unknown'?state.label:change(r.event==='Established'?'No new event':r.event,r.direction);};
+    const yearLabel=r=>{
+      const access=profile&&globalThis.NICUInventory?.studyAccessAt(profile,String(r.year));
+      if(access)return (access.excluded?'Excluded from NICU access':'Included in NICU access')+ (access.date.length===4?' during the year':' at year end');
+      const state=status(r.year);return state&&state.state!=='unknown'?state.label:change(r.event==='Established'?'No new event':r.event,r.direction);};
     function syncYears(prefer){
       const available=byRecord.get(selected).map(r=>r.year).sort((a,b)=>b-a);
       year.replaceChildren();
@@ -77,12 +80,19 @@ globalThis.NICUAnnual = (() => {
       const summary=node('div',null,'annual-summary');body.append(summary);
       const operating=status(r.year);
       summary.append(node('strong',r.year+' · '+yearLabel(r)));
+      const access=profile&&globalThis.NICUInventory?.studyAccessAt(profile,String(r.year));
+      if(access)summary.append(node('p',(access.date.length===4?'Study access during the year: ':'Study access on December 31: ')+(access.excluded?'excluded':'included')+(access.level?' · Level '+access.level:'')+(access.beds?' · '+access.beds+' NICU beds':'')+'.'));
       if(operating){
         summary.append(node('p','NICU operating status at year end: '+operating.label));
         summary.append(node('p',operating.note));
         if(operating.event){summary.append(node('p','Status evidence: '+operating.event.date+' · '+operating.event.title+' · '+(operating.event.precision||'Source date')));citations(summary,operating.event.links.map(l=>l.url));}
         const level=NICUInventory.levelAt(profile,String(r.year));summary.append(node('p','Reported NICU level: '+level.text));citations(summary,level.urls);
         if(operating.state==='closed'||operating.state==='admissions_suspended')summary.append(node('p','Source measurements remain below as history; they do not establish reopening.'));
+      }
+      if(r.panelSummary){
+        const [status,basis,privateFields]=r.panelSummary;
+        if(status)summary.append(node('p','Workbook year-end assessment: '+status+(basis?' · '+basis:'')));
+        if(privateFields.length)summary.append(node('p','The private workbook also contains undated inventory estimates for '+privateFields.join(', ')+'.','meta'));
       }
       summary.append(node('p','Hospital-year event: '+(r.event==='Established'?'No new qualifying event':change(r.event,r.direction))));
       if(r.event!=='Established')summary.append(node('p',labels[r.basis]));

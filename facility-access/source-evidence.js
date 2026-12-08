@@ -69,14 +69,14 @@ globalThis.NICUSourceEvidence=(()=>{
       const hospital=annualRecords.get(r.record);
       if(!hospital)throw new Error('Timeline review has no matching hospital-year record: '+r.record);
       const id=identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id);
-      add(id,r,r.source,r.date,'','Service timeline review',r.note,'Hospital-specific service scope; review date, not clinical event date',r.assessment,[1,2,3,4].map(i=>r['source_url_'+i]));
+      add(id,r,r.source,r.date,'','Service timeline review',r.note,r.date_basis||'Hospital-specific service scope; review date, not clinical event date',r.assessment,[1,2,3,4].map(i=>r['source_url_'+i]));
     }
     for(const hospital of annual?.hospitals||[]){
       const s=sites.get(identityReviews.annual_assignments?.[hospital.id]||(hospital.campus?canonical(hospital.campus):'annual-'+hospital.id));if(!s)continue;
       for(const [i,row] of hospital.years.entries()){
-        const [loc,event,basis,direction,date,precision,signals,milestones,urls,note,nicu,neo,other,ahaBasis,audit]=row;
+        const [loc,event,basis,direction,date,precision,signals,milestones,urls,note,nicu,neo,other,ahaBasis,audit,panelSummary]=row;
         const [name,state,address,zip,county,city]=annual.locations[loc];
-        s.annualRows.push({year:annual.start+i,name,state,address,zip,county,city,event,basis,direction,date,precision,signals,milestones,urls,note,groups:[nicu,neo,other].map(n=>annual.measurements[n]||[]),ahaBasis,audit,record:hospital.id});
+        s.annualRows.push({year:annual.start+i,name,state,address,zip,county,city,event,basis,direction,date,precision,signals,milestones,urls,note,groups:[nicu,neo,other].map(n=>annual.measurements[n]||[]),ahaBasis,audit,panelSummary,record:hospital.id});
       }
     }
   }
