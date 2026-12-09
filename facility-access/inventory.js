@@ -1,7 +1,7 @@
 'use strict';
 (() => {
-  const colors = {inventory:'#a7cdb5',nursery:'#ffffff',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
-  const labels = {inventory:'No recorded event',nursery:'Level I nursery only',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
+  const colors = {inventory:'#a7cdb5',nursery:'#ffffff',review:'#a3a8ae',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
+  const labels = {inventory:'No recorded event',nursery:'Level I nursery only',review:'Conflicting level reports',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
   const surveyURL = 'https://www.ahadata.com/aha-annual-survey-database';
   const normal = s => NICUHospitalIdentity.normal(s);
   const urlOK = s => {try{return ['https:','http:'].includes(new URL(s).protocol);}catch{return false;}};
@@ -251,7 +251,7 @@
       s.texasRosterEvidence=data.texas_roster_evidence?.[s.id]||[];
       s.nurseryTimelineReview=archive || data.nursery_timeline_reviews?.[s.id];
       for(const evidence of s.nurseryTimelineReview?.evidence||[]){
-        for(const [measure,value] of [[evidence.measure,evidence.measure==='Beds'?evidence.beds:evidence.level],['Beds',evidence.measure==='Newborn nursery level'?evidence.beds:'']]){
+        for(const [measure,value] of [[evidence.measure,evidence.level],['Beds',evidence.beds]]){
           if(!measure||!value||s.observations.some(r=>r.start===evidence.date&&r.measure===measure&&r.value===value&&r.urls.includes(evidence.url)))continue;
           s.observations.push({record:s.id,name:s.name,source:evidence.source,start:evidence.date,end:evidence.date,measure,value,definition:'',basis:evidence.note,urls:[evidence.url]});
         }
@@ -273,7 +273,11 @@
       else if(s.operating.state==='open'&&s.primary?.kind==='closure')s.primary=s.operating.event;
       s.kind=s.primary?.kind||'inventory';s.survey=Boolean(s.primary&&!s.primary.documented);
       const documentedNICU=s.events.some(e=>e.documented)||s.operatingEvents.length>0;
-      s.markerKind=(archive||nurseryOnly.has(s.id))&&!documentedNICU?'nursery':s.kind;
+      s.markerKind=s.kind;
+      if(!documentedNICU){
+        if(archive?.levelConflict)s.markerKind='review';
+        else if(archive||nurseryOnly.has(s.id))s.markerKind='nursery';
+      }
     }
     for(const h of annual?.hospitals||[]){
       const target=identityReviews.annual_assignments?.[h.id]||(h.campus?canonical(h.campus):'annual-'+h.id),hospital=result.get(target);
@@ -283,6 +287,7 @@
   }
   function levelRank(site){
     if(site.markerKind==='nursery')return 1;
+    if(site.markerKind==='review')return null;
     const ranks=site.reportedLevel.values.map(value=>{
       const match=/^(?:Level\s+)?(IV|III|II|I|[1-4])(?:[ABCE]|\+)?(?:\s*\([^)]*\))?$/i.exec(value);
       if(!match)return null;
@@ -370,7 +375,7 @@
       if(last?.excluded)return 'Excluded from study NICU access from '+last.date;
       return s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
     function description(s){
-      if(s.markerKind==='nursery')return labels.nursery+' · Excluded from NICU access';
+      if(s.markerKind==='nursery'||s.markerKind==='review')return labels[s.markerKind]+' · Excluded from NICU access';
       return eventDescription(s)+(s.reportedLevel.nurseryOnly?' · Newborn nursery level: ':' · Reported NICU level: ')+s.reportedLevel.text;
     }
     function paint(){
@@ -390,7 +395,7 @@
           face.append(node('span',number(rows.length),'cluster-center'));
         }else face.style.background=colors[rows[0].markerKind];
         if(counts.length===1&&counts[0][0]==='nursery')face.classList.add('nursery');
-        if(rows.every(s=>s.survey&&s.markerKind!=='nursery'))face.classList.add('survey');
+        if(rows.every(s=>s.survey&&s.markerKind===s.kind))face.classList.add('survey');
         if(rows.some(s=>s.id===active))face.classList.add('selected');
         const title=multiple?number(rows.length)+' hospital locations · '+counts.map(([kind,count])=>labels[kind]+': '+count).join(' · '):rows[0].name+' · '+description(rows[0]);
         const size=multiple?36:18,point=same?points[0]:L.latLngBounds(points).getCenter();
@@ -417,11 +422,13 @@
         const button=node('button',s.name);button.type='button';
         button.append(node('small',[s.city,s.state,s.zip].filter(Boolean).join(' · ')));
         const label=node('span',undefined,'event-label');
-        label.append(dot(s.markerKind),document.createTextNode(s.markerKind==='nursery'?labels.nursery:eventDescription(s)));
+        label.append(dot(s.markerKind),document.createTextNode(s.markerKind!==s.kind?labels[s.markerKind]:eventDescription(s)));
         button.append(label);
         const reported=s.reportedLevel,values=reported.known?reported.values.map(v=>v.replace(/^Level\s+/i,'')).join(' / '):'Unknown';
-        const level=node('span',(reported.nurseryOnly?'Newborn nursery level: ':'NICU level: ')+values+(reported.values.length>1?' (sources differ)':'')+(reported.known&&s.operating.state==='closed'?' · historical':''),'inventory-level');
-        level.title=reported.text;button.append(level);
+        const levelText=s.markerKind==='review'?'Newborn care level varies by source':
+          (reported.nurseryOnly?'Newborn nursery level: ':'NICU level: ')+values+(reported.values.length>1?' (sources differ)':'')+(reported.known&&s.operating.state==='closed'?' · historical':'');
+        const level=node('span',levelText,'inventory-level');
+        level.title=s.markerKind==='review'?levelText:reported.text;button.append(level);
         if(!s.location)button.append(node('small','Location unresolved · available in inventory'));
         button.onclick=()=>show(sites.get(s.id),s.location);el('list').append(button);
       }
@@ -473,9 +480,9 @@
         detail.append(box);
       }
       const operating=node('section',undefined,'operating-summary');
-      if(s.markerKind==='nursery')operating.append(node('strong',labels.nursery),node('p','Excluded from NICU access analysis.','meta'));
+      if(s.markerKind==='nursery'||s.markerKind==='review')operating.append(node('strong',labels[s.markerKind]),node('p','Excluded from NICU access analysis.','meta'));
       else operating.append(node('strong','NICU status: '+s.operating.label),node('p',s.operating.note,'meta'));
-      operating.append(node('strong',(s.reportedLevel.nurseryOnly?'Newborn nursery level: ':'Reported NICU level: ')+s.reportedLevel.text));
+      if(s.markerKind!=='review')operating.append(node('strong',(s.reportedLevel.nurseryOnly?'Newborn nursery level: ':'Reported NICU level: ')+s.reportedLevel.text));
       if(s.operating.event){operating.append(node('p','Status evidence: '+s.operating.event.date+' · '+s.operating.event.title+' · '+(s.operating.event.precision||'Source date'),'meta'));for(const r of s.operating.event.links)link(operating,r);}
       if(s.operating.state==='closed'||s.operating.state==='admissions_suspended')operating.append(node('p','Level listings are retained as source history. A later listing does not establish reopening or resumed admissions.','meta'));
       if(s.reportedLevel.urls.length){const refs=node('p');for(const url of s.reportedLevel.urls)link(refs,{url,label:s.reportedLevel.nurseryOnly?'Newborn nursery level source':'NICU level source'});operating.append(refs);}detail.append(operating);
