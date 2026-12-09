@@ -130,6 +130,16 @@ globalThis.NICUSourceEvidence=(()=>{
       }
       section.append(review);
     }
+    if(s.nurseryTimelineReview){
+      const review=node('details');review.open=true;
+      review.append(node('summary',s.nurseryTimelineReview.label),node('p',s.nurseryTimelineReview.note,'meta'));
+      for(const item of s.nurseryTimelineReview.evidence){
+        const row=node('article',undefined,'source-observation');
+        row.append(node('strong',[item.date,item.source,item.level?'Level '+item.level:'',item.beds].filter(Boolean).join(' · ')),node('p',item.note,'meta'));
+        link(row,{url:item.url,label:item.source+' reference'});review.append(row);
+      }
+      section.append(review);
+    }
     const observations=historyObservations(s);
     section.append(node('p','All available source years are included below. Matching values share their references; distinct dates, bed definitions and conflicting values remain separate. Panel years retain their original observed, assumed, carried or backfilled basis; an assigned year is not a clinical observation date.','meta'));
     for(const measure of ['Beds','Care level'])if(!observations.some(r=>r.measure===measure))section.append(node('p',measure+': Not reported in the linked public records for this hospital.','meta'));
