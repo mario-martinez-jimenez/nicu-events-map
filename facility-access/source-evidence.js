@@ -122,6 +122,12 @@ globalThis.NICUSourceEvidence=(()=>{
         row.append(node('strong',item.date+' · '+item.label),node('small',item.source),node('p',item.note,'meta'));
         link(row,{url:item.url,label:item.label+' source'});review.append(row);
       }
+      if(s.texasTimelineReview){
+        const reviewed=s.texasTimelineReview,row=node('article',undefined,'source-observation');
+        row.append(node('strong',reviewed.label),node('p',reviewed.note,'meta'));
+        for(const source of reviewed.links)link(row,source);
+        review.append(row);
+      }
       section.append(review);
     }
     const observations=historyObservations(s);
