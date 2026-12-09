@@ -114,6 +114,16 @@ globalThis.NICUSourceEvidence=(()=>{
   }
   function section(detail,s,{node,link}){
     const section=node('section',undefined,'source-evidence');section.append(node('h3','Beds & care levels by source'));
+    if(s.texasRosterEvidence?.length){
+      const review=node('details');review.open=true;
+      review.append(node('summary','Texas neonatal designation evidence'),node('p','Each dated entry describes its source. The original listings and clinical reports retain their separate dates.','meta'));
+      for(const item of s.texasRosterEvidence){
+        const row=node('article',undefined,'source-observation');
+        row.append(node('strong',item.date+' · '+item.label),node('small',item.source),node('p',item.note,'meta'));
+        link(row,{url:item.url,label:item.label+' source'});review.append(row);
+      }
+      section.append(review);
+    }
     const observations=historyObservations(s);
     section.append(node('p','All available source years are included below. Matching values share their references; distinct dates, bed definitions and conflicting values remain separate. Panel years retain their original observed, assumed, carried or backfilled basis; an assigned year is not a clinical observation date.','meta'));
     for(const measure of ['Beds','Care level'])if(!observations.some(r=>r.measure===measure))section.append(node('p',measure+': Not reported in the linked public records for this hospital.','meta'));

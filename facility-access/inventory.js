@@ -140,7 +140,7 @@
         const kind=category(event),documented=basis.startsWith('Documented');
         if(!kind || (!documented && basis!=='AHA inference'))continue;
         s.events.push({kind,title:event+(direction?' · '+direction:''),date:date || String(annual.start+i),
-          documented,precision:precision || 'Survey year only',note:note || '',
+          documented,bound:documented&&kind==='capacity'&&/^Documented by /i.test(precision),precision:precision || 'Survey year only',note:note || '',
           links:[...new Set([...urls,...milestones.flatMap(m=>m[3])])].filter(urlOK).map(url=>({url,label:new URL(url).hostname.replace(/^www\./,'')})),
           milestones:milestones.map(m=>m.map(value=>Array.isArray(value)?[...value]:value)),record:h.id,origin:'annual',year:annual.start+i});
         if(documented && kind==='closure'){
@@ -233,6 +233,7 @@
     for(const s of result.values()){
       s.studyAccess=[...s.records].flatMap(id=>data.study_access_periods?.[id]||[]);
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
+      s.texasRosterEvidence=data.texas_roster_evidence?.[s.id]||[];
       s.operating=statusAt(s);s.reportedLevel=levelAt(s);
       if(s.operating.state==='closed'||s.operating.state==='admissions_suspended')s.primary=s.operating.event;
       else if(s.operating.state==='open'&&s.primary?.kind==='closure')s.primary=s.operating.event;
