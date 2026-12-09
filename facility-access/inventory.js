@@ -286,27 +286,21 @@
     }
     return result;
   }
-  function levelRank(site){
-    if(site.markerKind==='nursery')return 1;
-    if(site.markerKind==='review')return null;
-    const ranks=site.reportedLevel.values.map(value=>{
-      const match=/^(?:Level\s+)?(IV|III|II|I|[1-4])(?:[ABCE]|\+)?(?:\s*\([^)]*\))?$/i.exec(value);
-      if(!match)return null;
-      return {I:1,II:2,III:3,IV:4}[match[1].toUpperCase()] || Number(match[1]);
-    });
-    return ranks.length && ranks.every(rank=>rank===ranks[0])?ranks[0]:null;
+  function matchesLevel(site,levels){
+    if(site.markerKind==='nursery')return levels.includes(1);
+    const history=(site.observations||[]).filter(r=>['Care level','Newborn nursery level'].includes(r.measure)).map(r=>r.value);
+    const values=[...(site.reportedLevel?.values||[]),...history];
+    return values.some(value=>String(value).split('/').some(part=>{
+      const match=/^(?:Level\s+)?(IV|III|II|I|[1-4])(?:[ABCE]|\+)?(?:\s*\([^)]*\))?$/i.exec(part.trim());
+      return match && levels.includes({I:1,II:2,III:3,IV:4}[match[1].toUpperCase()] || Number(match[1]));
+    }));
   }
-  function filter(sites,state='',query='',order='name'){
+  function filter(sites,state='',query='',levels=[]){
     const terms=normal(query).trim().split(/\s+/).filter(Boolean);
-    return [...sites.values()].filter(s=>(!state || s.state===state) && terms.every(t=>s.search.split(/\s+/).some(word=>word.startsWith(t))))
-      .sort((a,b)=>{
-        if(order!=='name'){
-          const x=levelRank(a),y=levelRank(b);
-          if(x===null || y===null){if(x!==y)return x===null?1:-1;}
-          else if(x!==y)return order==='level-desc'?y-x:x-y;
-        }
-        return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
-      });
+    return [...sites.values()].filter(s=>(!state || s.state===state) &&
+      terms.every(t=>s.search.split(/\s+/).some(word=>word.startsWith(t))) &&
+      (!levels.length || matchesLevel(s,levels)))
+      .sort((a,b)=>a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
   }
   globalThis.NICUInventory={prepare,unpack,filter,colors,labels,statusAt,levelAt,studyAccessAt,period,asOf};
   if(typeof document==='undefined')return;
@@ -554,14 +548,16 @@
       for(const r of s.references){const line=node('div');link(line,r);refs.append(line);}detail.append(refs);
       el('sidebar').scrollTop=0;paint();
     }
+    const levelInputs=[...el('levels').querySelectorAll('input')];
     function refresh(refit=true){
-      matches=filter(sites,el('state').value,el('search').value,el('sort').value);page=0;active='';atPoint=null;
+      const levels=levelInputs.filter(input=>input.checked).map(input=>Number(input.value));
+      matches=filter(sites,el('state').value,el('search').value,levels);page=0;active='';atPoint=null;
       const mapped=matches.filter(s=>s.location).length,without=matches.filter(s=>s.kind==='inventory').length;
       el('status').textContent=number(matches.length)+' hospital locations · '+number(mapped)+' mapped · '+number(matches.length-mapped)+' locations unresolved · '+number(without)+' without a recorded event';
       showList();if(refit)fit();paint();
     }
-    el('search').oninput=()=>refresh();el('state').onchange=()=>refresh();el('sort').onchange=()=>refresh(false);
-    el('reset').onclick=()=>{el('search').value='';el('state').value='';el('sort').value='name';refresh();};el('fit').onclick=fit;
+    el('search').oninput=()=>refresh();el('state').onchange=()=>refresh();el('levels').onchange=()=>refresh(false);
+    el('reset').onclick=()=>{el('search').value='';el('state').value='';for(const input of levelInputs)input.checked=false;refresh();};el('fit').onclick=fit;
     el('prev').onclick=()=>{page--;showList();};el('next').onclick=()=>{page++;showList();};
     for(const [id,state] of [['alaska','AK'],['hawaii','HI']])el(id).onclick=()=>{el('search').value='';el('state').value=state;refresh();};
     map.on('moveend',paint);

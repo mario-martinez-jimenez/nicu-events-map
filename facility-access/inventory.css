@@ -9,3 +9,9 @@
 .inventory-level{display:block;font-size:12px;font-weight:650;margin:4px 0;color:var(--ink)}
 .dot.nursery,.marker-face.nursery{background:#fff;border-color:#375f4a}
 .dot.review{background:var(--capacity)}
+
+.level-filter{min-inline-size:0;flex:none;margin:0;padding:0;border:0}
+.level-filter legend{padding:0;margin:0 0 5px;font-size:12px;font-weight:650}
+.level-options{display:flex;gap:12px;align-items:center;min-height:43px;padding:0 10px;border:1px solid #b5c8bb;border-radius:6px;background:#fff}
+.controls .level-options label{display:flex;flex:none;flex-direction:row;align-items:center;gap:4px;cursor:pointer}
+.level-options input{width:auto;margin:0;accent-color:#087b42}
