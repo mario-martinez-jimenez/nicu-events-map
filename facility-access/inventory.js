@@ -1,6 +1,7 @@
 'use strict';
 (() => {
-  const colors = {inventory:'#a7cdb5',nursery:'#ffffff',review:'#a3a8ae',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
+  const capacityColor = '#e58b1c';
+  const colors = {inventory:'#a7cdb5',nursery:'#ffffff',review:capacityColor,opening:'#087b42',closure:'#c72f3d',capacity:capacityColor};
   const labels = {inventory:'No recorded event',nursery:'Level I nursery only',review:'Conflicting level reports',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
   const surveyURL = 'https://www.ahadata.com/aha-annual-survey-database';
   const normal = s => NICUHospitalIdentity.normal(s);

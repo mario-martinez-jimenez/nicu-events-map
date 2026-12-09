@@ -8,4 +8,4 @@
 
 .inventory-level{display:block;font-size:12px;font-weight:650;margin:4px 0;color:var(--ink)}
 .dot.nursery,.marker-face.nursery{background:#fff;border-color:#375f4a}
-.dot.review{background:#a3a8ae;border-color:#52585e}
+.dot.review{background:var(--capacity)}
