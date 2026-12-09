@@ -1,7 +1,7 @@
 'use strict';
 (() => {
-  const colors = {inventory:'#a7cdb5',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
-  const labels = {inventory:'No recorded event',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
+  const colors = {inventory:'#a7cdb5',nursery:'#ffffff',opening:'#087b42',closure:'#c72f3d',capacity:'#e58b1c'};
+  const labels = {inventory:'No recorded event',nursery:'Level I nursery only',opening:'Opening',closure:'Closure',capacity:'Capacity change'};
   const surveyURL = 'https://www.ahadata.com/aha-annual-survey-database';
   const normal = s => NICUHospitalIdentity.normal(s);
   const urlOK = s => {try{return ['https:','http:'].includes(new URL(s).protocol);}catch{return false;}};
@@ -230,6 +230,7 @@
     }
     // Apply the evidence review to canonical profiles so aliases cannot reappear as markers.
     for(const id of identityReviews.nicu_evidence_exclusions || []) result.delete(id);
+    const nurseryOnly = new Set(data.nursery_only_campuses || []);
     for(const s of result.values()){
       s.studyAccess=[...s.records].flatMap(id=>data.study_access_periods?.[id]||[]);
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
@@ -257,6 +258,8 @@
       if(s.operating.state==='closed'||s.operating.state==='admissions_suspended')s.primary=s.operating.event;
       else if(s.operating.state==='open'&&s.primary?.kind==='closure')s.primary=s.operating.event;
       s.kind=s.primary?.kind||'inventory';s.survey=Boolean(s.primary&&!s.primary.documented);
+      const documentedNICU=s.events.some(e=>e.documented)||s.operatingEvents.length>0;
+      s.markerKind=nurseryOnly.has(s.id)&&!documentedNICU?'nursery':s.kind;
     }
     for(const h of annual?.hospitals||[]){
       const target=identityReviews.annual_assignments?.[h.id]||(h.campus?canonical(h.campus):'annual-'+h.id),hospital=result.get(target);
@@ -336,7 +339,10 @@
       if(last?.uncertain)return 'Latest study access unresolved';
       if(last?.excluded)return 'Excluded from study NICU access from '+last.date;
       return s.primary?labels[s.kind]+' · '+(s.primary.bound?'by ':'')+s.primary.date+(s.survey?' · survey signal':' · documented')+(s.primary.capacity?.brief?' · '+s.primary.capacity.brief:''):labels.inventory;}
-    function description(s){return eventDescription(s)+(s.reportedLevel.nurseryOnly?' · Newborn nursery level: ':' · Reported NICU level: ')+s.reportedLevel.text;}
+    function description(s){
+      if(s.markerKind==='nursery')return labels.nursery+' in 2011–2024';
+      return eventDescription(s)+(s.reportedLevel.nurseryOnly?' · Newborn nursery level: ':' · Reported NICU level: ')+s.reportedLevel.text;
+    }
     function paint(){
       markers.clearLayers();const groups=new Map(),zoom=map.getZoom(),bounds=map.getBounds().pad(.12);
       for(const s of placements(matches)){
@@ -347,15 +353,16 @@
       for(const rows of groups.values()){
         const points=positions(rows),same=points.every(p=>p[0]===points[0][0] && p[1]===points[0][1]),multiple=rows.length>1;
         const face=node('span',undefined,'marker-face');
-        const counts=Object.keys(colors).map(kind=>[kind,rows.filter(s=>s.kind===kind).length]).filter(x=>x[1]);
+        const counts=Object.keys(colors).map(kind=>[kind,rows.filter(s=>s.markerKind===kind).length]).filter(x=>x[1]);
         if(multiple){
           let offset=0;const stops=counts.map(([kind,count])=>{const from=offset;offset+=count/rows.length*100;return colors[kind]+' '+from+'% '+offset+'%';});
           face.style.background=stops.length===1?colors[counts[0][0]]:'conic-gradient('+stops.join(',')+')';
           face.append(node('span',number(rows.length),'cluster-center'));
-        }else face.style.background=colors[rows[0].kind];
-        if(rows.every(s=>s.survey))face.classList.add('survey');
+        }else face.style.background=colors[rows[0].markerKind];
+        if(counts.length===1&&counts[0][0]==='nursery')face.classList.add('nursery');
+        if(rows.every(s=>s.survey&&s.markerKind!=='nursery'))face.classList.add('survey');
         if(rows.some(s=>s.id===active))face.classList.add('selected');
-        const title=multiple?number(rows.length)+' NICUs · '+counts.map(([kind,count])=>labels[kind]+': '+count).join(' · '):rows[0].name+' · '+description(rows[0]);
+        const title=multiple?number(rows.length)+' hospital locations · '+counts.map(([kind,count])=>labels[kind]+': '+count).join(' · '):rows[0].name+' · '+description(rows[0]);
         const size=multiple?36:18,point=same?points[0]:L.latLngBounds(points).getCenter();
         const marker=L.marker(point,{title,alt:title,keyboard:true,icon:L.divIcon({html:face,className:'nicu-marker',iconSize:[size,size],iconAnchor:[size/2,size/2]})}).addTo(markers);
         marker.bindTooltip(node('span',title));
@@ -379,7 +386,9 @@
       for(const s of rows.slice(page*pageSize,(page+1)*pageSize)){
         const button=node('button',s.name);button.type='button';
         button.append(node('small',[s.city,s.state,s.zip].filter(Boolean).join(' · ')));
-        const label=node('span',undefined,'event-label');label.append(dot(s.kind),document.createTextNode(eventDescription(s)));button.append(label);
+        const label=node('span',undefined,'event-label');
+        label.append(dot(s.markerKind),document.createTextNode(s.markerKind==='nursery'?labels.nursery:eventDescription(s)));
+        button.append(label);
         const reported=s.reportedLevel,values=reported.known?reported.values.map(v=>v.replace(/^Level\s+/i,'')).join(' / '):'Unknown';
         const level=node('span',(reported.nurseryOnly?'Newborn nursery level: ':'NICU level: ')+values+(reported.values.length>1?' (sources differ)':'')+(reported.known&&s.operating.state==='closed'?' · historical':''),'inventory-level');
         level.title=reported.text;button.append(level);
