@@ -234,6 +234,18 @@
       s.studyAccess=[...s.records].flatMap(id=>data.study_access_periods?.[id]||[]);
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
       s.texasRosterEvidence=data.texas_roster_evidence?.[s.id]||[];
+      s.texasTimelineReview=data.texas_timeline_reviews?.[s.id];
+      const designationEvents=data.texas_designation_events?.[s.id]||[];
+      if(designationEvents.length){
+        for(const entry of designationEvents){
+          const duplicate=s.events.findIndex(e=>e.documented&&e.kind===entry.kind&&e.date===entry.date&&e.precision===entry.precision);
+          const event={kind:entry.kind,date:entry.date,bound:entry.bound,title:entry.title,precision:entry.precision,documented:true,note:entry.note,links:entry.links,milestones:[],year:Number(entry.date.slice(0,4)),origin:'texas_timeline',capacity:entry.capacity};
+          if(duplicate>=0)s.events.splice(duplicate,1,event);
+          else s.events.push(event);
+        }
+        s.events.sort((a,b)=>b.date.localeCompare(a.date)||Number(b.documented)-Number(a.documented));
+        s.primary=s.events.find(e=>e.documented)||s.events[0];
+      }
       s.operating=statusAt(s);s.reportedLevel=levelAt(s);
       if(s.operating.state==='closed'||s.operating.state==='admissions_suspended')s.primary=s.operating.event;
       else if(s.operating.state==='open'&&s.primary?.kind==='closure')s.primary=s.operating.event;
