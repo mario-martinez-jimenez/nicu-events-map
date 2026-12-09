@@ -11,7 +11,7 @@
     /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
   // These are proposals, unrelated service changes or unreviewed claims, not NICU events.
   const excluded = /announcement|under review|proposed|scheduled|obstetric|hospital reopening|campus opening|announced effective/i;
-  const asOf='2026-12-08';
+  const asOf='2026-12-09';
   function period(date){
     const value=String(date||'');if(!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(value))return null;
     const start=value.length===4?value+'-01-01':value.length===7?value+'-01':value;
@@ -234,6 +234,13 @@
       s.studyAccess=[...s.records].flatMap(id=>data.study_access_periods?.[id]||[]);
       s.operatingEvents=(identityReviews.operating_events?.[s.id]||[]).map(e=>({...e,documented:true,links:e.sources.map(url=>({url,label:'Operating-status evidence'}))}));
       s.texasRosterEvidence=data.texas_roster_evidence?.[s.id]||[];
+      s.nurseryTimelineReview=data.nursery_timeline_reviews?.[s.id];
+      for(const evidence of s.nurseryTimelineReview?.evidence||[]){
+        for(const [measure,value] of [[evidence.measure,evidence.measure==='Beds'?evidence.beds:evidence.level],['Beds',evidence.measure==='Newborn nursery level'?evidence.beds:'']]){
+          if(!measure||!value||s.observations.some(r=>r.start===evidence.date&&r.measure===measure&&r.value===value&&r.urls.includes(evidence.url)))continue;
+          s.observations.push({record:s.id,name:s.name,source:evidence.source,start:evidence.date,end:evidence.date,measure,value,definition:'',basis:evidence.note,urls:[evidence.url]});
+        }
+      }
       s.texasTimelineReview=data.texas_timeline_reviews?.[s.id];
       const designationEvents=data.texas_designation_events?.[s.id]||[];
       if(designationEvents.length){
