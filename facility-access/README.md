@@ -39,6 +39,14 @@ National counts use the staged map’s campus crosswalk. For three IDs shared by
 
 A white marker identifies a Level I nursery. Athens-Limestone contributes Level I access under the study classification. Its profile also links the conflicting April 2024 state roster.
 
+### NPI campus linkage
+
+Of 1,782 panel-linked physical locations, 1,288 match a campus in the project's NPI crosswalk by physical address and at least one overlapping reference year. [View the 494 locations requiring review](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/?npi=review). Choose a state to narrow the list and open a profile for the reason and any candidate IDs.
+
+Four locations map to two explicitly grouped NPI campuses in El Paso and Flowood. They keep their own building IDs and map locations. The 1,288 matches represent 1,286 distinct NPI campus IDs.
+
+A C identifier belongs to the NPI study campus and an H identifier to the building. LOC is a project location awaiting an NPI match. The original source IDs are preserved in the private panel. The Excel **Campus linkage** sheet lists every physical location once. **Location and IDs** and the Stata panel distinguish a dated annual match from a campus association whose year is unconfirmed. The reference years come from the CMS inpatient address files for 2015–2019, the June 2019 CMS Provider of Services file and the April 2019 NPPES practice address snapshot. A campus link identifies a place and supplies no evidence about whether it offered NICU care in a given year.
+
 ### Duplicate reporting IDs
 
 A review of 100 reporting IDs found 71 that describe an existing location, nine that report care provided by another unit at the same location, and 11 that require a date-specific address. Two proposed matches involve distinct facilities or units. Seven have insufficient evidence for a merge. Campus profiles link the available evidence. The underlying reporting IDs remain available for longitudinal analysis.

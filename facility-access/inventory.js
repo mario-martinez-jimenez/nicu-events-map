@@ -331,6 +331,12 @@
       site.identityNotes=[...new Set([...(site.identityNotes||[]), ...review.notes])];
       for(const url of review.sources)reference(site,url,'Campus identity evidence');
     }
+    for (const [siteId, link] of Object.entries(identityReviews.npi_campus_links || {})) {
+      const site=result.get(siteId);
+      if (!site) continue;
+      site.npiLink=link;
+      site.search+=' '+normal([link.campus_id,link.npi_hospital_id].join(' '));
+    }
     return result;
   }
   function matchesLevel(site,levels){
@@ -344,8 +350,9 @@
     }));
   }
   function filter(sites,state='',query='',levels=[],reviewOnly=false){
-    const terms=normal(query).trim().split(/\s+/).filter(Boolean);
-    return [...sites.values()].filter(s=>(!reviewOnly || s.levelReview) && (!state || s.state===state) &&
+    const npiReview=query.trim().toLowerCase()==='npi review';
+    const terms=normal(npiReview?'':query).trim().split(/\s+/).filter(Boolean);
+    return [...sites.values()].filter(s=>(!npiReview || s.npiLink?.decision==='Review') && (!reviewOnly || s.levelReview) && (!state || s.state===state) &&
       terms.every(t=>s.search.split(/\s+/).some(word=>word.startsWith(t))) &&
       (!levels.length || matchesLevel(s,levels)))
       .sort((a,b)=>a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
@@ -353,6 +360,7 @@
   globalThis.NICUInventory={prepare,unpack,filter,colors,labels,statusAt,levelAt,studyAccessAt,period,asOf};
   if(typeof document==='undefined')return;
   const el=id=>document.getElementById(id);
+  if(new URLSearchParams(location.search).get('npi')==='review')el('search').value='NPI review';
   const release=document.currentScript?.src?new URL(document.currentScript.src).searchParams.get('v'):'';
   const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const link=(parent,r)=>{if(!urlOK(r.url))return;const a=node('a',r.label);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';parent.append(a);};
@@ -513,6 +521,14 @@
         for(const h of s.sourceHistory){const key=JSON.stringify([h.name,h.address,h.city,h.state,h.zip,h.source]);if(!groups.has(key))groups.set(key,{...h,dates:new Set()});const g=groups.get(key);if(h.year||h.date)g.dates.add(String(h.year||h.date));}
         for(const h of groups.values()){const dates=[...h.dates].sort();history.append(node('p',[h.name,h.address,h.city,h.state,h.zip,h.source,dates.length>1?dates[0]+'–'+dates.at(-1):dates[0]].filter(Boolean).join(' · '),'meta'));}
         history.append(node('p','Reporting addresses retain their source dates; an address change alone does not establish a clinical relocation date.','meta'));detail.append(history);
+      }
+      if(s.npiLink){
+        const n=s.npiLink, group=node('details');
+        group.append(node('summary','NPI campus linkage · '+n.decision),node('p','Study campus ID '+n.campus_id));
+        if(n.npi_campus_id) group.append(node('p','NPI campus '+n.npi_campus_id+' · building '+n.npi_hospital_id));
+        if(n.reference_years) group.append(node('p','Address corroborated in '+n.reference_years));
+        if(n.candidate_ids) group.append(node('p','Candidate campus IDs for review: '+n.candidate_ids));
+        group.append(node('p',n.reason));detail.append(group);
       }
       if(s.sourceNotes?.length){const identity=node('details');identity.append(node('summary','Hospital identity and source matching'));for(const note of s.sourceNotes){identity.append(node('p',note,'meta'));if(/system-level values|not allocated to either campus/i.test(note))detail.append(node('p',note,'meta'));}detail.append(identity);}
       if(s.studyAccess.length){
