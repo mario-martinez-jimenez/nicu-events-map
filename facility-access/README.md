@@ -4,38 +4,38 @@
 
 ## Hospital locations, neonatal levels and events
 
-The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,934 hospital-years for 2,281 reporting IDs. The map shows 1,871 distinct locations, including 1,783 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 88 are Level I nursery references.
+The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,934 hospital-years for 2,281 reporting IDs. The map shows 1,871 distinct locations, including 1,783 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 89 are Level I nursery references.
 
 The table counts each panel-linked location once. Level I nursery references have their own row. Tiers are numeric neonatal levels reported or coded in any panel year from 2011 through 2024. This includes directory estimates and study-assigned levels. Several levels can reflect a change over time or a disagreement between sources. Level I denotes routine nursery care.
 
 | Panel classification | Locations |
 | --- | --- |
-| Level I nursery references | 88 |
+| Level I nursery references | 89 |
 | I only, other panel locations | 9 |
 | II only | 653 |
-| III only | 574 |
+| III only | 575 |
 | IV only | 118 |
 | Multiple numeric levels | 289 |
-| No attributable numeric level | 52 |
+| No attributable numeric level | 50 |
 | Total panel-linked locations | 1,783 |
 
-Among the 1,695 panel-linked locations outside the nursery reference group, 850 ever have Level II, 851 Level III and 245 Level IV in the directory or Other source columns. Counts overlap across levels. The historical worklist contains 5 locations and retains the original campus numbers.
+Among the 1,694 panel-linked locations outside the nursery reference group, 850 ever have Level II, 852 Level III and 245 Level IV in the directory or Other source columns. Counts overlap across levels. The historical worklist contains 5 locations and retains the original campus numbers.
 
-These map level counts use the public directory and Other source fields. Of the 1,783 panel-linked locations, 1,778 have a numbered level in at least one year when the private 2024 AHA response is also included. Sutter Memorial in Sacramento and Dameron in Stockton have a state classification only. Three locations have no attributable level in any of the four sources.
+These map level counts use the public directory and Other source fields. Of the 1,783 panel-linked locations, 1,780 have a numbered level in at least one year when the private 2024 AHA response is also included. Sutter Memorial in Sacramento and Dameron in Stockton have a state classification only. CHRISTUS Spohn Memorial in Corpus Christi is the only remaining location with no attributable level in any of the four sources.
 
 Counts exclude nursery references and give distinct locations with at least one event of that type in the principal hospital-year event field. A location can appear in multiple rows and evidence columns. AHA signals use the later survey year. “Documented” includes source-bounded dates and temporary NICU service suspensions.
 
 | Event | Any evidence | Documented | AHA inference |
 | --- | --- | --- | --- |
 | Opening / reopening | 296 | 85 | 230 |
-| NICU closure / interruption | 258 | 61 | 208 |
+| NICU closure / interruption | 257 | 61 | 207 |
 | Capacity or level change | 710 | 67 | 672 |
 |    Increase / upgrade | 617 | 63 | 578 |
 |    Decrease / downgrade | 416 | 5 | 413 |
 
 6 locations have a hospital-closure or study-cutoff code without a new verified NICU closure. At 682 locations, every linked panel row is coded Established. A nursery or obstetric service change appears in the source history even when there is no NICU event.
 
-National counts use the staged map’s campus crosswalk. Levels from three reporting IDs shared between two locations each are left unallocated. All three have only Established event rows. Non-numeric regional designations, uncertain tier ranges and utilization categories are preserved in the profiles. A numeric Level II–IV listing from an undated or later source remains a panel estimate.
+National counts use the staged map’s campus crosswalk. For three IDs shared by two locations each, a level is assigned to an address only when campus-specific evidence identifies that address. Scottish Rite meets that condition. All three have only Established event rows. Non-numeric regional designations, uncertain tier ranges and utilization categories are preserved in the profiles. A numeric Level II–IV listing from an undated or later source remains a panel estimate.
 
 A white marker identifies a Level I nursery. Athens-Limestone contributes Level I access under the study classification. Its profile also links the conflicting April 2024 state roster.
 

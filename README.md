@@ -2,7 +2,7 @@
 
 [Open the U.S. NICU inventory and events map](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/).
 
-The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,934 hospital-years for 2,281 reporting IDs. The map shows 1,871 distinct locations, including 1,783 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 88 are Level I nursery references. See the [counts by neonatal level and event](facility-access/README.md#hospital-locations-neonatal-levels-and-events).
+The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,934 hospital-years for 2,281 reporting IDs. The map shows 1,871 distinct locations, including 1,783 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 89 are Level I nursery references. See the [counts by neonatal level and event](facility-access/README.md#hospital-locations-neonatal-levels-and-events).
 
 The map shows the full project inventory continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. A documented closure stays red until a documented NICU reopening or receiving-campus transfer. Other colors retain independently documented event history; dashed markers identify survey signals only. Select a hospital for its event history, dates, references and qualifications. Search and state are the only filters. Capacity cards show reported bed totals, increments and care-level changes with sources. Rooms, bays and licensed beds retain their stated meaning; unknown before/after values remain explicit. Marker colors describe historical records, not current operating status.
 
