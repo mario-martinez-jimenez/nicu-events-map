@@ -4,7 +4,7 @@
 
 ## Hospital locations, neonatal levels and events
 
-The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,934 hospital-years for 2,281 reporting IDs. The map shows 1,871 distinct locations, including 1,783 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 89 are Level I nursery references.
+The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,920 hospital-years for 2,280 reporting IDs. The map shows 1,870 distinct locations, including 1,782 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 89 are Level I nursery references.
 
 The table counts each panel-linked location once. Level I nursery references have their own row. Tiers are numeric neonatal levels reported or coded in any panel year from 2011 through 2024. This includes directory estimates and study-assigned levels. Several levels can reflect a change over time or a disagreement between sources. Level I denotes routine nursery care.
 
@@ -13,15 +13,15 @@ The table counts each panel-linked location once. Level I nursery references hav
 | Level I nursery references | 89 |
 | I only, other panel locations | 9 |
 | II only | 653 |
-| III only | 575 |
-| IV only | 118 |
+| III only | 576 |
+| IV only | 119 |
 | Multiple numeric levels | 289 |
-| No attributable numeric level | 50 |
-| Total panel-linked locations | 1,783 |
+| No attributable numeric level | 47 |
+| Total panel-linked locations | 1,782 |
 
-Among the 1,694 panel-linked locations outside the nursery reference group, 850 ever have Level II, 852 Level III and 245 Level IV in the directory or Other source columns. Counts overlap across levels. The historical worklist contains 5 locations and retains the original campus numbers.
+Among the 1,693 panel-linked locations outside the nursery reference group, 850 ever have Level II, 853 Level III and 246 Level IV in the directory or Other source columns. Counts overlap across levels. The historical worklist contains 5 locations and retains the original campus numbers.
 
-These map level counts use the public directory and Other source fields. Of the 1,783 panel-linked locations, 1,780 have a numbered level in at least one year when the private 2024 AHA response is also included. Sutter Memorial in Sacramento and Dameron in Stockton have a state classification only. CHRISTUS Spohn Memorial in Corpus Christi is the only remaining location with no attributable level in any of the four sources.
+Across all four sources, all 1,782 retained panel-linked locations have a numbered level in at least one year during 2011–2024. This includes Level I nursery references and study-assigned tiers. The public directory and Other sources alone leave 47 locations without an attributable numbered level.
 
 Counts exclude nursery references and give distinct locations with at least one event of that type in the principal hospital-year event field. A location can appear in multiple rows and evidence columns. AHA signals use the later survey year. “Documented” includes source-bounded dates and temporary NICU service suspensions.
 
@@ -29,8 +29,8 @@ Counts exclude nursery references and give distinct locations with at least one 
 | --- | --- | --- | --- |
 | Opening / reopening | 296 | 85 | 230 |
 | NICU closure / interruption | 257 | 61 | 207 |
-| Capacity or level change | 710 | 67 | 672 |
-|    Increase / upgrade | 617 | 63 | 578 |
+| Capacity or level change | 709 | 67 | 671 |
+|    Increase / upgrade | 616 | 63 | 577 |
 |    Decrease / downgrade | 416 | 5 | 413 |
 
 6 locations have a hospital-closure or study-cutoff code without a new verified NICU closure. At 682 locations, every linked panel row is coded Established. A nursery or obstetric service change appears in the source history even when there is no NICU event.
@@ -63,7 +63,7 @@ The review uses raw AHA neonatal intensive-care service and bed data, NICU Data,
 
 The combined release contains 3,439 source listings: 3,439 mapped and zero without a map point. It includes 2,186 listings without a recorded event. These are source listings, not a deduplicated national facility census. Existing campus identity links combine records; unresolved source identities remain separate. All 403 previously unmapped listings now have sourced locations: 383 campus coordinates and 20 Census street estimates. Two composite records retain both named campuses. The [coordinate review](facility-access/reviewed-coordinates.csv) provides 405 point rows for the 403 listings, with sources, precision and original fields. Unique street matches and state-checked Census ZCTA points supply supplementary display locations, labeled by precision and linked to their reference. Corrected source fields and multi-campus records are explained in the hospital details.
 
-The current annual panel covers 2,281 reporting records and 31,934 hospital-years (2011–2024), alongside the directory and dated monthly service evidence. Annual survey signals do not establish clinical event dates. Source details preserve closure bounds, temporary interruptions, source milestones and reviews that supersede a survey year. The inventory is a research compilation with ongoing national coverage and identity review. Raw survey responses remain in the research workbook.
+The current annual panel covers 2,280 reporting records and 31,920 hospital-years (2011–2024), alongside the directory and dated monthly service evidence. Annual survey signals do not establish clinical event dates. Source details preserve closure bounds, temporary interruptions, source milestones and reviews that supersede a survey year. The inventory is a research compilation with ongoing national coverage and identity review. Raw survey responses remain in the research workbook.
 
 The hospital profiles include reviews of 406 original AHA closure signals and 465 opening signals across 558 reporting hospitals. The reviews link clinical findings, administrative observations and search leads. The initial review added 17 clinical milestones across 16 hospital-years. A second search covered the remaining 804 hospital-year signals at 518 reporting hospitals, beginning with 373 closure signals. It added 13 service events at 12 reporting hospitals and sourced findings for 43 signals. Four had a documented campus event of the same type in the AHA year, including the two sides of one Texas transfer. Open a hospital’s AHA review for its clinical sources and historical archive search. A dated Level II service or campus transfer describes the service named in the source. Its AHA intensive-care reporting classification can differ.
 
