@@ -53,13 +53,13 @@ A review of 100 reporting IDs found 71 that describe an existing location, nine 
 
 ### Campus review
 
-The original AHA inventory retains all 238 case numbers. Select **Historical level worklist** on the map or use the numbered rows in the Excel Eligibility review sheet to see the same 5 locations.
+The original AHA inventory retains all 238 case numbers. The numbered rows in the Excel Eligibility review sheet identify the 5 locations.
 
 The historical worklist follows campus IDs. Geographic exclusions apply to every year and do not generate clinical closure events.
 
 ## Using the map
 
-The map shows eligible hospital campuses continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. The most recent independently documented event determines the marker color; dashed markers identify survey signals only. Select a hospital for its event history, dates, references and qualifications. Search and state are the only filters. Capacity cards show reported bed totals, increments and care-level changes with sources. Rooms, bays and licensed beds retain their stated meaning; unknown before/after values remain explicit. Marker colors describe historical records, not current operating status.
+The map shows eligible hospital campuses continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. Marker colors reflect documented events. Annual survey signals remain available in the hospital profiles. Select a hospital for its event history, dates, references and qualifications. Filter by hospital search, state or one or more care levels. Capacity cards show reported bed totals, increments and care-level changes with sources. Rooms, bays and licensed beds retain their stated meaning; unknown before/after values remain explicit. Marker colors describe historical records, not current operating status.
 
 ## Historical eligibility review, 7 December 2026
 
