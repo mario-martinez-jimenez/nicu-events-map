@@ -1690,7 +1690,6 @@ SITE_f1174a14c0fe36f5,MultiCare Tacoma General Hospital,315 Martin Luther King J
 SITE_3020d9d13b94dc7d,Multicare Auburn Medical Center,202 N Division St,Auburn,WA,SITE_3020d9d13b94dc7d,Multicare Auburn Medical Center,202 N Division St,Auburn,47.30891355,-122.22903574,2
 SITE_99a5b5e52f4f2bff,Multicare Deaconess Hospital,800 WEST FIFTH AVENUE,SPOKANE,WA,SITE_99a5b5e52f4f2bff,Multicare Deaconess Hospital,800 WEST FIFTH AVENUE,SPOKANE,47.65180024,-117.42343611,3
 SITE_bde5e4310b0b6db9,Multicare Deaconess Hospital,800 W 5th Ave,Spokane,WA,SITE_99a5b5e52f4f2bff,Multicare Deaconess Hospital,800 WEST FIFTH AVENUE,SPOKANE,47.65180024,-117.42343611,3
-SITE_370e92a5c9caf687,Multicare Mary Bridge Children's Hospital,317 M.L.K. Jr Way,Tacoma,WA,annual-point-6687,MultiCare Mary Bridge Children's Hospital and Health Center,317 Martin Luther King Jr Way,Tacoma,47.25981135,-122.45286777,2
 SITE_0a2998428f8d1bb0,Northwest Hospital (UW MEdical Center Northwest),1550 N. 115th St.,Seattle,WA,SITE_0a2998428f8d1bb0,Northwest Hospital (UW MEdical Center Northwest),1550 N. 115th St.,Seattle,47.71417239,-122.33689538,1
 SITE_fa835c78558b4b8a,Overlake Hospital Medical Center,1035 116th Ave. N.E.,Bellevue,WA,SITE_ac0f00788c0abd18,Overlake Medical Center,1035 116th Ave NE,Bellevue,47.62049135,-122.18717515,2
 SITE_ac0f00788c0abd18,Overlake Medical Center,1035 116th Ave NE,Bellevue,WA,SITE_ac0f00788c0abd18,Overlake Medical Center,1035 116th Ave NE,Bellevue,47.62049135,-122.18717515,2
@@ -1996,7 +1995,6 @@ annual-e70b056d847d0f7f,Cooper Green Mercy Hospital,1515 Sixth Avenue South,Birm
 annual-point-1220,Crestwood Medical Center,1 Hospital Drive,Huntsville,AL,annual-point-1220,Crestwood Medical Center,1 Hospital Drive,Huntsville,34.6936114,-86.57217154,2
 annual-19fe5da2671fc66f,DRUID CITY HOSPITAL REGIONAL MEDICAL CENTER,,Tuscaloosa,AL,SITE_d94fdd29ca40f92c,Druid City Hospital Regional Medical Center (DCH),809 University Blvd. E,Tuscaloosa,33.206251030204,-87.52676183324,2
 annual-d607ae60c073da89,Decatur Morgan Hospital,1201 Seventh Street SE,Decatur,AL,annual-d607ae60c073da89,Decatur Morgan Hospital,1201 Seventh Street SE,Decatur,34.59034409,-86.97148153,1
-annual-point-6957,Florala Memorial Hospital,24273 Fifth Avenue,Florala,AL,annual-point-6957,Florala Memorial Hospital,24273 Fifth Avenue,Florala,31.00048541,-86.31313797,1
 annual-point-1244,Gadsden Regional Medical Center,1007 Goodyear Avenue,Gadsden,AL,annual-point-1244,Gadsden Regional Medical Center,1007 Goodyear Avenue,Gadsden,34.00773628,-85.96598214,1
 annual-8bbeb9f43dfe5755,Grandview Medical Center,3690 Grandview Parkway,Birmingham,AL,SITE_6ecc2df9624024cd,Grandview Medical Center,3690 Grandview Pkwy,Birmingham,33.43293355,-86.71744146,2
 annual-4200f746bb132a8a,Huntsville Hospital,101 Sivley Road SW,Huntsville,AL,SITE_49fa33ba7cb545b7,Huntsville Hospital,101 Sivley Rd.,Huntsville,34.7214331,-86.58080551,3
@@ -2010,19 +2008,16 @@ annual-2f4a58000cc631e1,USA Health Providence Hospital,6801 Airport Boulevard,Mo
 annual-a5fe4ed77a7fdf87,University of Alabama Hospital,619 SOUTH NINETEENTH STREET,BIRMINGHAM,AL,annual-a5fe4ed77a7fdf87,University of Alabama Hospital,619 SOUTH NINETEENTH STREET,BIRMINGHAM,33.50560329,-86.8020354,2
 annual-0506bb979cd76eac,Arkansas Children's Hospital,"1 Childrens Way, Slot 301",Little Rock,AR,SITE_a398e2344ec1685b,Arkansas Children's Hospital,1 Children's Way,Little Rock,34.74323635,-92.29317669,2
 annual-point-1552,Baptist Health Medical Center - North Little Rock,3333 Springhill Drive,North Little Rock,AR,annual-point-1552,Baptist Health Medical Center - North Little Rock,3333 Springhill Drive,North Little Rock,34.78365489,-92.22340916,1
-annual-point-1527,Baptist Health Medical Center-Hot Spring County,1001 Schneider Drive,Malvern,AR,annual-point-1527,Baptist Health Medical Center-Hot Spring County,1001 Schneider Drive,Malvern,34.35877404,-92.7858884,1
 annual-69725a7740dd8397,Baptist Health Medical Center-Little Rock,9601 Baptist Health Drive,Little Rock,AR,SITE_547dd749d642b093,Baptist Medical Center,9601 Baptist Health Dr 2nd Floor,Little Rock,34.750326,-92.351206,3
 annual-c0e52bcf71e732c5,Baptist Health-Fort Smith,1001 Towson Avenue,Fort Smith,AR,SITE_79b0b99184fbf57a,Baptist Health Fort Smith,1001 Towson Ave,Fort Smith,35.374975044263,-94.421244883798,2
 annual-point-1519,CHI St. Vincent Hot Springs,300 Werner Street,Hot Springs,AR,annual-point-1519,CHI St. Vincent Hot Springs,300 Werner Street,Hot Springs,34.46802567,-93.06627041,1
 annual-906bd0e5a5ebfe5d,CHI St. Vincent Infirmary,2 Saint Vincent Circle,Little Rock,AR,annual-906bd0e5a5ebfe5d,CHI St. Vincent Infirmary,2 St Vincent Circle,Little Rock,34.750326,-92.351206,1
-annual-point-1509,CrossRidge Community Hospital,310 South Falls Boulevard,Wynne,AR,annual-point-1509,CrossRidge Community Hospital,310 South Falls Boulevard,Wynne,35.21955792,-90.78664054,1
 annual-32660179d9f68924,Delta Health System,811 South Highway 65,Dumas,AR,annual-32660179d9f68924,Delta Health System,811 South Highway 65,Dumas,33.901446,-91.520335,1
 annual-point-1573,Forrest City Medical Center,1601 Newcastle Road,Forrest City,AR,annual-point-1573,Forrest City Medical Center,1601 Newcastle Road,Forrest City,35.04001925,-90.77588392,1
 annual-point-1540,Great River Medical Center,1520 North Division Street,Blytheville,AR,annual-point-1540,Great River Medical Center,1520 North Division Street,Blytheville,35.94301993,-89.91731125,1
 annual-04c7925bd96d0268,Helena Hospital,1801 Martin Luther King Drive,Helena,AR,annual-04c7925bd96d0268,Helena Hospital,1801 Martin Luther King Drive,Helena,34.448956,-90.684489,1
 annual-d85cfae442530159,Mercy Hospital Northwest Arkansas,2710 Rife Medical Lane,Rogers,AR,SITE_17b043ee0da7fbdd,Mercy Hospital Northwest Arkansas,2710 S Rife Medical Ln,Rogers,36.30899285,-94.18297802,2
 annual-point-1492,North Arkansas Regional Medical Center,620 North Main Street,Harrison,AR,annual-point-1492,North Arkansas Regional Medical Center,620 North Main Street,Harrison,36.23653136,-93.10913937,1
-annual-c025555caef4a621,Northwest Medical Center - Springdale,609 West Maple Avenue,Springdale,AR,annual-c025555caef4a621,Northwest Medical Center - Springdale,609 West Maple Avenue,Springdale,36.175681,-94.060222,1
 annual-866055784c531546,Siloam Springs Regional Hospital,603 North Progress Avenue,Siloam Springs,AR,SITE_ed1932ac18b812db,Siloam Springs Regional Hospital,"603 N Progress Ave,",Siloam Springs,36.18978427,-94.50765532,2
 annual-4dc3e21608510a9c,Southwest Arkansas Regional Medical Center,2001 South Main Street,Hope,AR,annual-4dc3e21608510a9c,Southwest Arkansas Regional Medical Center,2001 South Main Street,Hope,33.64586,-93.59887,1
 annual-33f706b3f87cc8fb,St Bernards Regional Medical Center,,Jonesboro,AR,SITE_be6f3db1cec711af,St. Bernards Medical Center,225 East Washington Ave.,Jonesboro,35.83649802,-90.70261858,4
@@ -2031,22 +2026,17 @@ annual-point-1531,Unity Health - Newport,1205 McLain Street,Newport,AR,annual-po
 annual-point-1586,Unity Health - White County Medical Center,3214 East Race Avenue,Searcy,AR,annual-point-1586,Unity Health - White County Medical Center,3214 East Race Avenue,Searcy,35.25188604,-91.69700113,1
 annual-be08823a78120990,Washington Regional Medical System,3215 North Hills Boulevard,Fayetteville,AR,SITE_f4820d374ada2523,Washington Regional Medical Center,"3215 N Northhills Blvd,",Fayetteville,36.108013901553,-94.15584345591,2
 annual-point-1529,White River Medical Center,1710 Harrison Street,Batesville,AR,annual-point-1529,White River Medical Center,1710 Harrison Street,Batesville,35.76786926,-91.63459098,2
-annual-69555e35c0828f40,Lyndon B. Johnson Tropical Medical Center,"FAGAALU VILLAGE, PO BOX LBJ",PAGO PAGO,AS,annual-69555e35c0828f40,Lyndon B. Johnson Tropical Medical Center,"FAGAALU VILLAGE, PO BOX LBJ",PAGO PAGO,-14.290242,-170.685741,1
 annual-point-1409,Abrazo Central Campus,2000 West Bethany Home Road,Phoenix,AZ,annual-point-1409,Abrazo Central Campus,2000 West Bethany Home Road,Phoenix,33.52481593,-112.10218155,1
 annual-point-7219,Abrazo Maryvale Campus,5102 West Campbell Avenue,Phoenix,AZ,annual-point-7219,Abrazo Maryvale Campus,5102 West Campbell Avenue,Phoenix,33.50261565,-112.17079162,2
 annual-fcd495a7fc6e613c,Banner - University Medical Center Tucson,1501 North Campbell Avenue,Tucson,AZ,SITE_bf60115ac914c17a,Banner University Medical Center – Tucson,1625 N Campbell Ave,Tucson,32.24197377,-110.94630651,3
 annual-point-1423,Banner Gateway Medical Center,1900 North Higley Road,Gilbert,AZ,annual-point-1423,Banner Gateway Medical Center,1900 North Higley Road,Gilbert,33.38475362,-111.72300023,2
-annual-point-1426,Banner Heart Hospital,6750 East Baywood Avenue,Mesa,AZ,annual-point-1426,Banner Heart Hospital,6750 East Baywood Avenue,Mesa,33.41169207,-111.68649231,1
 annual-point-1425,Banner Ocotillo Medical Center,1405 S Alma School Road,Chandler,AZ,annual-point-1425,Banner Ocotillo Medical Center,1405 S Alma School Road,Chandler,33.28557024,-111.85675526,2
-annual-point-6406,Bob Stump Department of Veterans Affairs Medical Center,500 Highway 89 North,Prescott,AZ,annual-point-6406,Bob Stump Department of Veterans Affairs Medical Center,500 Highway 89 North,Prescott,34.55387325,-112.45257508,1
 annual-fb7036ea58f75c2f,Canyon Vista Medical Center,5700 East Highway 90,Sierra Vista,AZ,annual-fb7036ea58f75c2f,Canyon Vista Medical Center,5700 East Highway 90,Sierra Vista,31.5524178,-110.22977963,1
 SITE_140d384eefc8c5c8,Chandler Regional Medical Center,1955 W Frye Rd,Chandler,AZ,SITE_140d384eefc8c5c8,Chandler Regional Medical Center,1955 W Frye Rd,Chandler,33.29739077,-111.87461186,2
 annual-point-1443,HonorHealth Sonoran Crossing Medical Center,33400 North 32nd Avenue,Phoenix,AZ,annual-point-1443,HonorHealth Sonoran Crossing Medical Center,33400 North 32nd Avenue,Phoenix,33.78558843,-112.13035843,1
-annual-point-1355,La Paz Regional Hospital,1200 West Mohave Road,Parker,AZ,annual-point-1355,La Paz Regional Hospital,1200 West Mohave Road,Parker,34.13643248,-114.28521966,1
 annual-16ea16ee8b6541ff,MARYVALE SAMARITAN MEDICAL CENTER,,Phoenix,AZ,annual-point-7219,Abrazo Maryvale Campus,5102 West Campbell Avenue,Phoenix,33.50261565,-112.17079162,2
 annual-99164e787a004dea,Mercy Gilbert Medical Center,3555 South Val Vista Road,Gilbert,AZ,SITE_184c7d2a192bb3ae,Mercy Gilbert Medical Center,"3555 S Val Vista Dr,",Gilbert,33.286164888361,-111.755341484546,2
 annual-point-1481,Onvida Health,2400 South Avenue 'A',Yuma,AZ,annual-point-1481,Onvida Health,2400 South Avenue 'A',Yuma,32.68274709,-114.63538324,2
-annual-83571bdb45161532,Sonora Behavioral Health Hospital,"6050 North Corona Road, #3",Tucson,AZ,annual-83571bdb45161532,Sonora Behavioral Health Hospital,"6050 North Corona Road, #3",Tucson,32.31676456,-111.0073363,1
 annual-85826efe43b6fda4,"TMC for CHILDREN, at TUCSON MEDICAL CENTER",,Tucson,AZ,SITE_c3e07ce9e08d07fb,Tucson Medical Center,5301 E. Grant Rd,Tucson,32.250725045723,-110.87976296753,2
 annual-point-1480,Yavapai Regional  Medical Center - East,7700 East Florentine Road,Prescott Valley,AZ,annual-point-1480,Yavapai Regional  Medical Center - East,7700 East Florentine Road,Prescott Valley,34.59053945,-112.33037981,1
 SITE_61b157ce8f9ad638,SETON MEDICAL CENTER,1900 SULLIVAN AVENUE,DALY CITY,CA,SITE_61b157ce8f9ad638,SETON MEDICAL CENTER,1900 SULLIVAN AVENUE,DALY CITY,37.680135,-122.474056,1
@@ -2058,7 +2048,6 @@ annual-adb8d09ae11e7194,Adventist Health White Memorial,1720 East Cesar E. Chave
 SITE_6295d77140224bce,BEVERLY HOSPITAL,309 WEST BEVERLY BOULEVARD,MONTEBELLO,CA,SITE_6295d77140224bce,BEVERLY HOSPITAL,309 WEST BEVERLY BOULEVARD,MONTEBELLO,34.015083,-118.100165,1
 annual-06d196fb89a48ece,Alta Bates Hospital,2450 ASHBY AVENUE,BERKELEY,CA,SITE_c48b411d779f554d,Alta Bates Medical Center,2450 Ashby Ave.,Berkeley,37.855628,-122.257501,4
 annual-point-232,Alta Bates Summit Medical Center - Alta Bates Campus,2450 Ashby Avenue,Berkeley,CA,SITE_c48b411d779f554d,Alta Bates Medical Center,2450 Ashby Ave.,Berkeley,37.855628,-122.257501,4
-annual-point-157,Alvarado Parkway Institute Behavioral Health System,7050 Parkway Drive,La Mesa,CA,annual-point-157,Alvarado Parkway Institute Behavioral Health System,7050 Parkway Drive,La Mesa,32.77463167,-117.04416179,1
 SITE_7420510c7277c77f,WESTERN MEDICAL CENTER HOSPITAL - ANAHEIM,1025 SOUTH ANAHEIM BLVD.,ANAHEIM,CA,SITE_7420510c7277c77f,WESTERN MEDICAL CENTER HOSPITAL - ANAHEIM,1025 SOUTH ANAHEIM BLVD.,ANAHEIM,33.819683,-117.909796,1
 annual-c57b16f4ce423744,Anderson Lucchetti Women's and Children's Center,2825 Capitol Ave,Sacramento,CA,SITE_153eef2ba5692571,"Anderson Lucchetti Women's and Children's Center, Sutter medical center Sacramento",2825 Capitol Ave,Sacramento,38.570902,-121.46945,4
 annual-point-299,Banner Lassen Medical Center,1800 Spring Ridge Drive,Susanville,CA,annual-point-299,Banner Lassen Medical Center,1800 Spring Ridge Drive,Susanville,40.43688328,-120.62772848,1
@@ -2082,9 +2071,7 @@ annual-5ee364c535cfc7e3,Children's Hospital of Oakland,747 52ND STREET,OAKLAND,C
 annual-0c4e82e9a474b410,Children's Hospital of Orange County,1201 West La Veta Avenue,Orange,CA,SITE_886d8e3bca2673c6,Children’s Hospital of Orange County,1201 W La Veta Ave,Orange,33.780988,-117.865758,6
 annual-bc35583de2212107,Children’s Hospital of Los Angeles,4650 W SUNSET BLVD,LOS ANGELES,CA,SITE_67baee552492a454,Children’s Hospital of Los Angeles,4650 Sunset Blvd,Los Angeles,34.0978692,-118.2909547,4
 annual-963fe578f829fc66,Citrus Valley Medical Center,1115 S SUNSET AVE,WEST COVINA,CA,SITE_ea4e4018668f817d,Emanate Health Queen of the Valley Hospital (Citrus Valley Health Partners),1115 S. Sunset Ave.,West Covina,34.063247,-117.944676,5
-annual-point-330,Colorado River Medical Center,1401 Bailey Avenue,Needles,CA,annual-point-330,Colorado River Medical Center,1401 Bailey Avenue,Needles,34.83306592,-114.61749396,1
 annual-dcd581096da8a44e,Columbia Los Robles Regional Medical Center,215 W JANSS RD,THOUSAND OAKS,CA,SITE_1bff8ff2f8059757,Los Robles Regional Medical Center,215 West Janss Rd,Thousand Oaks,34.20678,-118.88309,4
-SITE_37e9c14180e10d9f,COMMUNITY HOSPITAL OF LONG BEACH,1720 TERMINO AVENUE,LONG BEACH,CA,SITE_37e9c14180e10d9f,COMMUNITY HOSPITAL OF LONG BEACH,1720 TERMINO AVENUE,LONG BEACH,33.788768,-118.144817,1
 annual-bbb9267f729f4c5e,Community Hospital of San Bernardino,1805 Medical Center Drive,San Bernardino,CA,SITE_ef4e2fe6abab4d5c,COMMUNITY HOSPITAL OF SAN BERNARDINO,1805 MEDICAL CENTER DRIVE,SAN BERNARDINO,34.131318,-117.320971,5
 annual-f34d930bf879c08e,Community Hospital of the Monterey Peninsula,23625 Holman Highway,Monterey,CA,SITE_086dfaaac141fa98,Community Hospital of the Monterey Penninsula,23625 Holman Hwy,Monterey,36.579038057453,-121.915117119132,2
 annual-0c2ff2e63b68bdf6,Community Regional,2823 FRESNO ST,FRESNO,CA,SITE_66d86d54dbc877df,COMMUNITY REGIONAL MEDICAL CENTER-FRESNO,2823 FRESNO AND R STREETS,FRESNO,36.74253,-119.78324,6
@@ -2094,11 +2081,9 @@ SITE_1e004f741882b7bd,DAMERON HOSPITAL,525 WEST ACACIA ST,STOCKTON,CA,SITE_1e004
 annual-6b5a1da4b538a511,Daniel Freeman Memorial Hospital,333 North Prairie Avenue,Inglewood,CA,annual-6b5a1da4b538a511,Daniel Freeman Memorial Hospital,333 North Prairie Avenue,Inglewood,33.966790647525,-118.344001510607,2
 annual-12f13290127b7ccc,Desert Regional Medical Center (Tenet Health System),1150 N INDIAN CANYON DR,PALM SPRINGS,CA,SITE_1cb273463c659390,Desert Regional Medical Center,1150 N. Indian Canyon Dr.,Palm Springs,33.838572,-116.543484,5
 annual-fa7a0201f2247eac,Desert Regional Medical Center Inc.,1150 N INDIAN CANYON DR,PALM SPRINGS,CA,SITE_1cb273463c659390,Desert Regional Medical Center,1150 N. Indian Canyon Dr.,Palm Springs,33.838572,-116.543484,5
-annual-point-348,Desert Valley Hospital,16850 Bear Valley Road,Victorville,CA,annual-point-348,Desert Valley Hospital,16850 Bear Valley Road,Victorville,34.47240194,-117.29815821,1
 SITE_9adac8a87768bdf5,Eden Medical Center,20103 Lake Chabot Rd,Castro Valley,CA,SITE_9adac8a87768bdf5,Eden Medical Center,20103 Lake Chabot Rd,Castro Valley,37.698268,-122.090313,1
 annual-c28c6a9feea00b46,El Centro Community Hospital,1415 ROSS AVE,EL CENTRO,CA,SITE_e06953e5b2f5e1ca,El Centro Regional Medical Center,1415 Ross Ave,El Centro,32.781103,-115.567669,3
 SITE_e06953e5b2f5e1ca,El Centro Regional Medical Center,1415 Ross Ave,El Centro,CA,SITE_e06953e5b2f5e1ca,El Centro Regional Medical Center,1415 Ross Ave,El Centro,32.781103,-115.567669,3
-annual-b42d05aafe37a2ee,Emanate Health Inter-Community Hospital,210 West San Bernadino Road,Covina,CA,annual-b42d05aafe37a2ee,Emanate Health Inter-Community Hospital,210 West San Bernadino Road,Covina,34.084747,-117.886844,1
 annual-point-4,Emanuel Medical Center,825 Delbon Avenue,Turlock,CA,annual-point-4,Emanuel Medical Center,825 Delbon Avenue,Turlock,37.51231404,-120.83915092,1
 annual-b5174efb2d139d63,Encino-Tarzana Regional Medical Center,18321 CLARK ST,TARZANA,CA,SITE_085711802632beb6,Providence Tarzana Regional Medical Center,18321 Clark St,Tarzana,34.17095,-118.533288,3
 SITE_acf44194f1a489d6,ENLOE MEDICAL CENTER- ESPLANADE CAMPUS,1531 ESPLANADE,CHICO,CA,SITE_acf44194f1a489d6,ENLOE MEDICAL CENTER- ESPLANADE CAMPUS,1531 ESPLANADE,CHICO,39.742587,-121.849727,1
@@ -2110,14 +2095,12 @@ annual-aef808a43c5f0289,Good Samaritan Hospital,1225 WILSHIRE BLVD,LOS ANGELES,C
 annual-aef808a43c5f0289,Good Samaritan Hospital,1225 WILSHIRE BLVD,LOS ANGELES,CA,SITE_11d9c14b91f32c8b,PIH Health Good Samaritan Hospital,1225 Wilshire Blvd.,Los Angeles,34.054581,-118.26543,4
 annual-670e83d0381f42be,Good Samaritan Hospital of Santa Clara Valley,2425 SAMARITAN DR,SAN JOSE,CA,SITE_d715503c338aaef7,Good Samaritan San Jose,2425 Samaritan Dr.,San Jose,37.253163,-121.947422,4
 SITE_3f162625bd3371c6,HENRY MAYO NEWHALL MEMORIAL HOSPITAL,23845 WEST MCBEAN PARKWAY,VALENCIA,CA,SITE_3d3d616a8d7361df,Henry Mayo Newhall Hospital,23845 McBean Pkwy,Valencia,34.39787,-118.553945,2
-annual-53927067da138642,Healthbridge Children's Hospital,393 South Tustin Street,Orange,CA,annual-53927067da138642,Healthbridge Children's Hospital,393 South Tustin Street,Orange,33.78272717,-117.83389187,1
 annual-42d95feac530fba5,Hoag Hospital,1 Hoag Dr,Newport Beach,CA,SITE_5fb2b2d72c07f06e,Hoag Hospital Newport Beach,1 Hoag Dr,Newport Beach,33.622815,-117.93085,4
 annual-c363c40d6040618b,Hollywood Presbyterian Medical,1300 N VERMONT AVE,LOS ANGELES,CA,SITE_ed29696e582c1c73,Hollywood Presbyterian Medical Center,1300 N. Vermont Ave.,Los Angeles,34.096322,-118.290302,3
 annual-1611357d58e5666a,Hospital of the Good Samaritan,1225 WILSHIRE BLVD,LOS ANGELES,CA,SITE_11d9c14b91f32c8b,PIH Health Good Samaritan Hospital,1225 Wilshire Blvd.,Los Angeles,34.054581,-118.26543,4
 annual-fdbc24906b3eeb06,"Huntington Memorial Hospital AKA Pasadena Hospital Association, Pasadena Hospital",100 W. California Blvd.,Pasadena,CA,SITE_48e1e797802f0463,Huntington Memorial Hospital,100 W. California Blvd.,Pasadena,34.134316,-118.152921,3
 SITE_26cb77770c1ee6cb,JOHN F KENNEDY MEMORIAL HOSPITAL,47111 MONROE STREET,INDIO,CA,SITE_26cb77770c1ee6cb,JOHN F KENNEDY MEMORIAL HOSPITAL,47111 MONROE STREET,INDIO,33.706111,-116.235353,2
 SITE_a3894210904784cf,JOHN F KENNEDY MEMORIAL HOSPITAL,47-111 MONROE STREET,INDIO,CA,SITE_26cb77770c1ee6cb,JOHN F KENNEDY MEMORIAL HOSPITAL,47111 MONROE STREET,INDIO,33.706111,-116.235353,2
-annual-9597276455bb1fec,Jennifer Moreno Department of Veterans Affairs Medical Center,3350 La Jolla Village Drive,San Diego,CA,annual-9597276455bb1fec,Jennifer Moreno Department of Veterans Affairs Medical Center,3350 La Jolla Village Drive,San Diego,32.8751,-117.232,1
 annual-point-247,"John Muir Health, Concord Medical Center",2540 East Street,Concord,CA,annual-point-247,"John Muir Health, Concord Medical Center",2540 East Street,Concord,37.98308958,-122.0334968,1
 annual-ad8151d6a7ce49b7,"John Muir Health, Walnut Creek Medical Center",1601 YGNACIO VALLEY ROAD,WALNUT CREEK,CA,SITE_9f7de7b046ef90f1,JOHN MUIR MEDICAL CENTER-WALNUT CREEK CAMPUS,1601 YGNACIO VALLEY ROAD,WALNUT CREEK,37.912877,-122.04095,6
 annual-999588b081119d0a,John Muir Medical Center,1601 YGNACIO VALLEY ROAD,WALNUT CREEK,CA,SITE_9f7de7b046ef90f1,JOHN MUIR MEDICAL CENTER-WALNUT CREEK CAMPUS,1601 YGNACIO VALLEY ROAD,WALNUT CREEK,37.912877,-122.04095,6
@@ -2125,7 +2108,6 @@ SITE_63f2ac9e8d6f05b3,KAISER FND HOSP - ANAHEIM,441 LAKEVIEW AVENUE,ANAHEIM,CA,S
 SITE_b631c3634048d79a,KAISER FND HOSP - OAKLAND/RICHMOND,275 W. MACARTHUR BLVD.,OAKLAND,CA,SITE_d734af1f4c36d7eb,Kaiser Permanente Oakland Medical Center,280 W MacArthur Blvd,Oakland,37.824246,-122.257917,6
 SITE_10cabed37a9e5f18,KAISER FND HOSP - REDWOOD CITY,1150 VETERANS BOULEVARD,REDWOOD CITY,CA,SITE_10cabed37a9e5f18,KAISER FND HOSP - REDWOOD CITY,1150 VETERANS BOULEVARD,REDWOOD CITY,37.48948,-122.223184,3
 SITE_869c91c85d5bdb12,KAISER FND HOSP - REDWOOD CITY,1100 VETERANS BLVD.,REDWOOD CITY,CA,SITE_10cabed37a9e5f18,KAISER FND HOSP - REDWOOD CITY,1150 VETERANS BOULEVARD,REDWOOD CITY,37.48948,-122.223184,3
-annual-2385facf5ffaedd2,KAISER FND HOSP-MANTECA,1777 WEST YOSEMITE AVENUE,MANTECA,CA,annual-2385facf5ffaedd2,KAISER FND HOSP-MANTECA,1777 WEST YOSEMITE AVENUE,MANTECA,37.79811659,-121.24588639,2
 annual-5e790c4da6375f1e,Kaiser Foundation Baldwin Park,1011 BALDWIN PARK BLVD,BALDWIN PARK,CA,SITE_c71f8cbd7c8b4a88,Kaiser Permanente Medical Center - Baldwin Park,1011 Baldwin Park Blvd.,Baldwin Park,34.064665,-117.98598,4
 annual-6bd322e7809b79a4,Kaiser Foundation Hospital,13652 CANTARA ST,PANORAMA CITY,CA,SITE_8a5a072c54e63986,Kaiser Permanente Medical Center - Panorama City,13652 Cantara St.,Panorama City- LA,34.21856419,-118.43021929,6
 annual-1a9cc10e4db353c3,Kaiser Foundation Hospital,700 LAWRENCE EXPY,SANTA CLARA,CA,SITE_83fb978a650de463,Kaiser Permanente Medical Center - Santa Clara,700 Lawrence Expressway,Santa Clara,37.336237,-121.998538,5
@@ -2150,7 +2132,6 @@ annual-4ddc355b91e3cc5d,Kaiser Permanente Baldwin Medical Center,1011 BALDWIN PA
 SITE_66da382644c27ce3,KAISER FND HOSP - HAYWARD,27400 HESPERIAN BOULEVARD,HAYWARD,CA,SITE_a0fb1e1915ebc34a,Kaiser San Leandro Medical Center,2500 Merced Street,San Leandro,37.706487,-122.164705,7
 annual-92e07628ae966ecf,Kaiser Permanente Los Angele Medical Center,4867 W SUNSET BLVD,LOS ANGELES,CA,SITE_a47a5322380dc4ec,Kaiser Permanente LAMC,4867 Sunset. Blvd,Los Angeles,34.098352,-118.294802,6
 annual-f2b939cd8924ed51,Kaiser Permanente Los Angeles Medical Center,4867 West Sunset Boulevard,Los Angeles,CA,SITE_a47a5322380dc4ec,Kaiser Permanente LAMC,4867 Sunset. Blvd,Los Angeles,34.098352,-118.294802,6
-annual-point-26,Kaiser Permanente Manteca Medical Center,1777 West Yosemite Avenue,Manteca,CA,annual-2385facf5ffaedd2,KAISER FND HOSP-MANTECA,1777 WEST YOSEMITE AVENUE,MANTECA,37.79811659,-121.24588639,2
 annual-3771c72bfa7747c2,Kaiser Permanente Medical Center - Los Angeles,4867 W SUNSET BLVD,LOS ANGELES,CA,SITE_a47a5322380dc4ec,Kaiser Permanente LAMC,4867 Sunset. Blvd,Los Angeles,34.098352,-118.294802,6
 annual-66366d2fc64601f8,Kaiser Permanente Medical Center - Panorama City,13652 CANTARA ST,PANORAMA CITY,CA,SITE_8a5a072c54e63986,Kaiser Permanente Medical Center - Panorama City,13652 Cantara St.,Panorama City- LA,34.21856419,-118.43021929,6
 annual-a7a91fd7edce8bba,Kaiser Permanente Medical Center - San Francisco,2425 GEARY BLVD,SAN FRANCISCO,CA,SITE_7864c034f808941c,Kaiser San Francisco Medical Center,2425 Geary Blvd,San Francisco,37.782459,-122.443097,8
@@ -2187,11 +2168,9 @@ annual-0c9230f71d2ed6a6,Los Angeles General Medical Center,2051 Marengo Street,L
 annual-point-53,Los Robles Health System,215 West Janss Road,Thousand Oaks,CA,SITE_1bff8ff2f8059757,Los Robles Regional Medical Center,215 West Janss Rd,Thousand Oaks,34.20678,-118.88309,4
 SITE_af1acdac259e9434,MARTIN LUTHER KING JR.-HARBOR HOSPITAL,12021 WILMINGTON AVENUE,LOS ANGELES,CA,SITE_af1acdac259e9434,MARTIN LUTHER KING JR.-HARBOR HOSPITAL,12021 WILMINGTON AVENUE,LOS ANGELES,33.923551,-118.239183,1
 annual-f7e1db0933ea692c,MILLS-PENINSULA HEALTH CENTER,,Burlingame,CA,annual-f7e1db0933ea692c,Mills-Peninsula Medical Center,1501 TROUSDALE DR,BURLINGAME,37.59251275,-122.3823236,2
-annual-point-1599,Mark Twain Medical Center,768 Mountain Ranch Road,San Andreas,CA,annual-point-1599,Mark Twain Medical Center,768 Mountain Ranch Road,San Andreas,38.19005959,-120.6705756,1
 annual-4fc7d9a16fda38e5,Mattel Children's Hospital at UCLA,10833 Le Conte Ave,Los Angeles,CA,SITE_235a1e06c7aac233,UCLA Medical Center,757 Westwood Plaza,Los Angeles,34.066476,-118.446574,6
 annual-a4eb6827c9281676,Memorial Hospital Medical Center,1700 Coffee Rd.,Modesto,CA,SITE_0aa70cac0f54465d,Memorial Hospital Medical Center (Sutter Health Memorial Medical Center),1700 Coffee Rd.,Modesto,37.668647,-120.974636,3
 annual-a1efe330ffc0003d,Memorial Medical Center (Doctors Medical Center),1441 FLORIDA AVE,MODESTO,CA,SITE_7b21275e5d53e1c8,Doctors Medical Center,1441 Florida Ave.,Modesto,37.66575,-120.997311,3
-annual-point-218,Mercy Hospital Downtown,2215 Truxtun Avenue,Bakersfield,CA,annual-point-218,Mercy Hospital Downtown,2215 Truxtun Avenue,Bakersfield,35.37286364,-119.02770461,1
 annual-aa0babdd12462375,Mercy Medical Center,2175 ROSALINE AVE,REDDING,CA,SITE_f90f9803a308a71e,Mercy Medical Center Redding,2175 Rosaline Ave.,Redding,40.571953,-122.395233,4
 annual-d85e99e6008e8158,Mercy Medical Center,2175 Rosaline Avenue,Redding,CA,SITE_f90f9803a308a71e,Mercy Medical Center Redding,2175 Rosaline Ave.,Redding,40.571953,-122.395233,4
 annual-point-38,Mercy Medical Center Merced,333 Mercy Avenue,Merced,CA,annual-point-38,Mercy Medical Center Merced,333 Mercy Avenue,Merced,37.33985566,-120.46752827,1
@@ -2251,13 +2230,11 @@ SITE_fabe53b8e54742c3,SCRIPPS MERCY HOSPITAL,4077 FIFTH AVENUE,SAN DIEGO,CA,SITE
 SITE_fa07b8ea4125070a,SHARP CHULA VISTA MEDICAL CENTER,751 MEDICAL CENTER COURT,CHULA VISTA,CA,SITE_fa07b8ea4125070a,SHARP CHULA VISTA MEDICAL CENTER,751 MEDICAL CENTER COURT,CHULA VISTA,32.619391,-117.022284,3
 annual-fc4dfd9fdea2d4eb,Sharp Mary Birch Hospital for Women,3003 HEALTH CENTER DR,SAN DIEGO,CA,SITE_e500a6c8faa0716c,Sharp Mary Birch Hospital,3003 Health Center Dr.,San Diego,32.798373,-117.15506,3
 annual-point-150,Sharp Memorial Hospital,7901 Frost Street,San Diego,CA,annual-point-150,Sharp Memorial Hospital,7901 Frost Street,San Diego,32.79928435,-117.15447284,1
-SITE_d72a6866883d0665,SHRINERS HOSPITALS FOR CHILDREN NORTHERN CALIF.,2425 STOCKTON BLVD,SACRAMENTO,CA,SITE_d72a6866883d0665,SHRINERS HOSPITALS FOR CHILDREN NORTHERN CALIF.,2425 STOCKTON BLVD,SACRAMENTO,38.552983,-121.454254,1
 SITE_876f167fd55c7dfd,SIERRA VIEW DISTRICT HOSPITAL,465 WEST PUTNAM AVENUE,PORTERVILLE,CA,SITE_876f167fd55c7dfd,SIERRA VIEW DISTRICT HOSPITAL,465 WEST PUTNAM AVENUE,PORTERVILLE,36.069083,-119.027353,1
 annual-point-138,St. Louise Regional Hospital,9400 No Name Uno,Gilroy,CA,annual-point-138,St. Louise Regional Hospital,9400 No Name Uno,Gilroy,37.03655836,-121.57137104,1
 annual-e76910d467f01650,St. Mary Desert Valley Hospital,18300 US HIGHWAY 18,APPLE VALLEY,CA,SITE_9e0a23f5bb643f69,ST. MARY REGIONAL MEDICAL CENTER,18300 HIGHWAY 18,APPLE VALLEY,34.53999,-117.26261,5
 annual-point-1681,St. Mary Medical Center Long Beach,1050 Linden Avenue,Long Beach,CA,SITE_b9926daaa7f27ab1,ST. MARY MEDICAL CENTER,"1050 LINDEN AVENUE, BOX 887",LONG BEACH,33.77994,-118.18655,3
 SITE_b25ec0b66a866c24,VALLEYCARE MEDICAL CENTER,5555 WEST LAS POSITAS BLVD.,PLEASANTON,CA,SITE_b25ec0b66a866c24,VALLEYCARE MEDICAL CENTER,5555 WEST LAS POSITAS BLVD.,PLEASANTON,37.693395,-121.880342,2
-annual-59626accb1c467cf,Stewart & Lynda Resnick Neuropsychiatric Hospital at UCLA,150 UCLA Medical Plaza,Los Angeles,CA,annual-59626accb1c467cf,Stewart & Lynda Resnick Neuropsychiatric Hospital at UCLA,150 UCLA Medical Plaza,Los Angeles,34.071225,-118.443373,1
 annual-point-16,Sutter Davis Hospital,2000 Sutter Place,Davis,CA,annual-point-16,Sutter Davis Hospital,2000 Sutter Place,Davis,38.56250391,-121.77074002,1
 annual-b4308d046533765e,Sutter Medical Center,3325 CHANATE ROAD,SANTA ROSA,CA,SITE_d617222b9b8ffcda,Sutter Regional Medical Center Santa Rosa,30 Mark West Springs Rd,Santa Rosa,38.495316,-122.752367,6
 annual-d760d3362ca0722c,"Sutter Medical Center, Sacramento",2825 Capitol Avenue,Sacramento,CA,SITE_153eef2ba5692571,"Anderson Lucchetti Women's and Children's Center, Sutter medical center Sacramento",2825 Capitol Ave,Sacramento,38.570902,-121.46945,4
@@ -2318,7 +2295,6 @@ annual-point-1886,Bristol Health,41 Brewster Road,Bristol,CT,annual-point-1886,B
 annual-point-1883,Day Kimball Hospital,320 Pomfret Street,Putnam,CT,annual-point-1883,Day Kimball Hospital,320 Pomfret Street,Putnam,41.90665998,-71.9144552,1
 annual-point-7617,Hospital of Saint Raphael,1450 Chapel Street,New Haven,CT,annual-point-7617,Hospital of Saint Raphael,1450 Chapel Street,New Haven,41.30999936,-72.94248292,1
 annual-66b62885fa470961,Norwalk Hospital,34 Maple Street,Norwalk,CT,SITE_095e87ea99049112,Norwalk Hospital,34 Maple St.,Norwalk,41.112685223542,-73.42418986745,2
-annual-point-1902,Rockville General Hospital,31 Union Street,Vernon,CT,annual-point-1902,Rockville General Hospital,31 Union Street,Vernon,41.86660055,-72.45121129,1
 annual-point-1878,Sharon Hospital,50 Hospital Hill Road,Sharon,CT,annual-point-1878,Sharon Hospital,50 Hospital Hill Road,Sharon,41.88054263,-73.48173833,1
 annual-da7f89eeebaabf9e,Stamford Health,1 Hospital Plaza,Stamford,CT,SITE_e22bf369b5539ca8,Stamford Hospital,1 Hospital Plaza,Stamford,41.05501669,-73.55312508,3
 annual-point-1885,The Hospital of Central Connecticut,100 Grand Street,New Britain,CT,SITE_7ec7edfd603ae258,The Hospital of Central Connecticut,100 Grand St.,New Britain,41.66104867,-72.7877484,2
@@ -2332,15 +2308,12 @@ annual-point-435,Providence Hospital,1150 Varnum Street NE,Washington,DC,annual-
 annual-point-437,Sibley Memorial Hospital,5255 Loughboro Road NW,Washington,DC,annual-point-437,Sibley Memorial Hospital,5255 Loughboro Road NW,Washington,38.9362208,-77.1092389,1
 annual-point-1923,St. Francis Hospital,701 North Clayton Street,Wilmington,DE,annual-point-1923,St. Francis Hospital,701 North Clayton Street,Wilmington,39.74986894,-75.56687351,2
 annual-e5bd73711be7019a,ARNOLD PALMER MEDICAL CENTER,92 W MILLER ST,ORLANDO,FL,annual-e5bd73711be7019a,ARNOLD PALMER MEDICAL CENTER,92 W MILLER ST,ORLANDO,28.52361864,-81.37927042,1
-annual-point-446,AdventHealth Connerton,9441 Health Center Drive,Land O'Lakes,FL,annual-point-446,AdventHealth Connerton,9441 Health Center Drive,Land O'Lakes,28.29527309,-82.48991382,1
 annual-point-451,AdventHealth Fish Memorial,1055 Saxon Boulevard,Orange City,FL,annual-point-451,AdventHealth Fish Memorial,1055 Saxon Boulevard,Orange City,28.91437125,-81.28516232,1
 annual-point-488,AdventHealth Port Charlotte,2500 Harbor Boulevard,Port Charlotte,FL,annual-point-488,AdventHealth Port Charlotte,2500 Harbor Boulevard,Port Charlotte,26.98892519,-82.09569026,2
 annual-3b9d13bed0d3281f,Ascension Sacred Heart Emerald Coast,7800 Highway 98 West,Miramar Beach,FL,SITE_17fd1d6a056f5e87,Ascension Sacred Heart Emerald Coast,7800 US Hwy 98 W,Miramar Beach,30.37857467,-86.30685631,2
-annual-point-471,Ascension Sacred Heart Gulf,3801 East Highway 98,Port St Joe,FL,annual-point-471,Ascension Sacred Heart Gulf,3801 East Highway 98,Port St Joe,29.77902367,-85.28789702,1
 annual-70f76ac70fac8b9c,Ascension Sacred Heart Pensacola,5151 North Ninth Avenue,Pensacola,FL,SITE_6e071152b0b74437,Sacred Heart Hospital,5151 North 9th Ave,Pensacola,30.474215277448,-87.211807232379,4
 annual-point-474,Ascension St. Vincent's Riverside,1 Shircliff Way,Jacksonville,FL,annual-point-474,Ascension St. Vincent's Riverside,1 Shircliff Way,Jacksonville,30.30752863,-81.69061053,1
 annual-point-499,Broward Health Coral Springs,3000 Coral Hills Drive,Coral Springs,FL,annual-point-499,Broward Health Coral Springs,3000 Coral Hills Drive,Coral Springs,26.26875278,-80.25565622,3
-annual-point-502,Broward Health North,201 East Sample Road,Deerfield Beach,FL,annual-point-502,Broward Health North,201 East Sample Road,Deerfield Beach,26.27700374,-80.12096378,1
 annual-9eac82d93666f12b,CORAL SPRINGS MEDICAL CENTER,,Coral Springs,FL,annual-point-499,Broward Health Coral Springs,3000 Coral Hills Drive,Coral Springs,26.26875278,-80.25565622,3
 annual-point-506,Cape Coral Hospital,636 Del Prado Boulevard,Cape Coral,FL,annual-point-506,Cape Coral Hospital,636 Del Prado Boulevard,Cape Coral,26.63920518,-81.9420225,2
 annual-point-517,Cleveland Clinic Martin North Hospital,200 SE Hospital Avenue,Stuart,FL,SITE_3e4aa9a8a96cb769,Martin Memorial Medical Center (Cleveland Clinic Martin Health),200 SE HOSPITAL AVE,STUART,27.19999866,-80.24281336,2
@@ -2356,7 +2329,6 @@ annual-point-671,HCA Florida Putnam Hospital,611 Zeagler Drive,Palatka,FL,annual
 annual-4f670e9da97e23e3,HEALTHPARK MEDICAL CENTER,9981 HEALTHPARK CIR,FORT MYERS,FL,annual-4f670e9da97e23e3,HEALTHPARK MEDICAL CENTER,9981 HEALTHPARK CIR,FORT MYERS,26.50728,-81.91304827,2
 annual-point-737,Health First Viera Hospital,8745 North Wickham Road,Melbourne,FL,annual-point-737,Health First Viera Hospital,8745 North Wickham Road,Melbourne,28.22796788,-80.72933205,1
 annual-point-577,Jackson Hospital,4250 Hospital Drive,Marianna,FL,annual-point-577,Jackson Hospital,4250 Hospital Drive,Marianna,30.78684441,-85.24131483,1
-annual-point-611,Lee Memorial Hospital,2776 Cleveland Avenue,Fort Myers,FL,annual-point-611,Lee Memorial Hospital,2776 Cleveland Avenue,Fort Myers,26.62839191,-81.8740243,1
 annual-point-725,Leesburg Regional Medical Center,600 East Dixie Avenue,Leesburg,FL,annual-point-725,Leesburg Regional Medical Center,600 East Dixie Avenue,Leesburg,28.80783479,-81.86831429,1
 annual-846b5e9faf97ceee,Manatee Memorial Hospital,206 Second Street East,Bradenton,FL,SITE_b9e65bc352cc56c9,Manatee Memorial Hospital,206 2nd St. E.,Bradenton,27.49701192,-82.56199765,2
 annual-point-632,Morton Plant North Bay Hospital,6600 Madison Street,New Port Richey,FL,annual-point-632,Morton Plant North Bay Hospital,6600 Madison Street,New Port Richey,28.25406289,-82.71489046,1
@@ -2364,7 +2336,6 @@ annual-82daacb149891b7c,NCH Baker Hospital,350 Seventh Street North,Naples,FL,id
 annual-2c1c537ae7790469,NCH HEALTHCARE SYSTEM NORTH NAPLES HOSPITAL CAMPUS,11190 HEALTHPARK BLVD,NAPLES,FL,annual-2c1c537ae7790469,NCH North Naples Hospital,11190 HEALTHPARK BLVD,NAPLES,26.2743089,-81.78874501,2
 annual-point-638,Nicklaus Children's Hospital,3100 SW 62nd Avenue,Miami,FL,SITE_6b5dc3266c490dc2,Nicklaus Children’s Hospital,3100 Southwest 62nd Avenue,Miami,25.74145624,-80.29429675,3
 annual-point-650,Orlando Health - Health Central Hospital,10000 West Colonial Drive,Ocoee,FL,annual-point-650,Orlando Health - Health Central Hospital,10000 West Colonial Drive,Ocoee,28.54966242,-81.52765993,1
-annual-6e1ae16b4ac1ecc5,Orlando Health Orlando Regional Medical Center,52 West Underwood Street,Orlando,FL,annual-6e1ae16b4ac1ecc5,Orlando Health Orlando Regional Medical Center,52 West Underwood Street,Orlando,28.52572322,-81.37720355,1
 annual-point-677,Rockledge Regional Medical Center,110 Longwood Avenue,Rockledge,FL,annual-a55109ba5c3e6535,WUESTHOFF HOSPITAL,110 LONGWOOD AVE,ROCKLEDGE,28.3349938,-80.72282544,3
 annual-aaee372d7736d046,SACRED HEART HOSPITAL,,Pensacola,FL,SITE_6e071152b0b74437,Sacred Heart Hospital,5151 North 9th Ave,Pensacola,30.474215277448,-87.211807232379,4
 annual-4698af6055a510cf,SARASOTA MEMORIAL,,Sarasota,FL,SITE_781cbcf33722db3c,Sarasota Memorial Hospital,1700 S. Tamiami Trail,Sarasota,27.318201252908,-82.529741981674,2
@@ -2384,7 +2355,6 @@ annual-point-748,Winter Haven Hospital,200 Avenue F NE,Winter Haven,FL,annual-po
 annual-point-751,AdventHealth Gordon,1035 Red Bud Road,Calhoun,GA,annual-point-751,AdventHealth Gordon,1035 Red Bud Road,Calhoun,34.5102282,-84.926543,1
 annual-e7e74cf6d3dc2e7a,Archbold,915 Gordon Avenue,Thomasville,GA,annual-e7e74cf6d3dc2e7a,Archbold,915 Gordon Avenue,Thomasville,30.770798,-84.043704,1
 annual-e39f1280078216eb,Atrium Health Floyd Medical Center,304 Turner Mccall Blvd SW,Rome,GA,SITE_eb37b8f3c7465427,Floyd Medical Center,304 Turner McCall Blvd,Rome,34.259646231,-85.179157364,3
-annual-5ff5ade40ce47320,Atrium Health Floyd Polk Medical Center,2360 Rockmart Highway,Cedartown,GA,annual-5ff5ade40ce47320,Atrium Health Floyd Polk Medical Center,2360 Rockmart Highway,Cedartown,34.01381687,-85.19627158,1
 annual-point-755,Atrium Health Navicent The Medical Center,777 Hemlock Street,Macon,GA,annual-point-755,Atrium Health Navicent The Medical Center,777 Hemlock Street,Macon,32.83325388,-83.63550532,1
 annual-point-757,Bacon County Hospital and Health System,302 South Wayne Street,Alma,GA,annual-point-757,Bacon County Hospital and Health System,302 South Wayne Street,Alma,31.53947121,-82.45868668,1
 annual-163e5b7a32ff365c,Burke Health,351 Liberty Street,Waynesboro,GA,annual-163e5b7a32ff365c,Burke Health,351 Liberty Street,Waynesboro,33.079811,-81.975337,1
@@ -2423,32 +2393,22 @@ annual-point-955,Molokai General Hospital,280 Home Olu Place,Kaunakakai,HI,annua
 annual-point-956,Queen's North Hawaii Community Hospital,67-1125 Mamalahoa Highway,Kamuela,HI,annual-point-956,Queen's North Hawaii Community Hospital,67-1125 Mamalahoa Highway,Kamuela,20.0223089,-155.66442089,1
 annual-point-946,The Queen's Medical Center,1301 Punchbowl Street,Honolulu,HI,annual-point-946,The Queen's Medical Center,1301 Punchbowl Street,Honolulu,21.3080396,-157.85363852,1
 annual-f7bb278e31ece049,Tripler Army Medical Center,1 Jarrett White Road,Honolulu,HI,SITE_2f699b4c1621cf47,Tripler Army Medical Center,1 Jarrett White Rd.,Honolulu,21.35964934,-157.890273,2
-annual-point-949,Wahiawa General Hospital,128 Lehua Street,Wahiawa,HI,annual-point-949,Wahiawa General Hospital,128 Lehua Street,Wahiawa,21.49890111,-158.02591373,1
-annual-4abcfa0b38572deb,Audubon County Memorial Hospital and Clinics,515 Pacific Avenue,Audubon,IA,annual-4abcfa0b38572deb,Audubon County Memorial Hospital and Clinics,515 Pacific Avenue,Audubon,41.757959,-94.923571,1
 annual-point-3787,Blessing Health Keokuk,1600 Morgan Street,Keokuk,IA,annual-point-3787,Blessing Health Keokuk,1600 Morgan Street,Keokuk,40.40694325,-91.3870536,1
 annual-point-3738,Boone County Hospital,1015 Union Street,Boone,IA,annual-point-3738,Boone County Hospital,1015 Union Street,Boone,42.05599358,-93.87696264,1
-annual-point-3745,CHI Health Mercy Corning,603 Rosary Drive,Corning,IA,annual-point-3745,CHI Health Mercy Corning,603 Rosary Drive,Corning,40.98901582,-94.74846298,1
 annual-point-3746,CHI Health Mercy Council Bluffs,800 Mercy Drive,Council Bluffs,IA,annual-point-3746,CHI Health Mercy Council Bluffs,800 Mercy Drive,Council Bluffs,41.26878673,-95.83879432,1
-annual-ca91088b587685e0,CHI Health Missouri Valley,631 North Eighth Street,Missouri Valley,IA,annual-ca91088b587685e0,CHI Health Missouri Valley,631 North Eighth Street,Missouri Valley,41.560102,-95.923061,1
 annual-point-3761,Fort Madison Community Hospital,5445 Avenue 'O',Fort Madison,IA,annual-point-3761,Fort Madison Community Hospital,5445 Avenue 'O',Fort Madison,40.62580677,-91.38431337,1
 annual-point-3771,Gundersen Palmer Lutheran Hospital and Clinics,112 Jefferson Street,West Union,IA,annual-point-3771,Gundersen Palmer Lutheran Hospital and Clinics,112 Jefferson Street,West Union,42.96828805,-91.81011488,1
 annual-19e769046314f972,Hansen Family Hospital,920 South Oak,Iowa Falls,IA,annual-19e769046314f972,Hansen Family Hospital,920 South Oak,Iowa Falls,42.502161,-93.25268,1
-annual-point-3776,Hawarden Regional Healthcare,1111 11th Street,Hawarden,IA,annual-point-3776,Hawarden Regional Healthcare,1111 11th Street,Hawarden,42.99857403,-96.47984859,1
 annual-point-3777,Hegg Health Center Avera,1202 21st Avenue,Rock Valley,IA,annual-point-3777,Hegg Health Center Avera,1202 21st Avenue,Rock Valley,43.20279387,-96.28396826,1
-annual-point-6431,Iowa City VA Health System,601 Highway 6 West,Iowa City,IA,annual-point-6431,Iowa City VA Health System,601 Highway 6 West,Iowa City,41.6637023,-91.54848851,1
-annual-point-3785,Jefferson County Health Center,2000 S Main,Fairfield,IA,annual-point-3785,Jefferson County Health Center,2000 S Main,Fairfield,40.98646243,-91.9655487,1
 annual-point-3792,Loring Hospital,211 Highland Avenue,Sac City,IA,annual-point-3792,Loring Hospital,211 Highland Avenue,Sac City,42.41899449,-94.97950672,1
 annual-point-3797,Mary Greeley Medical Center,1111 Duff Avenue,Ames,IA,annual-point-3797,Mary Greeley Medical Center,1111 Duff Avenue,Ames,42.03259133,-93.61150603,1
 annual-point-3802,Mercy Medical Center - Cedar Rapids,701 Tenth Street SE,Cedar Rapids,IA,annual-point-3802,Mercy Medical Center - Cedar Rapids,701 Tenth Street SE,Cedar Rapids,41.97825647,-91.65582856,2
-annual-aff3c20e0401a804,MercyOne Centerville Medical Center,1 St Joseph's Drive,Centerville,IA,annual-aff3c20e0401a804,MercyOne Centerville Medical Center,1 St Joseph's Drive,Centerville,40.706642,-92.912272,1
 annual-584aebb96858623e,MercyOne Clinton Medical Center,1410 North Fourth Street,Clinton,IA,annual-584aebb96858623e,MercyOne Clinton Medical Center,1410 North Fourth Street,Clinton,41.891044,-90.253005,1
 annual-point-3813,MercyOne North Iowa Medical Center,1000 Fourth Street SW,Mason City,IA,annual-point-3813,MercyOne North Iowa Medical Center,1000 Fourth Street SW,Mason City,43.15007558,-93.21671931,1
 annual-point-3814,MercyOne Oelwein Medical Center,201 Eighth Avenue SE,Oelwein,IA,annual-point-3814,MercyOne Oelwein Medical Center,201 Eighth Avenue SE,Oelwein,42.675448,-91.9022154,1
 annual-point-3818,Methodist Jennie Edmundson Hospital,933 East Pierce Street,Council Bluffs,IA,annual-point-3818,Methodist Jennie Edmundson Hospital,933 East Pierce Street,Council Bluffs,41.26858246,-95.83535747,1
-annual-point-3821,Monroe County Hospital and Clinics,6580 165th Street,Albia,IA,annual-point-3821,Monroe County Hospital and Clinics,6580 165th Street,Albia,41.04347645,-92.79658688,1
 annual-point-3822,Montgomery County Memorial Hospital,2301 Eastern Avenue,Red Oak,IA,annual-point-3822,Montgomery County Memorial Hospital,2301 Eastern Avenue,Red Oak,41.01431708,-95.21652246,1
 annual-point-3826,Ottumwa Regional Health Center,1001 Pennsylvania Avenue,Ottumwa,IA,annual-point-3826,Ottumwa Regional Health Center,1001 Pennsylvania Avenue,Ottumwa,41.03738952,-92.39929369,1
-annual-79b03a0206f2097c,Pocahontas Community Hospital,606 NW Seventh Street,Pocahontas,IA,annual-79b03a0206f2097c,Pocahontas Community Hospital,606 NW Seventh Street,Pocahontas,42.74102479,-94.67787501,1
 annual-point-3830,Regional Health Services of Howard County,235 Eighth Avenue West,Cresco,IA,annual-point-3830,Regional Health Services of Howard County,235 Eighth Avenue West,Cresco,43.38137658,-92.1179944,1
 annual-point-3766,"Southeast Iowa Regional Medical Center, West Burlington Campus",1221 South Gear Avenue,West Burlington,IA,annual-point-3766,"Southeast Iowa Regional Medical Center, West Burlington Campus",1221 South Gear Avenue,West Burlington,40.80934797,-91.17308016,1
 annual-point-3839,St. Anthony Regional Hospital,311 South Clark Street,Carroll,IA,annual-point-3839,St. Anthony Regional Hospital,311 South Clark Street,Carroll,42.05649587,-94.86707423,1
@@ -2468,7 +2428,6 @@ annual-538cdd7e16abfb88,West Valley Medical Center,1717 Arlington,Caldwell,ID,an
 annual-point-1017,Advocate South Suburban Hospital,17800 South Kedzie Avenue,Hazel Crest,IL,annual-point-1017,Advocate South Suburban Hospital,17800 South Kedzie Avenue,Hazel Crest,41.56630404,-87.69756973,2
 annual-f0115ed962842452,Advocate Trinity Hospital,2320 East 93rd Street,Chicago,IL,SITE_af4e82a8c3430572,Advocate Trinity Hospital,2320 E. 93rd St.,Chicago,41.726702572,-87.567475349,2
 annual-point-1028,Carle Eureka Hospital,101 South Major Street,Eureka,IL,annual-point-1028,Carle Eureka Hospital,101 South Major Street,Eureka,40.72138986,-89.27158643,1
-annual-point-8234,Carle Hoopeston Regional Health Center,701 East Orange Street,Hoopeston,IL,annual-point-8234,Carle Hoopeston Regional Health Center,701 East Orange Street,Hoopeston,40.4586584,-87.6598855,1
 annual-point-1035,Crawford Memorial Hospital,1000 North Allen Street,Robinson,IL,annual-point-1035,Crawford Memorial Hospital,1000 North Allen Street,Robinson,39.01454146,-87.75041677,1
 annual-ff15b2bba371e43f,Deaconess Illinois Medical Center,3333 West DeYoung,Marion,IL,annual-ff15b2bba371e43f,Deaconess Illinois Medical Center,3333 West DeYoung,Marion,37.718218,-88.910435,1
 annual-point-1037,Decatur Memorial Hospital,2300 North Edward Street,Decatur,IL,annual-point-1037,Decatur Memorial Hospital,2300 North Edward Street,Decatur,39.8672534,-88.96098295,1
@@ -2491,7 +2450,6 @@ annual-baf9a9747dc83077,Northwestern Medicine Valley West Hospital,1302 North Ma
 annual-point-1117,OSF Healthcare Little Company of Mary Medical Center,2800 West 95th Street,Evergreen Park,IL,SITE_33f0a3ea1f77a0a9,Little Company of Mary Hospital,2800 W. 95th St.,Evergreen Park,41.721465,-87.69302888,2
 annual-point-1146,OSF Saint Anthony Medical Center,5666 East State Street,Rockford,IL,annual-point-1146,OSF Saint Anthony Medical Center,5666 East State Street,Rockford,42.2695614,-89.007775,1
 annual-point-1167,OSF St. Joseph Medical Center,2200 East Washington Street,Bloomington,IL,annual-point-1167,OSF St. Joseph Medical Center,2200 East Washington Street,Bloomington,40.48267659,-88.9555622,1
-annual-point-1121,Pana Community Hospital,101 East Ninth Street,Pana,IL,annual-point-1121,Pana Community Hospital,101 East Ninth Street,Pana,39.37970124,-89.08440423,1
 annual-77d7bc4b01118bda,Prime Healthcare Resurrection,7435 West Talcott Avenue,Chicago,IL,annual-77d7bc4b01118bda,Prime Healthcare Resurrection,7435 West Talcott Avenue,Chicago,41.994856,-87.813002,1
 annual-point-1130,Prime Healthcare Saint Francis,355 Ridge Avenue,Evanston,IL,annual-point-1130,Prime Healthcare Saint Francis,355 Ridge Avenue,Evanston,42.02438934,-87.68456805,1
 annual-point-1133,Provident Hospital of Cook County,500 East 51st Street,Chicago,IL,annual-point-1133,Provident Hospital of Cook County,500 East 51st Street,Chicago,41.80267501,-87.61332387,1
@@ -2513,7 +2471,6 @@ annual-39924841215ae3d2,Ascension St. Vincent Randolph,473 Greenville Avenue,Win
 annual-a543a7c7d97f2eac,BALL MEMORIAL HOSPITAL,,Muncie,IN,SITE_9d275d48662b96b8,Ball Memorial Hospital,2401 University Ave.,Muncie,40.19677753,-85.41555594,4
 annual-point-2667,Columbus Regional Hospital,2400 East 17th Street,Columbus,IN,annual-point-2667,Columbus Regional Hospital,2400 East 17th Street,Columbus,39.21695292,-85.89546379,2
 annual-point-2676,Community Hospital South,1402 East County Line Road South,Indianapolis,IN,annual-point-2676,Community Hospital South,1402 East County Line Road South,Indianapolis,39.63680298,-86.13265134,2
-annual-9db4fb8ac8480b69,Deaconess Midtown Hospital,600 Mary Street,Evansville,IN,annual-9db4fb8ac8480b69,Deaconess Midtown Hospital,600 Mary Street,Evansville,37.98373954,-87.57110678,1
 annual-a59cff786c40f53e,Eskenazi Health,720 Eskenazi Avenue,Indianapolis,IN,SITE_2db75d19a27f0e29,Eskenazi Health,720 Eskenazi Ave,Indianapolis,39.77788276,-86.18398589,2
 annual-e7bb4cbda8469cc2,Good Samaritan Hospital,520 South Seventh Street,Vincennes,IN,annual-e7bb4cbda8469cc2,Good Samaritan Hospital,520 South Seventh Street,Vincennes,38.628561,-87.501485,1
 annual-point-2748,Hancock Regional Hospital,801 North State Street,Greenfield,IN,annual-point-2748,Hancock Regional Hospital,801 North State Street,Greenfield,39.79549333,-85.76808106,1
@@ -2522,7 +2479,6 @@ annual-fa1000a67d1a2aef,Indiana University Health Ball Memorial Hospital,2401 We
 annual-bad322e7bb868932,Indiana University Health Bloomington Hospital,2651 East Discovery Parkway,Bloomington,IN,SITE_66d5f397e9bc3507,IU Health Bloomington,2651 E Discovery Pkwy,Bloomington,39.229815,-86.467254,3
 annual-point-7921,Indiana University Health Morgan Hospital,2209 John R Wooden Drive,Martinsville,IN,annual-point-7921,Indiana University Health Morgan Hospital,2209 John R Wooden Drive,Martinsville,39.42589574,-86.404839,1
 annual-3ddd3b51556f7657,Indiana University Health North Hospital,11700 North Meridian Street,Carmel,IN,SITE_20330f7e5fe9f83c,IU Health North,11700 N. Meridian St.,Carmel,39.95934448,-86.15965567,3
-annual-point-7140,Indiana University Health University Hospital,550 University Boulevard,Indianapolis,IN,annual-point-7140,Indiana University Health University Hospital,550 University Boulevard,Indianapolis,39.77528333,-86.17656162,1
 annual-point-2794,Indiana University Health West Hospital,1111 North Ronald Reagan Parkway,Avon,IN,annual-point-2794,Indiana University Health West Hospital,1111 North Ronald Reagan Parkway,Avon,39.78050439,-86.34044663,1
 annual-point-7220,Lutheran Downtown Hospital,700 Broadway,Fort Wayne,IN,annual-point-7220,Lutheran Downtown Hospital,700 Broadway,Fort Wayne,41.07800073,-85.1492772,1
 annual-c0c2b84919a83083,Major Hospital,150 West Washington Street,Shelbyville,IN,annual-c0c2b84919a83083,Major Hospital,150 West Washington Street,Shelbyville,39.527352,-85.774306,1
@@ -2533,28 +2489,18 @@ annual-point-7010,Parkview Hospital,2200 Randallia Drive,Fort Wayne,IN,annual-po
 annual-point-2851,Parkview Huntington Hospital,2001 Stults Road,Huntington,IN,annual-point-2851,Parkview Huntington Hospital,2001 Stults Road,Huntington,40.90587774,-85.48874698,1
 annual-point-2854,Parkview Regional Medical Center,11109 Parkview Plaza Drive,Fort Wayne,IN,annual-point-2854,Parkview Regional Medical Center,11109 Parkview Plaza Drive,Fort Wayne,41.18845198,-85.10179344,2
 annual-point-2882,Pulaski Memorial Hospital,616 East 13th Street,Winamac,IN,annual-point-2882,Pulaski Memorial Hospital,616 East 13th Street,Winamac,41.05626757,-86.59599849,1
-annual-point-2887,Rehabilitation Hospital of Indiana,4141 Shore Drive,Indianapolis,IN,annual-point-2887,Rehabilitation Hospital of Indiana,4141 Shore Drive,Indianapolis,39.830058,-86.277726,1
 annual-point-2892,Riverview Health,395 Westfield Road,Noblesville,IN,annual-point-2892,Riverview Health,395 Westfield Road,Noblesville,40.04581762,-86.02352185,1
 annual-point-3722,Terre Haute Regional Hospital,3901 South Seventh Street,Terre Haute,IN,annual-point-3722,Terre Haute Regional Hospital,3901 South Seventh Street,Terre Haute,39.41939616,-87.40904674,2
 annual-point-3725,Union Hospital,1606 North Seventh Street,Terre Haute,IN,annual-point-3725,Union Hospital,1606 North Seventh Street,Terre Haute,39.48586458,-87.40697561,2
 annual-point-2932,AdventHealth South Overland Park,7820 West 165th Street,Overland Park,KS,annual-point-2932,AdventHealth South Overland Park,7820 West 165th Street,Overland Park,38.8328311,-94.6805899,1
 annual-a7ce4eeaaede0300,Ascension Via Christi St. Francis,211 N College Ave,Mulvane,KS,annual-a7ce4eeaaede0300,Ascension Via Christi St. Francis,211 N College Ave,Mulvane,37.465881,-97.226615,1
-annual-ba893d41784402bb,Caldwell Regional Medical Center,761 West 175th Street South,Caldwell,KS,annual-ba893d41784402bb,Caldwell Regional Medical Center,761 West 175th Street South,Caldwell,37.029770869,-97.594519277,1
-annual-point-2943,Doctor's Hospital,4901 College Boulevard,Leawood,KS,annual-point-2943,Doctor's Hospital,4901 College Boulevard,Leawood,38.92712245,-94.64366278,1
-annual-a9ea05f3d810c196,F. W. Huston Medical Center,408 Delaware Street,Winchester,KS,annual-a9ea05f3d810c196,F. W. Huston Medical Center,408 Delaware Street,Winchester,39.328599,-95.246083,1
 annual-point-3878,Girard Medical Center,302 North Hospital Drive,Girard,KS,annual-point-3878,Girard Medical Center,302 North Hospital Drive,Girard,37.51460366,-94.85772981,1
-annual-358343b3f1ac8970,Greeley County Health Services,506 Third Street,Tribune,KS,annual-358343b3f1ac8970,Greeley County Health Services,506 Third Street,Tribune,38.47033595,-101.74939495,1
-annual-point-3887,Herington Municipal Hospital,100 East Helen Street,Herington,KS,annual-point-3887,Herington Municipal Hospital,100 East Helen Street,Herington,38.68010201,-96.94226508,1
-annual-7beffe9bbea0a44f,Kansas Neurological Institute,3107 West 21st Street,Topeka,KS,annual-7beffe9bbea0a44f,Kansas Neurological Institute,3107 West 21st Street,Topeka,39.039022,-95.726188,1
-annual-7496d3eae63fd637,Kiowa District Healthcare,1002 South Fourth Street,Kiowa,KS,annual-7496d3eae63fd637,Kiowa District Healthcare,1002 South Fourth Street,Kiowa,37.079078,-98.525994,1
 annual-point-2961,Menorah Medical Center,5721 West 119th Street,Overland Park,KS,annual-point-2961,Menorah Medical Center,5721 West 119th Street,Overland Park,38.91055622,-94.65199657,2
 annual-point-7376,Mercy Hospital Fort Scott,401 Woodland Hills Boulevard,Fort Scott,KS,annual-point-7376,Mercy Hospital Fort Scott,401 Woodland Hills Boulevard,Fort Scott,37.80619303,-94.71096739,1
-annual-f40ed5a4473abc55,Mercy Hospital Inc.,218 East Pack Street,Moundridge,KS,annual-f40ed5a4473abc55,Mercy Hospital Inc.,218 East Pack Street,Moundridge,38.20528114,-97.51689311,1
 annual-point-7605,Mercy Hospital Independence,800 West Myrtle Street,Independence,KS,annual-point-7605,Mercy Hospital Independence,800 West Myrtle Street,Independence,37.22477863,-95.71672646,1
 annual-point-2935,Mercy Hospital Pittsburg,1 Mt. Carmel Way,Pittsburg,KS,annual-point-2935,Mercy Hospital Pittsburg,1 Mt. Carmel Way,Pittsburg,37.38015855,-94.6846295,1
 annual-653e82fede3dd0f6,Newman Regional Health,1201 West 12th Avenue,Emporia,KS,annual-653e82fede3dd0f6,Newman Regional Health,1201 West 12th Avenue,Emporia,38.414167,-96.218421,1
 annual-d11478def765ae1f,Rice Community Hospital,619 South Clark Street,Lyons,KS,annual-d11478def765ae1f,Rice Community Hospital,619 South Clark Street,Lyons,38.372211,-98.195208,1
-annual-3508f0b7f32790a4,Scott County Hospital,201 East Albert Avenue,Scott City,KS,annual-3508f0b7f32790a4,Scott County Hospital,201 East Albert Avenue,Scott City,38.511564,-100.888694,1
 annual-point-2985,Southwest Medical Center,315 West 15th Street,Liberal,KS,annual-point-2985,Southwest Medical Center,315 West 15th Street,Liberal,37.05668308,-100.92678829,1
 annual-98375b2ad045592d,St. Catherine Hospital - Garden City,401 East Spruce Street,Garden City,KS,SITE_4dc511b2573c2808,St. Catherine Hospital,401 E Spruce St.,Garden City,37.96986655,-100.86838783,2
 annual-e2995b374fb1f6ac,Stafford County Hospital,502 South Buckeye Street,Stafford,KS,annual-e2995b374fb1f6ac,Stafford County Hospital,502 South Buckeye Street,Stafford,37.991416,-98.574156,1
@@ -2574,27 +2520,21 @@ annual-20c934e63caa465a,Frankfort Regional Medical Center,299 King's Daughters D
 annual-point-3025,Hazard ARH Regional Medical Center,100 Medical Center Drive,Hazard,KY,annual-point-3025,Hazard ARH Regional Medical Center,100 Medical Center Drive,Hazard,37.27829795,-83.22788224,1
 annual-6c04b5d9c86773c5,Lake Cumberland Regional Hospital,305 Langdon Street,Somerset,KY,annual-6c04b5d9c86773c5,Lake Cumberland Regional Hospital,305 Langdon Street,Somerset,37.08600628,-84.62017705,1
 annual-1430fa51f0ad3c75,McDowell ARH Hospital,Route 122,McDowell,KY,annual-1430fa51f0ad3c75,McDowell ARH Hospital,Route 122,McDowell,37.442057,-82.717448,1
-annual-fd13bf21e32fea04,Medical Center at Franklin,1100 Brookhaven Road,Franklin,KY,annual-fd13bf21e32fea04,Medical Center at Franklin,1100 Brookhaven Road,Franklin,36.70001758,-86.57682839,1
 annual-point-3086,Mercy Health - Lourdes Hospital,1530 Lone Oak Road,Paducah,KY,annual-point-3086,Mercy Health - Lourdes Hospital,1530 Lone Oak Road,Paducah,37.05063902,-88.64736896,1
-annual-point-3036,Monroe County Medical Center,529 Capp Harlan Road,Tompkinsville,KY,annual-point-3036,Monroe County Medical Center,529 Capp Harlan Road,Tompkinsville,36.6988825,-85.67646626,1
 annual-point-3090,Norton Hospital,200 East Chestnut Street,Louisville,KY,annual-point-3090,Norton Hospital,200 East Chestnut Street,Louisville,38.24772315,-85.7504603,1
 annual-9d80609c11c0a582,Owensboro Health Regional Hospital,1201 Pleasant Valley Road,Owensboro,KY,SITE_1e6c43b4db28a1c3,Owensboro Health Regional Hospital,1201 Pleasant Valley Rd,Owensboro,37.7794845,-87.06429165,2
 annual-point-3093,Owensboro Health Twin Lakes Regional Medical Center,910 Wallace Avenue,Leitchfield,KY,annual-point-3093,Owensboro Health Twin Lakes Regional Medical Center,910 Wallace Avenue,Leitchfield,37.4725153,-86.28859309,1
 annual-point-3050,St. Elizabeth Florence,4900 Houston Road,Florence,KY,annual-point-3050,St. Elizabeth Florence,4900 Houston Road,Florence,39.01659182,-84.63076721,1
 annual-point-3102,T.J. Samson Community Hospital,1301 North Race Street,Glasgow,KY,annual-point-3102,T.J. Samson Community Hospital,1301 North Race Street,Glasgow,37.01139239,-85.90451397,1
-annual-point-3059,The Medical Center at Scottsville,456 Burnley Road,Scottsville,KY,annual-point-3059,The Medical Center at Scottsville,456 Burnley Road,Scottsville,36.76147503,-86.21496916,1
 annual-point-3106,TriStar Greenview Regional Hospital,1801 Ashley Circle,Bowling Green,KY,annual-point-3106,TriStar Greenview Regional Hospital,1801 Ashley Circle,Bowling Green,36.96503762,-86.43597977,1
 annual-1d2746951cb1d334,University of Kentucky Albert B. Chandler Hospital,800 Rose Street,Lexington,KY,SITE_2ec0a94176801fc4,University of Kentucky Children’s Hospital,"800 Rose Street,Lexington",KY 40536,38.03096461,-84.50744299,4
 annual-03d4f31c95e02759,Baton Rouge General Medical Center,8585 Picardy Avenue,Baton Rouge,LA,SITE_d2220c9f85ea4d7c,Baton Rouge General,8585 Picardy Avenue,Baton Rouge,30.39372688,-91.09483178,2
-annual-point-3132,Beacon Behavioral Hospital,2471 Louisiana Avenue,Lutcher,LA,annual-point-3132,Beacon Behavioral Hospital,2471 Louisiana Avenue,Lutcher,30.04665434,-90.70017298,1
 annual-point-3133,Beauregard Health System,600 South Pine Street,De Ridder,LA,annual-point-3133,Beauregard Health System,600 South Pine Street,De Ridder,30.84156468,-93.28842796,1
 annual-295106521d6ee75e,CHRISTUS Health Shreveport-Bossier,1453 East Bert Kouns Industrial Loop,Shreveport,LA,SITE_98c73336435f69a5,Christus Highland Medical Center,1453 E Bert Kouns Industrial Loop,Shreveport,32.42522028,-93.71779167,2
 annual-77c4ae89160078f2,Earl K. Long Medical Center,5825 Airline Highway,Baton Rouge,LA,annual-77c4ae89160078f2,Earl K. Long Medical Center,5825 Airline Highway,Baton Rouge,30.488923,-91.158261,1
-annual-0adbf0bc7e601615,Heart Hospital of Lafayette,1105 Kaliste Saloom Road,Lafayette,LA,annual-0adbf0bc7e601615,Heart Hospital of Lafayette,1105 Kaliste Saloom Road,Lafayette,30.17381073,-92.02605642,1
 annual-2588e2d8a5c5f003,Iberia Medical Center,2315 East Main Street,New Iberia,LA,annual-2588e2d8a5c5f003,Iberia Medical Center,2315 East Main Street,New Iberia,29.9899452,-91.78566038,1
 annual-point-3196,Lane Regional Medical Center,6300 Main Street,Zachary,LA,annual-point-3196,Lane Regional Medical Center,6300 Main Street,Zachary,30.64883064,-91.13757902,1
 annual-point-3199,Leonard J. Chabert Medical Center,1978 Industrial Boulevard,Houma,LA,annual-point-3199,Leonard J. Chabert Medical Center,1978 Industrial Boulevard,Houma,29.56985347,-90.68848926,1
-annual-point-3211,Louisiana Extended Care Hospital of Natchitoches,501 Keyser Avenue,Natchitoches,LA,annual-point-3211,Louisiana Extended Care Hospital of Natchitoches,501 Keyser Avenue,Natchitoches,31.75257047,-93.07821982,1
 annual-f8a2f9d6735f2b55,Minden Medical Center,1 Medical Plaza Place,Minden,LA,annual-f8a2f9d6735f2b55,Minden Medical Center,1 Medical Plaza Place,Minden,32.676883,-93.293312,1
 annual-1595efc96aa9fef4,North Oaks Medical Center,"15790 Paul Vega, MD, Drive",Hammond,LA,SITE_3ad0b168b5338c5e,North Oaks Medical Center,15790 N Oaks Dr,Hammond,30.485555,-90.487688,3
 annual-point-3217,Northern Louisiana Medical Center,401 East Vaughn Avenue,Ruston,LA,annual-point-3217,Northern Louisiana Medical Center,401 East Vaughn Avenue,Ruston,32.5172927,-92.63374822,1
@@ -2604,21 +2544,15 @@ annual-e64ea168bcf2eb57,Ochsner Lafayette General Medical Center,1214 Coolidge B
 annual-65c7899e61b29377,Ochsner Medical Center,1514 Jefferson Highway,New Orleans,LA,SITE_26388425a7e696cd,Ochsner Hospital for Children,1514 Jefferson Hwy,Jefferson,29.962583504872,-90.144496426121,3
 annual-point-3239,Ochsner Medical Center - Kenner,180 West Esplanade Avenue,Kenner,LA,annual-point-3239,Ochsner Medical Center - Kenner,180 West Esplanade Avenue,Kenner,30.02452407,-90.2708084,2
 annual-point-3241,Ochsner St. Anne General Hospital,4608 Highway 1,Raceland,LA,annual-point-3241,Ochsner St. Anne General Hospital,4608 Highway 1,Raceland,29.70267142,-90.5652539,1
-annual-point-3242,Ochsner St. Martin Hospital,210 Champagne Boulevard,Breaux Bridge,LA,annual-point-3242,Ochsner St. Martin Hospital,210 Champagne Boulevard,Breaux Bridge,30.28279209,-91.88985828,1
 annual-point-3244,Ochsner University Hospital & Clinics,2390 West Congress Street,Lafayette,LA,annual-point-3244,Ochsner University Hospital & Clinics,2390 West Congress Street,Lafayette,30.21716081,-92.04625372,1
 annual-point-3246,Opelousas General Health System,539 East Prudhomme Street,Opelousas,LA,annual-point-3246,Opelousas General Health System,539 East Prudhomme Street,Opelousas,30.47160362,-92.07948718,1
 annual-51fb7c5e6c6961bd,Our Lady of Lourdes Regional Medical Center,4801 Ambassador Caffery Parkway,Lafayette,LA,SITE_e762933e7a22a035,Our Lady of Lourdes,4801 Ambassador Caffery Pkwy,Lafayette,30.15089058,-92.03636654,2
 annual-point-3249,Our Lady of the Lake Regional Medical Center,5000 Hennessy Boulevard,Baton Rouge,LA,annual-point-3249,Our Lady of the Lake Regional Medical Center,5000 Hennessy Boulevard,Baton Rouge,30.40372006,-91.10634383,1
 annual-7508d81a2af2890b,Rapides Regional Medical Center,211 Fourth Street,Alexandria,LA,annual-7508d81a2af2890b,Rapides Regional Medical Center,211 Fourth Street,Alexandria,31.31508121,-92.4496687,2
-annual-fb9f743691808455,Regional Medical Center of Acadiana,2810 Ambassador Caffery Parkway,Lafayette,LA,annual-fb9f743691808455,Regional Medical Center of Acadiana,2810 Ambassador Caffery Parkway,Lafayette,30.19774782,-92.07712539,1
 annual-point-3270,River Parishes Hospital,500 Rue De Sante,La Place,LA,annual-point-3270,River Parishes Hospital,500 Rue De Sante,La Place,30.07172675,-90.51436328,1
 annual-point-3238,Slidell Memorial Hospital East,100 Medical Center Drive,Slidell,LA,annual-point-3238,Slidell Memorial Hospital East,100 Medical Center Drive,Slidell,30.28718569,-89.74265678,1
-annual-point-3292,St. Bernard Parish Hospital,8000 West Judge Perez Drive,Chalmette,LA,annual-point-3292,St. Bernard Parish Hospital,8000 West Judge Perez Drive,Chalmette,29.95471258,-89.98922197,1
 annual-point-3304,Terrebonne General Health System,8166 Main Street,Houma,LA,annual-point-3304,Terrebonne General Health System,8166 Main Street,Houma,29.59696051,-90.71392331,2
-annual-5d78a2549d17b286,Tulane Medical Center,1415 Tulane Avenue,New Orleans,LA,annual-5d78a2549d17b286,Tulane Medical Center,1415 Tulane Avenue,New Orleans,29.95480011,-90.07690391,1
-annual-1b4b7cb982c39576,University Medical Center,2000 Canal Street,New Orleans,LA,annual-1b4b7cb982c39576,University Medical Center,2000 Canal Street,New Orleans,29.96018576,-90.08194894,1
 annual-point-2018,West Calcasieu Cameron Hospital,701 Cypress Street,Sulphur,LA,annual-point-2018,West Calcasieu Cameron Hospital,701 Cypress Street,Sulphur,30.23025355,-93.3686749,1
-annual-point-2406,Willis Knighton North,2600 Greenwood Road,Shreveport,LA,annual-point-2406,Willis Knighton North,2600 Greenwood Road,Shreveport,32.48441774,-93.7799172,1
 SITE_ffb721104a0dd724,Women's & Children's Hospital (Our Lady of Lourdes),4600 Ambassador Caffery Pkwy,Lafayette,LA,SITE_ffb721104a0dd724,Women's & Children's Hospital (Our Lady of Lourdes),4600 Ambassador Caffery Pkwy,Lafayette,30.15267806,-92.04621968,1
 annual-a510b3e85b6aa971,Emerson Hospital,133 Old Road to Nine Acre Corner,Concord,MA,SITE_d59783be3628907f,Emerson Hospital,133 Old Rd to 9 Acre Corner,Concord,42.452547612269,-71.377201920743,2
 annual-9def219090b7d1ed,Mount Auburn Hospital,330 Mount Auburn Street,Cambridge,MA,annual-9def219090b7d1ed,Mount Auburn Hospital,330 Mount Auburn Street,Cambridge,42.3741,-71.1343,2
@@ -2640,17 +2574,12 @@ annual-point-2420,Houlton Regional Hospital,20 Hartford Street,Houlton,ME,annual
 annual-1e440e6bbe069ec1,MaineGeneral Medical Center,35 Medical Center Parkway,Augusta,ME,SITE_1cdde027b0a27f04,MaineGeneral Medical Center – Alfond Center for Health,35 Medical Center Parkway,Augusta,44.362584,-69.78044589,2
 annual-beabbf22ee29ae8e,Mount Desert Island Hospital,10 Wayman Lane,Bar Harbor,ME,annual-beabbf22ee29ae8e,Mount Desert Island Hospital,10 Wayman Lane,Bar Harbor,44.38483717,-68.20205281,1
 annual-8746ffea4d87761d,Northern Light Mercy Hospital,175 Fore River Parkway,Portland,ME,SITE_dc8c68412611d27d,Northern Light Mercy Hospital,"175 Fore River Pkwy,",Portland,43.648272066374,-70.283240313274,2
-annual-a62eb22d2df2c11e,Corewell Health Reed City Hospital,300 North Patterson Road,Reed City,MI,annual-a62eb22d2df2c11e,Corewell Health Reed City Hospital,300 North Patterson Road,Reed City,43.894733,-85.552563,1
 annual-4138930ff89ba077,Corewell Health William Beaumont University Hospital,3601 West 13 Mile Road,Royal Oak,MI,SITE_3f0845c11c5c8a95,Beaumont Children's Hospital,3601 W 13 Mile Rd,Royal Oaks,42.517699955361,-83.191113756338,3
-annual-1fe5c51882a12ca3,DMC Detroit Receiving Hospital & University Health Center,4201 Saint Antoine Street,Detroit,MI,annual-1fe5c51882a12ca3,DMC Detroit Receiving Hospital & University Health Center,4201 Saint Antoine Street,Detroit,42.34702,-83.060185,1
 annual-1cad716d4f19153a,DMC Sinai-Grace Hospital,6071 West Outer Drive,Detroit,MI,SITE_b24b1260cc42f6b3,Sinai-Grace Hospital,6071 West Outer Drive,Detroit,42.420012738864,-83.181970403684,3
-annual-point-3908,Helen Newberry Joy Hospital & Healthcare Center,502 West Harrie Street,Newberry,MI,annual-point-3908,Helen Newberry Joy Hospital & Healthcare Center,502 West Harrie Street,Newberry,46.35318009,-85.51565374,1
 annual-point-2870,Henry Ford Genesys Hospital,1 Genesys Parkway,Grand Blanc,MI,annual-point-2870,Henry Ford Genesys Hospital,1 Genesys Parkway,Grand Blanc,42.8924548,-83.64226092,2
 annual-93b825ae8e0fe2f0,Henry Ford Providence Southfield Hospital,16001 West 9 Mile Road,Southfield,MI,SITE_c4af19447bc1a90b,Ascension Providence Hospital,16001 W Nine Mile Rd,Southfield,42.459158536814,-83.20498625066,2
-annual-point-3910,"Mackinac Straits Health System, Inc.",1140 North State Street,Saint Ignace,MI,annual-point-3910,"Mackinac Straits Health System, Inc.",1140 North State Street,Saint Ignace,45.89063146,-84.72945092,1
 annual-303671ee4b80c0f4,McLaren Bay Region,1900 Columbus Avenue,Bay City,MI,annual-303671ee4b80c0f4,McLaren Bay Region,1900 Columbus Avenue,Bay City,43.55706,-83.84968,1
 annual-9a4ade64c29913b4,McLaren Port Huron,1221 Pine Grove Avenue,Port Huron,MI,annual-9a4ade64c29913b4,McLaren Port Huron,1221 Pine Grove Avenue,Port Huron,42.980388,-82.461015,1
-annual-point-2927,Munson Healthcare Paul Oliver Memorial Hospital,224 Park Avenue,Frankfort,MI,annual-point-2927,Munson Healthcare Paul Oliver Memorial Hospital,224 Park Avenue,Frankfort,44.63678167,-86.24300107,1
 annual-57243db12c654f78,MyMichigan Medical Center Alpena,1501 West Chisholm Street,Alpena,MI,annual-57243db12c654f78,MyMichigan Medical Center Alpena,1501 West Chisholm Street,Alpena,45.094306,-83.476214,1
 annual-876f7674aabaafa8,MyMichigan Medical Center Midland,4000 WELLNESS DRIVE,MIDLAND,MI,annual-876f7674aabaafa8,MyMichigan Medical Center Midland,4000 WELLNESS DRIVE,MIDLAND,43.635120034,-84.260400447,1
 annual-point-2736,Pontiac General Hospital,461 West Huron Street,Pontiac,MI,annual-point-2736,Pontiac General Hospital,461 West Huron Street,Pontiac,42.63458412,-83.30952299,1
@@ -2660,14 +2589,12 @@ annual-0205e8162f840c75,Trinity Health Grand Rapids Hospital,200 Jefferson Avenu
 annual-point-3961,UP Health System - Bell,901 Lakeshore Drive,Ishpeming,MI,annual-point-3961,UP Health System - Bell,901 Lakeshore Drive,Ishpeming,46.5049286,-87.68481148,1
 annual-d9e6c542d39caa22,UP Health System - Marquette,850 West Baraga Avenue,Marquette,MI,SITE_30fbad8f4c7765bb,Marquette General Hospital,850 W Baraga Ave,Marquette,46.54369152,-87.40853064,2
 annual-d17b07313994c26f,University of Michigan Medical Center,1500 East Medical Center Drive,Ann Arbor,MI,annual-d17b07313994c26f,University of Michigan Medical Center,1500 East Medical Center Drive,Ann Arbor,42.289187,-83.70878,1
-annual-point-6453,Veterans Affairs Ann Arbor Healthcare System,2215 Fuller Road,Ann Arbor,MI,annual-point-6453,Veterans Affairs Ann Arbor Healthcare System,2215 Fuller Road,Ann Arbor,42.28669332,-83.71464059,1
 annual-point-2049,Abbott Northwestern Hospital,800 East 28th Street,Minneapolis,MN,annual-point-2049,Abbott Northwestern Hospital,800 East 28th Street,Minneapolis,44.95411431,-93.26135701,1
 annual-41bdc67eb4cd0732,Aspirus St. Luke's Hospital,915 East First Street,Duluth,MN,annual-41bdc67eb4cd0732,Aspirus St. Luke's Hospital,915 East First Street,Duluth,46.800824,-92.095786,1
 annual-point-7996,CHI Albany Area Health,300 Third Avenue,Albany,MN,annual-point-7996,CHI Albany Area Health,300 Third Avenue,Albany,45.63876207,-94.56688489,1
 annual-point-2066,CHILDREN'S HOSPITALS & CLINICS OF MN,2525 CHICAGO AVENUE SOUTH,MINNEAPOLIS,MN,annual-point-2066,CHILDREN'S HOSPITALS & CLINICS OF MN,2525 CHICAGO AVENUE SOUTH,MINNEAPOLIS,44.95665248,-93.2619933,1
 annual-point-2058,CentraCare - Rice Memorial Hospital,301 Becker Avenue SW,Willmar,MN,annual-point-2058,CentraCare - Rice Memorial Hospital,301 Becker Avenue SW,Willmar,45.12013819,-95.04609182,1
 annual-f680c5e66e1ae8a0,CentraCare - St. Cloud Hospital,1406 Sixth Avenue North,Saint Cloud,MN,SITE_35b96ba2496924dd,St. Cloud Hospital,"1406 6th Ave N,",St. Cloud,45.57466059,-94.16909113,2
-annual-69ab044e5ca1e4e0,Cook Hospital & Care Center,10 Fifth Street SE,Cook,MN,annual-69ab044e5ca1e4e0,Cook Hospital & Care Center,10 Fifth Street SE,Cook,47.839195,-92.916067,1
 annual-point-2081,Essentia Health St. Mary's - Detroit Lakes,1027 Washington Avenue,Detroit Lakes,MN,annual-point-2081,Essentia Health St. Mary's - Detroit Lakes,1027 Washington Avenue,Detroit Lakes,46.81484228,-95.84367917,1
 annual-a0440d880e32b0c8,Essentia Health St. Mary's Medical Center,402 East Second Street,Duluth,MN,SITE_97a2a4c1a1537e91,Essentia Health – St. Mary’s Hospital,400 E 3rd St,Duluth,46.792775866557,-92.096382760447,4
 annual-point-2171,Fairview Range,750 East 34th Street,Hibbing,MN,annual-point-2171,Fairview Range,750 East 34th Street,Hibbing,47.40883706,-92.92989836,1
@@ -2715,7 +2642,6 @@ annual-point-3347,St. Joseph Medical Center,1000 Carondelet Drive,Kansas City,MO
 annual-cfcedec37ecd6bb2,St. Mary's Medical Center,201 Northwest R D Mize Road,Blue Springs,MO,annual-cfcedec37ecd6bb2,St. Mary's Medical Center,201 Northwest R D Mize Road,Blue Springs,39.00676,-94.255136,1
 annual-6b977c2154f83b23,University Hospital,1 Hospital Drive,Columbia,MO,annual-6b977c2154f83b23,University Hospital,1 Hospital Drive,Columbia,38.93838366,-92.32817811,1
 annual-point-3366,Women's and Children's Hospital,404 Keene Street,Columbia,MO,annual-point-3366,Women's and Children's Hospital,404 Keene Street,Columbia,38.95747363,-92.28821141,2
-annual-c0017af8f5d56f3f,Commonwealth Health Center,"1 LOWER NAVY HILL ROAD, PO BOX 409CK",GARAPAN,MP,annual-c0017af8f5d56f3f,Commonwealth Health Center,"1 LOWER NAVY HILL ROAD, PO BOX 409CK",GARAPAN,15.21163444,145.72447239,1
 annual-point-2249,Baptist Memorial Hospital - Oktibbeha County,400 Hospital Road,Starkville,MS,annual-point-2249,Baptist Memorial Hospital - Oktibbeha County,400 Hospital Road,Starkville,33.47617386,-88.82060544,1
 annual-point-2186,Baptist Memorial Hospital-Desoto,7601 Southcrest Parkway,Southaven,MS,annual-point-2186,Baptist Memorial Hospital-Desoto,7601 Southcrest Parkway,Southaven,34.96986475,-89.99816568,1
 annual-6766ba776b682fd4,Baptist Memorial Hospital-Golden Triangle,2520 Fifth Street North,Columbus,MS,annual-6766ba776b682fd4,Baptist Memorial Hospital-Golden Triangle,2520 Fifth Street North,Columbus,33.587945,-88.441102,1
@@ -2742,16 +2668,13 @@ annual-b5e7292470d87a11,Intermountain Health St. James Hospital,400 South Clark 
 annual-4f897610089252ed,Poplar Community Hospital,211 H Street,Poplar,MT,annual-4f897610089252ed,Poplar Community Hospital,211 H Street,Poplar,48.244168,-105.169231,1
 annual-04b708690692bc58,Providence St. Patrick Hospital,500 West Broadway,Missoula,MT,annual-04b708690692bc58,Providence St. Patrick Hospital,500 West Broadway,Missoula,46.87591,-113.99991,1
 annual-e1583cd5b46c897a,St. Peter's Health,2475 East Broadway Street,Helena,MT,annual-e1583cd5b46c897a,St. Peter's Health,2475 East Broadway Street,Helena,46.58267004,-111.99743838,1
-annual-d490931fb7e1b103,Wheatland Memorial Healthcare,530 Third Street North West,Harlowton,MT,annual-d490931fb7e1b103,Wheatland Memorial Healthcare,530 Third Street North West,Harlowton,46.480275,-109.933967,1
 annual-3ea913326cc5a292,Angel Medical Center,124 One Center Court,Franklin,NC,annual-3ea913326cc5a292,Angel Medical Center,124 One Center Court,Franklin,35.18768,-83.412099,1
-annual-d4be9a65e0eb8a27,Atrium Health Anson,2301 US Highway 74 W,Wadesboro,NC,annual-d4be9a65e0eb8a27,Atrium Health Anson,2301 US Highway 74 W,Wadesboro,34.97772188,-80.11008562,1
 annual-b0506d1c9314ada5,Atrium Health Lincoln,433 McAlister Road,Lincolnton,NC,annual-b0506d1c9314ada5,Atrium Health Lincoln,433 McAlister Road,Lincolnton,35.48991814,-81.20359858,1
 annual-a6c9a8f2a606e2c5,Atrium Health Wake Forest Baptist High Point Medical Center,601 North Elm Street,High Point,NC,annual-a6c9a8f2a606e2c5,Atrium Health Wake Forest Baptist High Point Medical Center,601 North Elm Street,High Point,35.9628238,-80.01339432,1
 annual-818002e6ebd46f40,Betsy Johnson Regional Hospital,800 Tilghman Drive,Dunn,NC,annual-818002e6ebd46f40,Betsy Johnson Regional Hospital,800 Tilghman Drive,Dunn,35.30703274,-78.63466618,1
 annual-c5aef740a1d4f5b8,CAROLINAS MEDICAL CENTER - PINEVILLE HOSPITAL,,Charlotte,NC,SITE_18b9d5eb4ecfdff9,Atrium Health Pineville,10628 Park Rd,Charlotte,35.09082721,-80.87122558,2
 annual-point-4739,CMC-BLUE RIDGE,2201 S STERLING ST,MORGANTON,NC,SITE_4ac7fc04d10d21d3,Carolinas Blue Ridge,2201 South Sterling St,Morganton,35.72639117,-81.65449228,3
 annual-efcd20f0a35aa89c,CaroMont Regional Medical Center,2525 Court Drive,Gastonia,NC,SITE_9795f5a6a57ac952,CaroMont Regional Medical Center (previously Gaston Memorial Hospital),2525 Court Dr.,Gastonia,35.2726615,-81.13926383,3
-annual-point-7111,Carolinas Medical Center-Mercy,2001 Vail Avenue,Charlotte,NC,annual-point-7111,Carolinas Medical Center-Mercy,2001 Vail Avenue,Charlotte,35.21015517,-80.82102909,1
 annual-point-4704,Central Carolina Hospital,1135 Carthage Street,Sanford,NC,annual-point-4704,Central Carolina Hospital,1135 Carthage Street,Sanford,35.46907449,-79.18720488,1
 annual-5727bc669e7558c1,Cone Health Moses Cone Hospital,1200 North Elm Street,Greensboro,NC,annual-5727bc669e7558c1,Cone Health Moses Cone Hospital,1200 North Elm Street,Greensboro,36.069144,-79.765156,1
 annual-06b898971c14fb0f,Cone Health Women’s Hospital,801 Green Valley Rd,Greensboro,NC,SITE_8d34f9ccf31989e6,Conehealth Women's Hospital,1121 N Church St Entrance C,Greensboro,36.069144,-79.765156,4
@@ -2782,15 +2705,9 @@ annual-31b78ba198c7fad0,WOMEN'S HOSPITAL OF GREENSBORO/Cone Health Women’s Hos
 annual-10e1d6aa9cb8ad1f,WakeMed North Hospital,10000 FALLS OF NEUSE ROAD,RALEIGH,NC,SITE_c8ad4f16fe62f58f,WakeMed North Family Health and Women's Hospital,10000 Falls of Neuse Rd,Raleigh,35.90908232,-78.59783739,2
 annual-4b04db381246cab7,Watauga Medical Center,336 Deerfield Road,Boone,NC,annual-4b04db381246cab7,Watauga Medical Center,336 Deerfield Road,Boone,36.19846886,-81.65152936,1
 annual-point-4719,Wilson Medical Center,"1705 Tarboro Street, SW",Wilson,NC,annual-point-4719,Wilson Medical Center,"1705 Tarboro Street, SW",Wilson,35.71855867,-77.94381309,1
-annual-6bd1867a8f76e639,CHI St Alexius Health Carrington,800 North Fourth Street,Carrington,ND,annual-6bd1867a8f76e639,CHI St Alexius Health Carrington,800 North Fourth Street,Carrington,47.440419,-99.076593,1
 annual-084757b187d4e022,CHI St. Alexius Health Devils Lake,1031 Seventh Street NE,Devils Lake,ND,annual-084757b187d4e022,CHI St. Alexius Health Devils Lake,1031 Seventh Street NE,Devils Lake,48.142008,-98.87171,1
 annual-point-4869,CHI St. Alexius Health Williston,1301 15th Avenue West,Williston,ND,annual-point-4869,CHI St. Alexius Health Williston,1301 15th Avenue West,Williston,48.15595076,-103.6460137,1
-annual-point-4830,Jacobson Memorial Hospital Care Center,601 East Street North,Elgin,ND,annual-point-4830,Jacobson Memorial Hospital Care Center,601 East Street North,Elgin,46.40732581,-101.84146346,1
 annual-point-4848,Jamestown Regional Medical Center,2422 20th Street SW,Jamestown,ND,annual-point-4848,Jamestown Regional Medical Center,2422 20th Street SW,Jamestown,46.89013142,-98.74662757,1
-annual-0b70b51f76b2eec0,Langdon Prairie Health,909 Second Street,Langdon,ND,annual-0b70b51f76b2eec0,Langdon Prairie Health,909 Second Street,Langdon,48.822796,-98.326795,1
-annual-point-4825,Pembina County Memorial Hospital and Wedgewood Manor,301 Mountain Street East,Cavalier,ND,annual-point-4825,Pembina County Memorial Hospital and Wedgewood Manor,301 Mountain Street East,Cavalier,48.7925461,-97.61871696,1
-annual-point-4821,SMP Health - St. Andrew's,316 Ohmer Street,Bottineau,ND,annual-point-4821,SMP Health - St. Andrew's,316 Ohmer Street,Bottineau,48.82912481,-100.44998126,1
-annual-point-4862,SMP Health - St. Kateri,213 Second Avenue NE,Rolla,ND,annual-point-4862,SMP Health - St. Kateri,213 Second Avenue NE,Rolla,48.86264241,-99.61555784,1
 annual-0942321e66a46bf1,Sanford Medical Center Bismarck,300 North Seventh Street,Bismarck,ND,SITE_745c2f1451dd8c2b,Medcenter One (Sandford Health),300 N. 7th St.,Bismarck,46.806957607836,-100.781650082654,2
 annual-9ab484ba9678acb3,Trinity Health St. Joseph's Hospital,407 3rd Street Southeast,Minot,ND,SITE_8a7c86fd9dfc48ed,Trinity Health Hospital,2305 37th Avenue SW,Minot,48.19655738082,-101.328089650379,3
 annual-505ddd20f3b75432,Brodstone Memorial Hospital,520 East Tenth Street,Superior,NE,annual-505ddd20f3b75432,Brodstone Memorial Hospital,520 East Tenth Street,Superior,40.06666,-98.0975,1
@@ -2799,14 +2716,11 @@ annual-point-3487,CHI Health Immanuel,6901 North 72nd Street,Omaha,NE,annual-poi
 annual-768e02ad1b99f281,CHI Health Lakeside,6901 N 72nd St,Omaha,NE,annual-point-3487,CHI Health Immanuel,6901 North 72nd Street,Omaha,41.32224315,-96.02028902,2
 annual-c55394872fa571cb,Cozad Community Health System,300 East 12th Street,Cozad,NE,annual-c55394872fa571cb,Cozad Community Health System,300 East 12th Street,Cozad,40.8636084,-99.98249879,1
 annual-point-3463,Faith Regional Health Services,2700 West Norfolk Avenue,Norfolk,NE,annual-point-3463,Faith Regional Health Services,2700 West Norfolk Avenue,Norfolk,42.03389283,-97.45268418,1
-annual-point-3443,Franklin County Memorial Hospital,1406 'Q' Street,Franklin,NE,annual-point-3443,Franklin County Memorial Hospital,1406 'Q' Street,Franklin,40.10182898,-98.95413257,1
 annual-point-3470,Grand Island Regional Medical Center,3533 Prairieview Street,Grand Island,NE,SITE_625d35226e370304,Grand Island Regional Medical Center,3533 Prairieview St,Grand Island,40.8861415,-98.38072088,2
-annual-143b053c075c9906,Harlan County Health System,717 North Brown Street,Alma,NE,annual-143b053c075c9906,Harlan County Health System,717 North Brown Street,Alma,40.154543,-99.339914,1
 annual-point-3489,Mary Lanning Healthcare,715 North St Joseph Avenue,Hastings,NE,annual-point-3489,Mary Lanning Healthcare,715 North St Joseph Avenue,Hastings,40.5909138,-98.38806583,2
 annual-point-3460,Nebraska Medicine - Bellevue,2500 Bellevue Medical Center Drive,Bellevue,NE,annual-point-3460,Nebraska Medicine - Bellevue,2500 Bellevue Medical Center Drive,Bellevue,41.1370445,-95.94852914,1
 annual-point-3505,Nebraska Medicine - Nebraska Medical Center,987400 Nebraska Medical Center,Omaha,NE,SITE_0112dc68b757132f,Nebraska Medicine (UNMC),987400 NEBRASKA MEDICAL CENTER,OMAHA,41.255229,-95.97863498,3
 annual-point-3500,Nebraska Methodist Hospital,8303 Dodge Street,Omaha,NE,annual-point-3500,Nebraska Methodist Hospital,8303 Dodge Street,Omaha,41.25923165,-96.04197338,1
-annual-point-3456,Nemaha County Hospital,2022 13th Street,Auburn,NE,annual-point-3456,Nemaha County Hospital,2022 13th Street,Auburn,40.39122889,-95.85332562,1
 annual-point-3472,Regional West Medical Center,4021 Avenue 'B',Scottsbluff,NE,annual-point-3472,Regional West Medical Center,4021 Avenue 'B',Scottsbluff,41.88667985,-103.66474127,1
 annual-point-3435,Thayer County Health Services,120 Park Avenue,Hebron,NE,annual-point-3435,Thayer County Health Services,120 Park Avenue,Hebron,40.16063927,-97.59373043,1
 annual-point-3615,Dartmouth-Hitchcock Medical Center,1 Medical Center Drive,Lebanon,NH,SITE_2552356832762a54,Dartmouth-Hitchcock Medical Center/Children's Hospital at Dartmouth,One Medical Center Dr.,Lebanon,43.67619155,-72.27333464,3
@@ -2855,7 +2769,6 @@ annual-4fe220fbaf5b7dcd,Saint Mary's Regional Medical Center,235 West Sixth Stre
 annual-48d945038b9247fd,Sunrise Hospital and Medical Center,3186 South Maryland Parkway,Las Vegas,NV,SITE_2e66cdc1fabfbcdd,Sunrise,3186 South Maryland Parkway,Las Vegas,36.13261007,-115.13547145,3
 annual-point-3583,Valley Hospital Medical Center,620 Shadow Lane,Las Vegas,NV,annual-point-3583,Valley Hospital Medical Center,620 Shadow Lane,Las Vegas,36.16321616,-115.16639332,1
 annual-point-3598,William Bee Ririe Hospital,1500 Avenue 'H',Ely,NV,annual-point-3598,William Bee Ririe Hospital,1500 Avenue 'H',Ely,39.25672704,-114.85860479,1
-annual-point-4625,BronxCare Health System,1276 Fulton Avenue,Bronx,NY,annual-point-4625,BronxCare Health System,1276 Fulton Avenue,Bronx,40.83171479,-73.90405698,1
 annual-4608b880f0323cce,Brookdale Hospital Medical Center,"125 Worth Street, 4th Fl Ste 418",New York,NY,SITE_7596298a93ad61cf,Brookdale Hospital Medical Center,1 Brookdale Plaza,Brooklyn,40.6552691,-73.91255653,2
 annual-dae2491e8141f3bb,CAYUGA MEDICAL CENTER AT ITHAC,,Ithaca,NY,SITE_ab02d63c2deffb63,Cayuga Medical Center at Ithaca,101 Dates Dr.,Ithaca,42.46898507,-76.53748416,2
 annual-point-4586,Ellis Medicine,1101 Nott Street,Schenectady,NY,annual-point-4586,Ellis Medicine,1101 Nott Street,Schenectady,42.81985762,-73.91731809,1
@@ -2867,7 +2780,6 @@ annual-point-4538,Highland Hospital,1000 South Avenue,Rochester,NY,annual-point-
 annual-a598fb1aca9cd5d7,Holliswood Hospital,87-37 Palermo Street,Jamaica,NY,annual-a598fb1aca9cd5d7,Holliswood Hospital,87-37 Palermo Street,Jamaica,40.715608,-73.768493,1
 annual-94cf614e14d573b0,Jamaica Hospital Medical Center,8900 Van Wyck Expressway,Jamaica,NY,SITE_6afbe091859e7d94,Jamaica Hospital Medical Center,8900 Van Wyck Expy,Richmond Hill,40.700203,-73.836012,2
 annual-point-4493,Jones Memorial Hospital,191 North Main Street,Wellsville,NY,annual-point-4493,Jones Memorial Hospital,191 North Main Street,Wellsville,42.12242108,-77.9509013,1
-annual-point-4512,KALEIDA Health,100 High Street,Buffalo,NY,annual-point-4512,KALEIDA Health,100 High Street,Buffalo,42.90086841,-78.86620976,1
 annual-point-7782,Long Island Jewish Medical Center,270-05 76th Avenue,New Hyde Park,NY,annual-point-7782,Long Island Jewish Medical Center,270-05 76th Avenue,New Hyde Park,40.7538341,-73.7074061,1
 annual-point-4641,Maimonides Medical Center,4802 Tenth Avenue,Brooklyn,NY,SITE_8ecf468cb51ac691,Maimonides Infants and Children's Hospital of Brooklyn,"4802 Tenth Ave., G103",Brooklyn,40.63947888,-73.99845264,3
 annual-point-4579,"Massena Hospital, Inc.",1 Hospital Drive,Massena,NY,annual-point-4579,"Massena Hospital, Inc.",1 Hospital Drive,Massena,44.93623403,-74.90874009,1
@@ -2889,10 +2801,8 @@ annual-6ad5cc55eee401a8,SVCMC-ST VINCENT'S CTRS  NY & WEST BRANCHES,170 WEST 12T
 annual-point-4614,Saint Joseph's Medical Center,127 South Broadway,Yonkers,NY,annual-point-4614,Saint Joseph's Medical Center,127 South Broadway,Yonkers,40.92925602,-73.89769468,1
 annual-35cbe734ea1ef9a6,Samaritan Hospital - Main Campus,2215 Burdett Avenue,Troy,NY,annual-35cbe734ea1ef9a6,Samaritan Hospital - Main Campus,2215 Burdett Avenue,Troy,42.748588,-73.599536,1
 annual-71fea971cfde1f33,St. Catherine of Siena Hospital,50 Route 25-A,Smithtown,NY,SITE_020c2c951507e73c,St. Catherine of Siena Medical Center,50 Route 25A,Smithtown,40.86850019,-73.22299673,2
-annual-point-4552,St. Francis Hospital and Heart Center,100 Port Washington Boulevard,Roslyn,NY,annual-point-4552,St. Francis Hospital and Heart Center,100 Port Washington Boulevard,Roslyn,40.80475473,-73.67058968,1
 SITE_a9b5bd8a7c1080be,St Johns Episcopal Hospital So Shore,327 BEACH 19TH STREET,FAR ROCKAWAY,NY,SITE_a9b5bd8a7c1080be,St Johns Episcopal Hospital So Shore,327 BEACH 19TH STREET,FAR ROCKAWAY,40.59870798,-73.75355062,1
 annual-point-4656,The Mount Sinai Hospital,1 Gustave L Levy Place,New York,NY,annual-point-4656,The Mount Sinai Hospital (including Kravis Children’s),1 GUSTAVE L LEVY PLACE,NEW YORK,40.78976753,-73.95321427,2
-annual-point-4494,United Health Services Hospitals-Binghamton,10-42 Mitchell Avenue,Binghamton,NY,annual-point-4494,United Health Services Hospitals-Binghamton,10-42 Mitchell Avenue,Binghamton,42.08631555,-75.9144438,1
 annual-point-4543,Unity Hospital,1555 Long Pond Road,Rochester,NY,annual-point-4543,Unity Hospital,1555 Long Pond Road,Rochester,43.19291838,-77.70515091,1
 annual-1d29e0a739072aaa,University Hospital at Downstate,445 Lenox Road,Brooklyn,NY,SITE_ce82d25a8b0338be,University Hospital of Brooklyn,445 LENOX ROAD,BROOKLYN,40.65484188,-73.94422785,2
 SITE_ce82d25a8b0338be,University Hospital of Brooklyn,445 LENOX ROAD,BROOKLYN,NY,SITE_ce82d25a8b0338be,University Hospital of Brooklyn,445 LENOX ROAD,BROOKLYN,40.65484188,-73.94422785,2
@@ -2901,7 +2811,6 @@ annual-point-4608,White Plains Hospital Center,41 East Post Road,White Plains,NY
 annual-95ec1b06aa88eb72,Wynn Hospital,111 Hospital Drive,Utica,NY,annual-95ec1b06aa88eb72,Wynn Hospital,111 Hospital Drive,Utica,43.103284835,-75.235320137,1
 annual-16942eb7c95b87fe,AKRON CHILDREN'S HOSPITAL,6505 Market St,Youngstown,OH,SITE_973940a41d453406,Akron Children's Hospital (Beeghly Campus),6505 Market St,Youngstown,41.03255484,-80.66048104,2
 annual-point-7270,Aultman Hospital,2600 Sixth Street SW,Canton,OH,SITE_d449e58fc7247def,Aultman Hospital,2600 6th St SW,Canton,40.79623618,-81.40319457,3
-annual-point-5238,Belmont Pines Hospital,615 Churchill-Hubbard Road,Youngstown,OH,annual-point-5238,Belmont Pines Hospital,615 Churchill-Hubbard Road,Youngstown,41.16131021,-80.65564391,1
 annual-point-4899,Bluffton Hospital,139 Garau Street,Bluffton,OH,annual-point-4899,Bluffton Hospital,139 Garau Street,Bluffton,40.88744663,-83.89718408,1
 annual-2ef3f5cb614ce48f,CHILDREN'S HOSPITAL AKRON,,Akron,OH,SITE_4569b50aab6e1efb,Akron Children's Hospital,1 Perkins Square,Akron,41.07961898,-81.5251034,3
 annual-229d956876194a68,CLEVELAND CLINIC formally MERIDIA HILLCREST HOSPITAL,,Mayfield Heights,OH,SITE_ef00143ac632901f,Hillcrest Hospital,6780 Mayfield Rd.,Mayfield Heights,41.51829993,-81.43624788,2
@@ -2913,7 +2822,6 @@ annual-point-5136,Cleveland Clinic Mercy Hospital,1320 Mercy Drive NW,Canton,OH,
 annual-7ddd742a2aff7b77,DAYTON CHILDREN'S MEDICAL CENTER,,Dayton,OH,SITE_3962676a18671fe7,Dayton Children's Medical Center,One Children's Plaza,Dayton,39.774171052369,-84.169704733761,3
 annual-9ef7c4bab072de86,Firelands Regional Health System,1111 Hayes Avenue,Sandusky,OH,annual-9ef7c4bab072de86,Firelands Regional Health System,1111 Hayes Avenue,Sandusky,41.42828,-82.744814,1
 annual-582cc6c77b3f6aa2,Good Samaritan Hospital,2222 Philadelphia Drive,Dayton,OH,annual-582cc6c77b3f6aa2,Good Samaritan Hospital,2222 Philadelphia Drive,Dayton,39.785386,-84.242215,1
-annual-a6b1bf7d3e1ee515,Kettering Health Dayton,405 West Grand Avenue,Dayton,OH,annual-a6b1bf7d3e1ee515,Kettering Health Dayton,405 West Grand Avenue,Dayton,39.79216,-84.216028,1
 annual-point-7210,McLaren St. Luke's Hospital,5901 Monclova Road,Maumee,OH,annual-point-7210,McLaren St. Luke's Hospital,5901 Monclova Road,Maumee,41.55731149,-83.68291445,1
 annual-point-5146,Memorial Health,500 London Avenue,Marysville,OH,annual-point-5146,Memorial Health,500 London Avenue,Marysville,40.23008254,-83.36764832,1
 annual-2d4c5a6f5360a67b,Mercy Health - St. Charles Hospital,2600 Navarre Avenue,Oregon,OH,annual-2d4c5a6f5360a67b,Mercy Health - St. Charles Hospital,2600 Navarre Avenue,Oregon,41.6351684,-83.4851913,1
@@ -2927,7 +2835,6 @@ annual-point-5147,OhioHealth Van Wert Hospital,1250 South Washington Street,Van 
 annual-df7d9577fb99bfe2,RIVERSIDE METHODIST HOSPITALS,,Columbus,OH,SITE_b3615411a5acd2f6,Riverside Methodist Hospital,3535 Olentangy River Rd,Columbus,40.03056799,-83.03401709,3
 annual-point-5263,Southwest Regional Medical Center,425 Home Street,Georgetown,OH,annual-point-5263,Southwest Regional Medical Center,425 Home Street,Georgetown,38.85842505,-83.89689235,1
 annual-f5105d4cb4c46f6f,Summa Health System - Akron Campus,141 North Forge,Akron,OH,SITE_0bc87f94337bb430,Summa Health System- Akron Campus,525 East Market St.,Arkron,41.08112619,-81.49981871,3
-annual-b0b1f8809ab576d7,Three Gables Surgery Center,5897 County Road 107,Proctorville,OH,annual-b0b1f8809ab576d7,Three Gables Surgery Center,5897 County Road 107,Proctorville,38.498413,-82.358442,1
 annual-point-5110,University Hospitals Elyria Medical Center,630 East River Street,Elyria,OH,annual-point-5110,University Hospitals Elyria Medical Center,630 East River Street,Elyria,41.366864,-82.097633,1
 annual-eec2d4472a73588f,University Hospitals Lake Health,36000 Euclid Avenue,Willoughby,OH,annual-eec2d4472a73588f,University Hospitals Lake Health,36000 Euclid Avenue,Willoughby,41.62571845,-81.43220592,1
 annual-5da200fca94f5124,Upper Valley Medical Center,3130 North County Road 25A,Troy,OH,SITE_86fabd83c8292506,Upper Valley Medical Center,3130 N. County Rd. 25-A Troy,Troy,40.032528,-84.194575,2
@@ -2936,24 +2843,20 @@ annual-point-5142,Western Reserve Hospital,1900 23rd Street,Cuyahoga Falls,OH,an
 annual-point-5151,Wooster Community Hospital,1761 Beall Avenue,Wooster,OH,annual-point-5151,Wooster Community Hospital,1761 Beall Avenue,Wooster,40.82088747,-81.93216147,1
 annual-a88e0f98567fb22a,Ascension St. John Jane Phillips,3500 East Frank Phillips Boulevard,Bartlesville,OK,SITE_3eb6c84c6b738377,Ascension St. John Jane Phillips,3500 SE Frank Phillips Blvd,Bartlesville,36.750642247167,-95.933895481967,2
 annual-ad7709e1cc3b8613,Chickasaw Nation Medical Center,1921 Stonecipher Boulevard,Ada,OK,SITE_28993a42f2216c5e,Chickasaw Nation Medical Center,1921 Stonecipher Blvd,Ada,34.73116768,-96.64541977,2
-annual-point-4961,Cordell Memorial Hospital,1220 North Glenn English Street,Cordell,OK,annual-point-4961,Cordell Memorial Hospital,1220 North Glenn English Street,Cordell,35.30304934,-98.98855104,1
 annual-6f202611067720a4,Grady Memorial Hospital,2220 West Iowa Avenue,Chickasha,OK,annual-6f202611067720a4,Grady Memorial Hospital,2220 West Iowa Avenue,Chickasha,35.051452,-97.940504,1
 annual-point-5290,Hillcrest Hospital Claremore,1202 North Muskogee Place,Claremore,OK,annual-point-5290,Hillcrest Hospital Claremore,1202 North Muskogee Place,Claremore,36.32264454,-95.60467518,1
-annual-fc101a29a80d4934,Hillcrest Hospital Henryetta,2401 West Main Street,Henryetta,OK,annual-fc101a29a80d4934,Hillcrest Hospital Henryetta,2401 West Main Street,Henryetta,35.447884,-95.93581,1
 annual-a867e8ebce62a042,Hillcrest Medical Center,1120 South Utica Avenue,Tulsa,OK,SITE_26267d73d6b456a9,Peggy V. Helmerich Women's Center (Hillcrest Medical Center ),1120 S. Utica Ave.,Tulsa,36.14716118,-95.96851083,3
 annual-9790886fd9fded35,INTEGRIS Baptist Medical Center,3300 NW Expressway,Oklahoma City,OK,annual-9790886fd9fded35,INTEGRIS Baptist Medical Center,3300 NW Expressway,Oklahoma City,35.52937914,-97.57613488,3
 annual-point-7049,INTEGRIS Deaconess,5501 North Portland Avenue,Oklahoma City,OK,annual-point-7049,INTEGRIS Deaconess,5501 North Portland Avenue,Oklahoma City,35.52690674,-97.58413106,1
 annual-point-5271,INTEGRIS Health Ponca City Hospital,1900 North 14th Street,Ponca City,OK,annual-point-5271,INTEGRIS Health Ponca City Hospital,1900 North 14th Street,Ponca City,36.72465909,-97.06835684,1
 annual-point-5273,INTEGRIS Health Woodward Hospital,900 17th Street,Woodward,OK,annual-point-5273,INTEGRIS Health Woodward Hospital,900 17th Street,Woodward,36.43739791,-99.40033722,1
 annual-96a0e71d03e2194b,INTEGRIS Southwest Medical Center,4401 South Western,Oklahoma City,OK,SITE_1c399723c30c7c1c,INTEGRIS Southwest Medical Center,4401 S Western Oklahoma City,Oklahoma City,35.433058,-97.524547,2
-annual-point-5296,Inspire Specialty Hospital,8210 National Avenue,Midwest City,OK,annual-point-5296,Inspire Specialty Hospital,8210 National Avenue,Midwest City,35.46693029,-97.38682921,1
 annual-point-5316,Lakeside Women's Hospital,11200 North Portland Avenue,Oklahoma City,OK,annual-point-5316,Lakeside Women's Hospital,11200 North Portland Avenue,Oklahoma City,35.58394229,-97.58361293,2
 annual-point-4975,Memorial Hospital of Texas County Authority,520 Medical Drive,Guymon,OK,annual-point-4975,Memorial Hospital of Texas County Authority,520 Medical Drive,Guymon,36.69097241,-101.47599463,1
 annual-c9c6f6945d36d496,Mercy Hospital Ada,430 North Monte Vista,Ada,OK,annual-c9c6f6945d36d496,Mercy Hospital Ada,430 North Monte Vista,Ada,34.788674,-96.715184,1
 annual-a5d033e7a41d1670,Norman Regional Health System,3300 Healthplex Parkway,Norman,OK,SITE_b7fc838c828185bc,Norman Healthplex,3300 Healthplex Pkwy.,Norman,35.25959361,-97.48953346,2
 annual-7a3b9ee0aea76893,OU Health - University of Oklahoma Medical Center,1200 Everett Drive,Oklahoma City,OK,SITE_24348728bbf6dbcc,Oklahoma Children's Hospital (OU Children's),1200 Everett Drive 7th Floor North Pavilion,Oklahoma City,35.475232,-97.503918,3
 annual-ee24d8f7317404b2,Oklahoma State University Medical Center,744 West Ninth Street,Tulsa,OK,annual-ee24d8f7317404b2,Oklahoma State University Medical Center,744 West Ninth Street,Tulsa,36.173134,-96.046424,1
-annual-627908b6dc2627fc,Rural Wellness Anadarko,1002 Central Boulevard East,Anadarko,OK,annual-627908b6dc2627fc,Rural Wellness Anadarko,1002 Central Boulevard East,Anadarko,35.051308,-98.240141,1
 annual-12ee1a76c57881c3,SSM Health St. Anthony Hospital - Midwest,2825 Parklawn Drive,Midwest City,OK,annual-12ee1a76c57881c3,SSM Health St. Anthony Hospital - Midwest,2825 Parklawn Drive,Midwest City,35.461181,-97.397642,1
 annual-point-5391,SSM Health St. Anthony Hospital - Oklahoma City,1000 North Lee Street,Oklahoma City,OK,SITE_fddab9e257cb62db,St. Anthony Hospital,1000 N Lee Ave,Oklahoma City,35.47811508,-97.52305217,3
 annual-70a9649b3812e01d,Saint Francis Hospital Muskogee,300 Rockefeller Drive,Muskogee,OK,annual-70a9649b3812e01d,Saint Francis Hospital Muskogee,300 Rockefeller Drive,Muskogee,35.723078,-95.4677,1
@@ -2979,9 +2882,7 @@ annual-point-5089,Santiam Hospital,1401 North 10th Avenue,Stayton,OR,annual-poin
 annual-point-5303,Wallowa Memorial Hospital,601 Medical Parkway,Enterprise,OR,annual-point-5303,Wallowa Memorial Hospital,601 Medical Parkway,Enterprise,45.43236526,-117.28446132,1
 annual-ce5223e1be496035,AHN JEFFERSON HOSPITAL,565 COAL VALLEY ROAD,PITTSBURGH,PA,annual-4cd4a2de18071e87,Jefferson Hospital,565 Coal Valley Road,Jefferson Hills,40.31744559,-79.93364977,2
 annual-60de3be35b4efabd,Allegheny General Hospital,320 East North Avenue,Pittsburgh,PA,annual-60de3be35b4efabd,Allegheny General Hospital,320 East North Avenue,Pittsburgh,40.480249,-80.049616,1
-annual-89cb7f7140e07c62,Allegheny Valley Hospital,1301 Carlisle Street,Natrona Heights,PA,annual-89cb7f7140e07c62,Allegheny Valley Hospital,1301 Carlisle Street,Natrona Heights,40.644174,-79.725395,1
 annual-505eb3ec6b880fa8,Butler Memorial Hospital,1 Hospital Way,Butler,PA,annual-505eb3ec6b880fa8,Butler Memorial Hospital,1 Hospital Way,Butler,40.866838342,-79.88107755,1
-annual-point-5331,Canonsburg Hospital,100 Medical Boulevard,Canonsburg,PA,annual-point-5331,Canonsburg Hospital,100 Medical Boulevard,Canonsburg,40.24597,-80.190674,1
 annual-622673f86073fc8f,DOLYESTOWN HOSPITAL,595 WEST STATE STREET,DOYLESTOWN,PA,SITE_2cc28445ea48df33,Doylestown Hospital,595 W. State St.,Doylestown,40.30590179,-75.1461011,2
 annual-1c776b0b73875822,EXCELA HEALTH WESTMORELAND REGIONAL HOSP,532 WEST PITTSBURGH STREET,GREENSBURG,PA,SITE_4daab62ec8fb191a,Excela Health,532 W Pittsburgh St,Greensburg,40.3007952,-79.55451329,2
 annual-point-5845,Fulton County Medical Center,214 Peach Orchard Road,Mc Connellsburg,PA,annual-point-5845,Fulton County Medical Center,214 Peach Orchard Road,Mc Connellsburg,39.93719024,-78.00687022,1
@@ -3012,12 +2913,10 @@ annual-dae97bfa0227249b,Regional Hospital of Scranton,746 Jefferson Avenue,Scran
 annual-c08c88c7fef3f3f8,ST. LUKE'S HOSPITAL,,Bethlehem,PA,SITE_276ccb4357f59861,St. Luke's University Hospital,801 Ostrum St.,Bethlehem,40.609357,-75.393363,2
 annual-694462aa71fadfef,ST. LUKE'S HOSPITAL- UPPER BUCKS CAMPUS,3000 ST LUKE'S DRIVE,QUAKERTOWN,PA,annual-694462aa71fadfef,ST. LUKE'S HOSPITAL- UPPER BUCKS CAMPUS,3000 ST LUKE'S DRIVE,QUAKERTOWN,40.44445242,-75.37560659,1
 annual-03379003d0248eed,St. Christopher's Hospital for Children,3601 A Street,Philadelphia,PA,SITE_1fa81dd33fbbe71f,St. Christopher Hospital for Children,160 East Erie Ave,Philadelphia,40.007169227289,-75.129416220313,3
-annual-point-5844,St. Luke's - Lehighton Campus,211 North 12th Street,Lehighton,PA,annual-point-5844,St. Luke's - Lehighton Campus,211 North 12th Street,Lehighton,40.833084,-75.725897,1
 annual-56a17b21a471f834,St. Luke's Anderson Campus,1872 Saint Luke's Boulevard,Easton,PA,SITE_75c3c4ecee729932,St. Luke’s Hospital – Anderson Campus,1872 St Luke's Blvd,Easton,40.64914776,-75.28782091,2
 annual-point-7291,St. Luke's Quakertown Campus,1021 Park Avenue,Quakertown,PA,annual-point-7291,St. Luke's Quakertown Campus,1021 Park Avenue,Quakertown,40.43813714,-75.34859493,1
 annual-point-5899,St. Luke's Sacred Heart Campus,421 West Chew Street,Allentown,PA,annual-point-5899,St. Luke's Sacred Heart Campus,421 West Chew Street,Allentown,40.6083148,-75.46845986,2
 annual-point-5382,St. Mary Medical Center,1201 Langhorne-Newtown Road,Langhorne,PA,annual-point-5382,St. Mary Medical Center,1201 Langhorne-Newtown Road,Langhorne,40.202759,-74.923847,2
-annual-point-5865,Suburban Community Hospital,2701 Dekalb Pike,Norristown,PA,annual-point-5865,Suburban Community Hospital,2701 Dekalb Pike,Norristown,40.13983993,-75.31590225,1
 annual-19f00c31ab3a9feb,THE CHESTER COUNTY HOSPITAL,,West Chester,PA,SITE_e0f25e0fc55e6444,Chester County Hospita,701 E. Marshall St.,West Chester,39.97120657,-75.60214507,2
 annual-c2fa7ad73cb2e426,THE LANCASTER GENERAL HOSPITAL,555 NORTH DUKE STREET,LANCASTER,PA,annual-249d7829c634e433,Penn Medicine Lancaster General Health,555 North Duke Street,Lancaster,40.04729338,-76.30407927,2
 annual-point-5969,Temple Health-Chestnut Hill Hospital,8835 Germantown Avenue,Philadelphia,PA,annual-point-5969,Temple Health-Chestnut Hill Hospital,8835 Germantown Avenue,Philadelphia,40.079468,-75.211935,1
@@ -3035,30 +2934,6 @@ annual-41f29029847f5b91,WEST PENN HOSPITAL FORBES REGIONL CAMPUS,2570 HAYMAKER R
 annual-e3670e2155148093,"WILKES-BARRE HOSPITAL COMPANY, LLC D/B/A WILKES-BARRE GENERAL HOSPITAL",575 NORTH RIVER STREET,WILKES-BARRE,PA,SITE_2e7375248f0db108,Wilkes-Barre General Hospital,575 NORTH RIVER STREET,WILKES-BARRE,41.25869143,-75.86706367,2
 SITE_f132264246643c4d,Uniontown Hospital,500 W Berkeley St,Uniontown,PA,SITE_f132264246643c4d,Uniontown Hospital,500 W Berkeley St,Uniontown,39.901809,-79.738083,1
 annual-point-5376,WellSpan Chambersburg Hospital,112 North Seventh Street,Chambersburg,PA,annual-point-5376,WellSpan Chambersburg Hospital,112 North Seventh Street,Chambersburg,39.933978,-77.646136,2
-annual-c60e50d5ab04a4d8,Ashford Presbyterian Community Hospital,1451 ASHFORD AVENUE,SAN JUAN,PR,annual-c60e50d5ab04a4d8,Ashford Presbyterian Community Hospital,1451 ASHFORD AVENUE,SAN JUAN,18.45599329,-66.06546953,1
-annual-c839e86f13d561b2,Auxilio Mutuo Hospital,"PONCE DE LEON AVENUE, STOP 37 1/2",HATO REY,PR,annual-c839e86f13d561b2,Auxilio Mutuo Hospital,"PONCE DE LEON AVENUE, STOP 37 1/2",HATO REY,18.40986267,-66.05109596,1
-annual-6870ff63f5d29f32,Dr. Pila's Hospital,2435 LAS AMERICAS AVE,PONCE,PR,annual-6870ff63f5d29f32,Dr. Pila's Hospital,2435 LAS AMERICAS AVE,PONCE,18.00368162,-66.6106587,1
-annual-73ab36de86df4605,Encompass Health Rehabilitation Hospital of Manati,"HOSPITALS DOCTOR CENTER, PR-2 KM 47.7",MANATI,PR,annual-73ab36de86df4605,Encompass Health Rehabilitation Hospital of Manati,"HOSPITALS DOCTOR CENTER, PR-2 KM 47.7",MANATI,18.43391033,-66.47468203,1
-annual-dac2b8b20dfb6009,HIMA San Pablo Caguas,100 AVE LUIS MUNOZ MARIN,CAGUAS,PR,annual-dac2b8b20dfb6009,HIMA San Pablo Caguas,100 AVE LUIS MUNOZ MARIN,CAGUAS,18.21793941,-66.03194587,1
-annual-f615baab25c71b14,Hospital Damas Inc.,"PONCE BY PASS, SUITE 2213",PONCE,PR,annual-f615baab25c71b14,Hospital Damas Inc.,"PONCE BY PASS, SUITE 2213",PONCE,17.99712808,-66.61764045,1
-annual-e8b85ed20510704a,Hospital De La Concepcion,"ROAD NUMBER 2, KM 1734 CAIN ALTO",SAN GERMAN,PR,annual-e8b85ed20510704a,Hospital De La Concepcion,"ROAD NUMBER 2, KM 1734 CAIN ALTO",SAN GERMAN,18.09880911,-67.03816476,1
-annual-55c0ac67968f99d9,Hospital Manati Medical Center,CALLE HERNANDEZ CARRION URB ATENAS,MANATI,PR,annual-55c0ac67968f99d9,Hospital Manati Medical Center,CALLE HERNANDEZ CARRION URB ATENAS,MANATI,18.43455435,-66.4824951,1
-annual-b6d7332f21019c22,Hospital Menonita De Caguas,"CARR 172, EXIT 21, URB TURABO GARDENS",CAGUAS,PR,annual-b6d7332f21019c22,Hospital Menonita De Caguas,"CARR 172, EXIT 21, URB TURABO GARDENS",CAGUAS,18.22071611,-66.04989021,1
-annual-4711921ce5077a25,Hospital Menonita De Cayey,BO RINCON SECTOR LAS LOMAS KM31 CARR 14,CAYEY,PR,annual-4711921ce5077a25,Hospital Menonita De Cayey,BO RINCON SECTOR LAS LOMAS KM31 CARR 14,CAYEY,18.12431488,-66.14669714,1
-annual-be078f10295376d4,Hospital Menonita Guayama,AVE PEDRO ALBIZU CAMPOS URB LA HACIENDA,GUAYAMA,PR,annual-be078f10295376d4,Hospital Menonita Guayama,AVE PEDRO ALBIZU CAMPOS URB LA HACIENDA,GUAYAMA,17.97355134,-66.11445435,1
-annual-7b7281b5c2b29f7b,Hospital Menonita Ponce,"CARR 506, KM 1 0",COTO LAUREL,PR,annual-7b7281b5c2b29f7b,Hospital Menonita Ponce,"CARR 506, KM 1 0",COTO LAUREL,18.03967485,-66.54740673,1
-annual-fd287dc385944feb,Hospital Metropolitano,"CARRETERA 21, 1785 URB LAS LOMAS",SAN JUAN,PR,annual-fd287dc385944feb,Hospital Metropolitano,"CARRETERA 21, 1785 URB LAS LOMAS",SAN JUAN,18.38990335,-66.09826151,1
-annual-f1e2a192013eeda8,Hospital Pavia Arecibo,"CARRETERA 129, KM1 AVENIDA SAN LUIS",ARECIBO,PR,annual-f1e2a192013eeda8,Hospital Pavia Arecibo,"CARRETERA 129, KM1 AVENIDA SAN LUIS",ARECIBO,18.46704554,-66.7311406,1
-annual-14af9175d7bd6ab5,Hospital Pavia-Santurce,"CALLE PROFESOR AUGUSTO RODRIGUEZ, SUITE 1462",FERNANDEZ JUNCOS,PR,annual-14af9175d7bd6ab5,Hospital Pavia-Santurce,"CALLE PROFESOR AUGUSTO RODRIGUEZ, SUITE 1462",FERNANDEZ JUNCOS,18.44465487,-66.06956059,1
-annual-144c44a3da15a943,Hospital San Carlos Borromeo,"CALLE CONCEPCION VERA AYALA, SUITE 550 S",MOCA,PR,annual-144c44a3da15a943,Hospital San Carlos Borromeo,"CALLE CONCEPCION VERA AYALA, SUITE 550 S",MOCA,18.39019435,-67.10996904,1
-annual-01a7f9339e8f5836,Hospital San Pablo,70 CALLE SANTA CRUZ,BAYAMON,PR,annual-01a7f9339e8f5836,Hospital San Pablo,70 CALLE SANTA CRUZ,BAYAMON,18.39742538,-66.14752306,1
-annual-9784720a379b1ea1,Hospital San Pablo Del Este HIMA Fajardo,"GENERAL VALERO AVE, SUITE 404",FAJARDO,PR,annual-9784720a379b1ea1,Hospital San Pablo Del Este HIMA Fajardo,"GENERAL VALERO AVE, SUITE 404",FAJARDO,18.33671711,-65.65449058,1
-annual-1c33ee1706488289,Hospital de la Universidad de Puerto Rico/Dr. Federico Trilla,"CARR 3, KM 8, 3 AVE 65TH INFANTERIA, BOX 6021",CAROLINA,PR,annual-1c33ee1706488289,Hospital de la Universidad de Puerto Rico/Dr. Federico Trilla,"CARR 3, KM 8, 3 AVE 65TH INFANTERIA, BOX 6021",CAROLINA,18.3884717,-65.97189867,1
-annual-0d343e0c1d1245fc,Mennonite General Hospital,CALLE JOSE C VASQUEZ BO CAONILLAS,AIBONITO,PR,annual-0d343e0c1d1245fc,Mennonite General Hospital,CALLE JOSE C VASQUEZ BO CAONILLAS,AIBONITO,18.14379446,-66.26170737,1
-annual-9f6dcbf44f2b351a,Psiquiatrico Dr. Ramon Fernandez Marina,CENTRO MEDICO,MONACILLO URBANO,PR,annual-9f6dcbf44f2b351a,Psiquiatrico Dr. Ramon Fernandez Marina,CENTRO MEDICO,MONACILLO URBANO,18.39052467,-66.07587827,1
-annual-5ecb7c4b97413550,Ryder Memorial Hospital,355 AVE FONT MARTELO,HUMACAO,PR,annual-5ecb7c4b97413550,Ryder Memorial Hospital,355 AVE FONT MARTELO,HUMACAO,18.1560003,-65.83508002,1
-annual-ea6f10c73696562f,San Juan City Hospital,"BARRIO MONACILLOS, CENTRO MEDICO",RIO PIEDRAS,PR,annual-ea6f10c73696562f,San Juan City Hospital,"BARRIO MONACILLOS, CENTRO MEDICO",RIO PIEDRAS,18.39503548,-66.07465243,1
-annual-41168c286e6fff73,St. Luke's Episcopal Hospital,"TITO CASTRO AVE, SUITE 917",PONCE,PR,annual-41168c286e6fff73,St. Luke's Episcopal Hospital,"TITO CASTRO AVE, SUITE 917",PONCE,18.03120341,-66.59474837,1
 annual-093f878d432eb73c,Kent Hospital,455 Tollgate Road,Warwick,RI,SITE_e8ead0ce3b1ff864,Kent Hospital,455 Toll Gate Rd.,Warwick,41.70524809,-71.47823584,2
 annual-point-4093,Aiken Regional Medical Centers,302 University Parkway,Aiken,SC,annual-point-4093,Aiken Regional Medical Centers,302 University Parkway,Aiken,33.57119789,-81.76180298,1
 annual-point-4054,AnMed Medical Center,800 North Fant Street,Anderson,SC,annual-point-4054,AnMed Medical Center,800 North Fant Street,Anderson,34.51148424,-82.64648675,1
@@ -3089,11 +2964,9 @@ annual-2ba6376fd1954c0d,Avera McKennan Hospital and University Health Center,132
 annual-73771e318064593b,Avera Sacred Heart Hospital,501 Summit Avenue,Yankton,SD,annual-73771e318064593b,Avera Sacred Heart Hospital,501 Summit Avenue,Yankton,42.915648,-97.446689,1
 annual-f288419309afd925,Avera St. Luke's Hospital,305 South State Street,Aberdeen,SD,annual-f288419309afd925,Avera St. Luke's Hospital,305 South State Street,Aberdeen,45.46151003,-98.47851235,1
 annual-403338fc4376de0a,Avera St. Mary's Hospital,801 East Sioux Avenue,Pierre,SD,annual-403338fc4376de0a,Avera St. Mary's Hospital,801 East Sioux Avenue,Pierre,44.527632,-100.309123,1
-annual-2838d2b23832f579,Wagner Community Memorial Hospital Avera,513 Third Street SW,Wagner,SD,annual-2838d2b23832f579,Wagner Community Memorial Hospital Avera,513 Third Street SW,Wagner,43.030618,-98.29855,1
 annual-8c28abdc92b39ca6,Winner Regional Healthcare Center,745 East Eighth Street,Winner,SD,annual-8c28abdc92b39ca6,Winner Regional Healthcare Center,745 East Eighth Street,Winner,43.289423,-100.090188,1
 annual-719e6f88f903cdc4,Ascension Saint Thomas Hospital West,4220 Harding Pike,Nashville,TN,annual-719e6f88f903cdc4,Ascension Saint Thomas Hospital West,4220 Harding Pike,Nashville,36.113187,-86.870443,1
 annual-point-4336,Ascension Saint Thomas Rutherford,1700 Medical Center Parkway,Murfreesboro,TN,SITE_a3a96d0e78961abb,Middle Tennessee Medical Center (St. Thomas Rutherford Hospital),1700 Medical Center Pkwy.,Murfreesboro,35.86057912,-86.42503138,2
-annual-431b9a9fa998420a,Baptist Memorial Hospital - Memphis,6019 Walnut Grove Road,Memphis,TN,annual-431b9a9fa998420a,Baptist Memorial Hospital - Memphis,6019 Walnut Grove Road,Memphis,35.123633,-89.852645,2
 annual-point-4363,Bradley Medical Center,2305 Chambliss Avenue NW,Cleveland,TN,annual-point-4363,Bradley Medical Center,2305 Chambliss Avenue NW,Cleveland,35.17719817,-84.86990561,1
 annual-point-4233,Bristol Regional Medical Center,1 Medical Park Boulevard,Bristol,TN,annual-point-4233,Bristol Regional Medical Center,1 Medical Park Boulevard,Bristol,36.58551645,-82.25692327,1
 annual-point-4235,Cookeville Regional Medical Center,1 Medical Center Boulevard,Cookeville,TN,annual-point-4235,Cookeville Regional Medical Center,1 Medical Center Boulevard,Cookeville,36.16932679,-85.50876258,1
@@ -3105,10 +2978,7 @@ annual-point-4268,Indian Path Community Hospital,2000 Brookside Drive,Kingsport,
 annual-b4cf30f3d6763cb7,Le Bonheur Children's Hospital,,Memphis,TN,SITE_0fcefcb15aa7cd62,Le Bonheur Children's Hospital,50 North Dunlap,Memphis,35.1441513,-90.0324645,3
 annual-c20bb68709663134,MERCY MEDICAL CENTER,900 EAST OAK HILL AVENUE,KNOXVILLE,TN,annual-334c1bad44828b21,TENNOVA HEALTHCARE,900 EAST OAK HILL AVENUE,KNOXVILLE,36.001185,-83.913706,4
 annual-5bc414c7a5b20b63,Memphis Mental Health Institute,951 Court Ave,Memphis,TN,annual-5bc414c7a5b20b63,Memphis Mental Health Institute,951 Court Ave,Memphis,35.1414419,-90.030648,1
-annual-point-4297,Methodist Healthcare Memphis Hospitals,1265 Union Avenue,Memphis,TN,annual-point-4297,Methodist Healthcare Memphis Hospitals,1265 Union Avenue,Memphis,35.13666855,-90.01946751,1
-annual-point-4312,Parkridge Medical Center,2333 McCallie Avenue,Chattanooga,TN,annual-point-4312,Parkridge Medical Center,2333 McCallie Avenue,Chattanooga,35.03492949,-85.26748228,1
 annual-8f0fd4b2a60bbfa4,ST. MARY'S MEDICAL CENTER,,Knoxville,TN,annual-334c1bad44828b21,TENNOVA HEALTHCARE,900 EAST OAK HILL AVENUE,KNOXVILLE,36.001185,-83.913706,4
-annual-a305f779c96906f1,Select Specialty Hospital - Memphis East,6019 Walnut Grove Road,Memphis,TN,annual-431b9a9fa998420a,Baptist Memorial Hospital - Memphis,6019 Walnut Grove Road,Memphis,35.123633,-89.852645,2
 annual-0e22b10587c1f174,Starr Regional Medical Center-Athens,1114 West Madison Avenue,Athens,TN,annual-0e22b10587c1f174,Starr Regional Medical Center-Athens,1114 West Madison Avenue,Athens,35.445978,-84.643987,1
 annual-point-4358,Sweetwater Hospital,304 Wright Street,Sweetwater,TN,annual-point-4358,Sweetwater Hospital,304 Wright Street,Sweetwater,35.60069384,-84.46428463,1
 annual-334c1bad44828b21,TENNOVA HEALTHCARE,900 EAST OAK HILL AVENUE,KNOXVILLE,TN,annual-334c1bad44828b21,TENNOVA HEALTHCARE,900 EAST OAK HILL AVENUE,KNOXVILLE,36.001185,-83.913706,4
@@ -3123,7 +2993,6 @@ annual-133a019b3c88cdbc,Abilene Regional Medical Center,6250 US Highway 83/84,Ab
 annual-point-5405,AdventHealth Central Texas,2201 South Clear Creek Road,Killeen,TX,annual-db10c4ec3f045c9f,Metroplex Hospital,2201 SOUTH CLEAR CREEK ROAD,KILLEEN,31.11344991,-97.80167081,2
 annual-point-7800,Angleton Danbury Medical Center,132 East Hospital Drive,Angleton,TX,annual-point-7800,Angleton Danbury Medical Center,132 East Hospital Drive,Angleton,29.18399415,-95.40538237,1
 annual-point-5419,Ascension Seton Northwest,11113 Research Boulevard,Austin,TX,annual-point-5419,Ascension Seton Northwest,11113 Research Boulevard,Austin,30.40492795,-97.74360477,3
-annual-point-6246,Ascension Seton Shoal Creek,3501 Mills Avenue,Austin,TX,annual-point-6246,Ascension Seton Shoal Creek,3501 Mills Avenue,Austin,30.30592149,-97.74839994,1
 annual-f332223173b02b52,Ascension Seton Southwest,"7900 F M 1826, Building 1",Austin,TX,annual-f332223173b02b52,Ascension Seton Southwest,"7900 F M 1826, Building 1",Austin,30.190246,-97.956906,1
 annual-point-5422,Ascension Seton Williamson,201 Seton Parkway,Round Rock,TX,annual-point-5422,Ascension Seton Williamson,201 Seton Parkway,Round Rock,30.56676232,-97.65138735,2
 annual-69dc3df4ae732cbb,BAPTIST ST. ANTHONY'S HEALTH SYSTEM,,Amarillo,TX,SITE_3dc3345839e8ea8e,Baptist St. Anthony's (BSA),1600 Wallace Blvd.,Amarillo,35.19645199,-101.92031551,7
@@ -3174,7 +3043,6 @@ annual-bb9afc8ff4b00ab7,DRISCOLL CHILDREN'S HOSPITAL RIO GRANDE VALLEY,2820 W MI
 annual-b7c30e2d6a4fbce1,DRISCOLL CHILDRENS HOSPITAL NEONATAL CARE CENTER,,CORPUS CHRISTI,TX,annual-b7c30e2d6a4fbce1,DRISCOLL CHILDRENS HOSPITAL NEONATAL CARE CENTER,,CORPUS CHRISTI,27.662583,-97.371384,2
 annual-point-5587,DeTar Healthcare System,506 East San Antonio Street,Victoria,TX,annual-point-5587,DeTar Hospital Navarro,506 EAST SAN ANTONIO STREET,VICTORIA,28.80806986,-96.99834405,2
 annual-5ffa8d65fcc4887b,"Del Sol Medical Center, a Campus of LPDS Healthcare",,El Paso,TX,annual-5ffa8d65fcc4887b,"Del Sol Medical Center, a Campus of LPDS Healthcare",,El Paso,31.79695,-106.35688,2
-annual-point-5586,Dell Seton Medical Center at the University of Texas,1500 Red River Street,Austin,TX,annual-point-5586,Dell Seton Medical Center at the University of Texas,1500 Red River Street,Austin,30.27638988,-97.73384773,1
 annual-cf7f02653dc5cf81,Doctor's Hospital at Renaissance,5501 South McColl Road,Edinburg,TX,annual-fd632a1a836b6d75,Doctors Hospital-Renaissance,5501 SOUTH MCCOLL,EDINBURG,26.25271244,-98.20495353,3
 annual-0344790dbf950996,Doctors Hospital-Laredo,10700 MCPHERSON ROAD,LAREDO,TX,identity-doctors-laredo,Doctors Hospital of Laredo,10700 MCPHERSON ROAD,LAREDO,27.60691448,-99.47847561,1
 annual-fd632a1a836b6d75,Doctors Hospital-Renaissance,5501 SOUTH MCCOLL,EDINBURG,TX,annual-fd632a1a836b6d75,Doctors Hospital-Renaissance,5501 SOUTH MCCOLL,EDINBURG,26.25271244,-98.20495353,3
@@ -3245,7 +3113,6 @@ annual-point-5750,Memorial Hermann Katy Hospital,23900 Katy Freeway,Katy,TX,SITE
 annual-41ad1a4b7d229209,Memorial Hermann Memorial City Medical Center,921 Gessner Road,Houston,TX,SITE_0d31e661831ba300,Memorial Hermann – Memorial City Medical Center,921 Gessner Rd,Houston,29.78144747,-95.54675969,2
 annual-78b054e41fb8e264,Memorial Hermann Northeast Hospital,,Humble,TX,SITE_ee992b2455b6551e,Memorial Hermann Northeast Medical Center,18951 Memorial N.,Humble,29.99551204,-95.27612889,6
 annual-914be58571b0026a,Memorial Hermann Northeast Hospital,,Houston,TX,SITE_ee992b2455b6551e,Memorial Hermann Northeast Medical Center,18951 Memorial N.,Humble,29.99551204,-95.27612889,6
-annual-point-5753,Memorial Hermann Orthopedic and Spine Hospital,5410 West Loop South,Bellaire,TX,annual-point-5753,Memorial Hermann Orthopedic and Spine Hospital,5410 West Loop South,Bellaire,29.72380542,-95.46121904,1
 annual-f907502abcde17a6,Memorial Hermann Sugar Land,17500 WEST GRAND PARKWAY SOUTH,SUGAR LAND,TX,SITE_cea6d2453df8f7b3,Memorial Hermann Sugar Land Hospital,17500 West Grand Pkwy. South,Sugar Land,29.5644022,-95.69037269,5
 annual-fc3a49ac442c29f2,Memorial Hermann Sugar Land,17500 WEST GRAND PARKWAY SOUTH,SUGAR LAND,TX,SITE_cea6d2453df8f7b3,Memorial Hermann Sugar Land Hospital,17500 West Grand Pkwy. South,Sugar Land,29.5644022,-95.69037269,5
 annual-974693cdbd419d2a,Memorial Hermann The Woodlands Hospital,9250 PINECROFT,THE WOODLANDS,TX,SITE_6482d8674c754142,Memorial Hermann – The Woodlands,9250 Pinecroft,The Woodlands,30.17433545,-95.454342,8
@@ -3253,17 +3120,14 @@ annual-62cf398de5a0fa0a,Memorial Hermann The Woodlands Hospital,9250 PINECROFT,T
 annual-5cf00baed00109fb,Memorial Hermann The Woodlands Medical Center,,The Woodlands,TX,SITE_6482d8674c754142,Memorial Hermann – The Woodlands,9250 Pinecroft,The Woodlands,30.17433545,-95.454342,8
 annual-4c07fbb05f319515,Memorial Hospital,1204 NORTH MOUND STREET,NACOGDOCHES,TX,SITE_bf30d79e360346df,Nacogdoches Memorial Hospital,1204 N Mound St,Nacogdoches,31.61264109,-94.64887739,3
 annual-d056afae641a8bd9,Memorial Medical Center East Texas,1201 W FRANK AVE,LUFKIN,TX,annual-d056afae641a8bd9,Memorial Medical Center East Texas,1201 W FRANK AVE,LUFKIN,31.33619133,-94.74185468,3
-annual-point-6274,Mesa Springs,5560 Mesa Springs Drive,Fort Worth,TX,annual-point-6274,Mesa Springs,5560 Mesa Springs Drive,Fort Worth,32.6398134,-97.41289763,1
 annual-point-5770,Methodist Hospital,7700 Floyd Curl Drive,San Antonio,TX,annual-point-5770,Methodist Hospital,7700 Floyd Curl Drive,San Antonio,29.5082133,-98.57247759,2
 annual-point-5773,Methodist Hospital Atascosa,1905 Highway 97 East,Jourdanton,TX,annual-point-5773,Methodist Hospital Atascosa,1905 Highway 97 East,Jourdanton,28.93298497,-98.5262851,1
 annual-8fe3f2301b7ee6d6,Methodist Hospital Hill Country,1020 South State Highway 16,Fredericksburg,TX,annual-8fe3f2301b7ee6d6,Methodist Hospital Hill Country,1020 South State Highway 16,Fredericksburg,30.280938,-98.876683,1
 annual-2ffd4a5409bb27b1,Methodist Richardson Medical Center,2831 East President George Bush Highway,Richardson,TX,SITE_3e0cce130605818d,Methodist Richardson Medical Center,2831 E President George Bush Highway,Richardson,32.99608156,-96.66649032,4
 annual-db10c4ec3f045c9f,Metroplex Hospital,2201 SOUTH CLEAR CREEK ROAD,KILLEEN,TX,annual-db10c4ec3f045c9f,Metroplex Hospital,2201 SOUTH CLEAR CREEK ROAD,KILLEEN,31.11344991,-97.80167081,2
-annual-80182475de910045,Mid-Jefferson Extended Care Hospital of Beaumont,860 South 8th Street,Beaumont,TX,annual-80182475de910045,Mid-Jefferson Extended Care Hospital of Beaumont,860 South 8th Street,Beaumont,30.073053,-94.105486,1
 annual-fd1809abca6f4c9f,Midland Memorial Hospital,400 Rosalind Redfern Grover Parkway,Midland,TX,SITE_482d2ba5e495d0f3,Midland Memorial Hospital,400 Rosalind Redfern Grover Pkwy,Midland,31.99592009,-102.09950331,2
 annual-06abf2b19b9f09c7,Mother Frances Hospital,800 EAST DAWSON,TYLER,TX,annual-06abf2b19b9f09c7,Mother Frances Hospital,800 EAST DAWSON,TYLER,32.34276945,-95.29164026,2
 annual-d1af9f49315f8f68,Navarro Regional Hospital,3201 West State Highway 22,Corsicana,TX,annual-d1af9f49315f8f68,Navarro Regional Hospital,3201 West State Highway 22,Corsicana,32.084614,-96.527768,1
-annual-ade47950d561674e,Nix Community General Hospital,230 West Miller,Dilley,TX,annual-ade47950d561674e,Nix Community General Hospital,230 West Miller,Dilley,28.711947,-99.177422,1
 annual-6ddfc359e69d4440,North Austin Medical Center,12221 MOPAC EXPRESSWAY NORTH,AUSTIN,TX,annual-6ddfc359e69d4440,North Austin Medical Center,12221 MOPAC EXPRESSWAY NORTH,AUSTIN,30.41148803,-97.7062274,5
 annual-eeac40f0ee35d70d,North Austin Medical Center,,Austin,TX,annual-6ddfc359e69d4440,North Austin Medical Center,12221 MOPAC EXPRESSWAY NORTH,AUSTIN,30.41148803,-97.7062274,5
 annual-0cf4bbf48fc8ae7e,Northwest Texas Healthcare System,1501 South Coulter Avenue,Amarillo,TX,SITE_88621d8d1a070003,Northwest Texas Hospital,1501 South Coulter Street,Amarillo,35.19966943,-101.92023474,4
@@ -3279,7 +3143,6 @@ annual-db10d181af3d3c1f,Parkland Health,2370 Victory Avenue,Dallas,TX,annual-db1
 annual-point-6051,Pecos County Memorial Hospital,387 West I H-10,Fort Stockton,TX,annual-point-6051,Pecos County Memorial Hospital,387 West I H-10,Fort Stockton,30.90537931,-102.88040737,1
 annual-point-6052,Permian Regional Medical Center,720 Hospital Drive,Andrews,TX,annual-point-6052,Permian Regional Medical Center,720 Hospital Drive,Andrews,32.33804336,-102.54598999,1
 annual-point-6053,Peterson Health,551 Hill Country Drive,Kerrville,TX,annual-point-6053,Peterson Health,551 Hill Country Drive,Kerrville,30.04346599,-99.1528689,1
-annual-db31a1634a695ad2,Plains Memorial Hospital,310 West Halsell Street,Dimmitt,TX,annual-db31a1634a695ad2,Plains Memorial Hospital,310 West Halsell Street,Dimmitt,34.494326,-102.540668,1
 annual-b77530024cfea275,Renaissance Hospital Terrell,1551 Highway 34 South,Terrell,TX,annual-b77530024cfea275,Renaissance Hospital Terrell,1551 Highway 34 South,Terrell,32.758408,-96.301323,1
 annual-0d6cd9fd3107dd03,Round Rock Medical Center,2400 ROUND ROCK AVENUE,ROUND ROCK,TX,SITE_9d41849ea1fbc8b2,St. David's Round Rock Medical Center,2400 ROUND ROCK AVENUE,ROUND ROCK,30.51110777,-97.7136084,5
 annual-85334abdafb84164,Round Rock Medical Center,,Round Rock,TX,SITE_9d41849ea1fbc8b2,St. David's Round Rock Medical Center,2400 ROUND ROCK AVENUE,ROUND ROCK,30.51110777,-97.7136084,5
@@ -3314,7 +3177,6 @@ annual-c22035cb768eb958,The Corpus Christi Medical Center - Bay Area,,Corpus Chr
 annual-f83ae6775e01e318,The Hospitals of Providence - East Campus,3280 Joe Battle Boulevard,El Paso,TX,identity-providence-east-el-paso,The Hospitals of Providence East Campus,3280 JOE BATTLE BOULEVARD,EL PASO,31.79037063,-106.26450553,4
 annual-point-6173,The Hospitals of Providence Sierra Campus - TENET Healthcare,1625 Medical Center Drive,El Paso,TX,annual-point-6173,The Hospitals of Providence Sierra Campus - TENET Healthcare,1625 Medical Center Drive,El Paso,31.77749243,-106.48086745,2
 annual-point-6175,The Hospitals of Providence Transmountain Campus - TENET Healthcare,2000 Transmountain Road,El Paso,TX,annual-point-6175,The Hospitals of Providence Transmountain Campus - TENET Healthcare,2000 Transmountain Road,El Paso,31.90457448,-106.56496276,2
-annual-point-5798,The Woodlands Specialty Hospital,9182 Six Pines Drive,The Woodlands,TX,annual-point-5798,The Woodlands Specialty Hospital,9182 Six Pines Drive,The Woodlands,30.17237239,-95.46065947,1
 annual-3a5701eab7e60215,UNIVERSITY OF TEXAS MEDICAL BRANCH - CLEAR LAKE CAMPUS,,WEBSTER,TX,annual-3a5701eab7e60215,UNIVERSITY OF TEXAS MEDICAL BRANCH - CLEAR LAKE CAMPUS,,WEBSTER,29.53942,-95.134993,2
 annual-bf32490866360189,UT HEALTH EAST TEXAS TYLER REGIONAL HOSPITAL,,TYLER,TX,annual-bf32490866360189,UT HEALTH EAST TEXAS TYLER REGIONAL HOSPITAL,,TYLER,32.321937,-95.302223,4
 annual-point-6203,UT Health Jacksonville,501 South Ragsdale Street,Jacksonville,TX,annual-point-6203,UT Health Jacksonville,501 South Ragsdale Street,Jacksonville,31.9602855,-95.27039992,1
@@ -3366,7 +3228,6 @@ annual-point-7383,Children's Hospital of Richmond at VCU,2924 Brook Road,Richmon
 annual-point-6537,Inova Fairfax Medical Campus,3300 Gallows Road,Falls Church,VA,SITE_278c47d2a52dce74,Inova Children’s Hospital,3300 Gallows Rd,Falls Church,38.85819852,-77.22768012,3
 annual-point-6542,Johnston Memorial Hospital,16000 Johnston Memorial Drive,Abingdon,VA,annual-point-6542,Johnston Memorial Hospital,16000 Johnston Memorial Drive,Abingdon,36.72291339,-81.91212146,1
 annual-point-6597,LewisGale Hospital Montgomery,3700 South Main Street,Blacksburg,VA,annual-point-6597,LewisGale Hospital Montgomery,3700 South Main Street,Blacksburg,37.18720637,-80.4110117,2
-annual-point-6475,Richmond VA Medical Center,1201 Broad Rock Boulevard,Richmond,VA,annual-point-6475,Richmond VA Medical Center,1201 Broad Rock Boulevard,Richmond,37.49807429,-77.46768488,1
 annual-point-6559,Sentara CarePlex Hospital,3000 Coliseum Drive,Hampton,VA,annual-point-6559,Sentara CarePlex Hospital,3000 Coliseum Drive,Hampton,37.05729223,-76.39033356,1
 annual-point-6562,Sentara Norfolk General Hospital,600 Gresham Drive,Norfolk,VA,annual-point-6562,Sentara Norfolk General Hospital,600 Gresham Drive,Norfolk,36.86217987,-76.30284416,1
 annual-point-6563,Sentara Obici Hospital,2800 Godwin Boulevard,Suffolk,VA,annual-point-6563,Sentara Obici Hospital,2800 Godwin Boulevard,Suffolk,36.77331468,-76.58111118,1
@@ -3377,8 +3238,6 @@ annual-84b7271f30384a06,StoneSprings Hospital Center,24440 Stone Spring Boulevar
 annual-point-1960,U. S. Air Force Hospital,77 Nealy Avenue,Hampton,VA,annual-point-1960,U. S. Air Force Hospital,77 Nealy Avenue,Hampton,37.07354268,-76.35761381,1
 annual-a8320a7e85295a3d,VCU Medical Center,1250 East Marshall Street,Richmond,VA,SITE_3e3b99de7e8f3430,VCU Health System (Children's Hospital of Richmond),1250 EAST MARSHALL STREET,RICHMOND,37.54061191,-77.43045934,3
 annual-372b6d550491c1c4,Valley Health - Warren Memorial Hospital,351 Valley Health Way,Front Royal,VA,annual-372b6d550491c1c4,Valley Health - Warren Memorial Hospital,351 Valley Health Way,Front Royal,38.930914,-78.17648,1
-annual-ec6adeb9ae1ac909,Governor Juan F. Luis Hospital,"4007 EST DIAMOND RUBY, CHRISTIANSTED",ST CROIX,VI,annual-ec6adeb9ae1ac909,Governor Juan F. Luis Hospital,"4007 EST DIAMOND RUBY, CHRISTIANSTED",ST CROIX,17.733195,-64.751478,1
-annual-0c236184c3d09042,Schneider Regional Medical Center,9048 SUGAR ESTATE,ST THOMAS,VI,annual-0c236184c3d09042,Schneider Regional Medical Center,9048 SUGAR ESTATE,ST THOMAS,18.340605,-64.914717,1
 annual-point-6374,Brattleboro Memorial Hospital,17 Belmont Avenue,Brattleboro,VT,annual-point-6374,Brattleboro Memorial Hospital,17 Belmont Avenue,Brattleboro,42.84351274,-72.56561831,1
 annual-point-6380,Copley Hospital,528 Washington Highway,Morrisville,VT,annual-point-6380,Copley Hospital,528 Washington Highway,Morrisville,44.55343518,-72.59143029,1
 annual-point-6382,Gifford Medical Center,44 South Main Street,Randolph,VT,annual-point-6382,Gifford Medical Center,44 South Main Street,Randolph,43.91683959,-72.665489,1
@@ -3392,7 +3251,6 @@ annual-3d738c280943d2f1,Madigan Army Medical Center,FT LEWIS,TACOMA,WA,SITE_7622
 annual-5e3cef87377bf286,MultiCare Auburn Medical Center,"202 North Division, Plaza One",Auburn,WA,SITE_3020d9d13b94dc7d,Multicare Auburn Medical Center,202 N Division St,Auburn,47.30891355,-122.22903574,2
 annual-e23748c579994121,MultiCare Deaconess Hospital,800 West Fifth Avenue,Spokane,WA,SITE_99a5b5e52f4f2bff,Multicare Deaconess Hospital,800 WEST FIFTH AVENUE,SPOKANE,47.65180024,-117.42343611,3
 annual-dd692f61436a33e5,MultiCare Good Samaritan Hospital,401 15th Avenue SE,Puyallup,WA,SITE_84ee13ac31481ddf,MultiCare Good Samaritan Hospital,401 15th Ave SE,Puyallup,47.177467795623,-122.290255758927,2
-annual-point-6687,MultiCare Mary Bridge Children's Hospital and Health Center,317 Martin Luther King Jr Way,Tacoma,WA,annual-point-6687,MultiCare Mary Bridge Children's Hospital and Health Center,317 Martin Luther King Jr Way,Tacoma,47.25981135,-122.45286777,2
 annual-point-6715,MultiCare Tacoma General Hospital,315 Martin Luther King Jr Way,Tacoma,WA,annual-point-6715,MultiCare Tacoma General Hospital,315 Martin Luther King Jr Way,Tacoma,47.25948557,-122.45263563,3
 annual-point-6690,Multicare Capital Medical Center,3900 Capital Mall Drive SW,Olympia,WA,annual-point-6690,Multicare Capital Medical Center,3900 Capital Mall Drive SW,Olympia,47.04273092,-122.9517868,1
 annual-c70805d91b27d2c3,PeaceHealth Southwest Medical Center,400 NE Mother Joseph Place,Vancouver,WA,SITE_2c77183721a13b29,Southwest Washington Medical Center (PeaceHealth),400 NE MOTHER JOSEPH PLACE,VANCOUVER,45.62443751,-122.58072696,3
@@ -3408,7 +3266,6 @@ annual-d2caf18ef26c9f90,St. Francis Hospital,34515 Ninth Avenue South,Federal Wa
 annual-a78921fbfc350bb5,St. Michael Medical Center,1800 Northwest Myhre Road,Silverdale,WA,SITE_48510494e532c6d1,St. Michael Medical Center/Harrison Medical Center,1800 NW Myhre Rd,Silverdale,47.65672952,-122.67509022,3
 annual-ba96bec093773154,Swedish Medical Center - Issaquah,,Issaquah,WA,SITE_4fcf8695f1f3a877,Swedish Issaquah Campus,751 NE Blakely Dr,Issaquah,47.53614824,-122.02180895,2
 annual-2d19ed5459b76159,Trios Health,900 South Auburn Street,Kennewick,WA,annual-2d19ed5459b76159,Trios Health,900 South Auburn Street,Kennewick,46.214052,-119.17573,1
-annual-point-6695,UW Medicine/Harborview Medical Center,325 Ninth Avenue,Seattle,WA,annual-point-6695,UW Medicine/Harborview Medical Center,325 Ninth Avenue,Seattle,47.60386015,-122.32398892,1
 annual-point-6689,Virginia Mason Medical Center,1100 Ninth Avenue,Seattle,WA,annual-point-6689,Virginia Mason Medical Center,1100 Ninth Avenue,Seattle,47.60977668,-122.3278668,1
 annual-adf2d0e4b2abfd55,Walla Walla General Hospital,1025 South Second Avenue,Walla Walla,WA,annual-adf2d0e4b2abfd55,Walla Walla General Hospital,1025 South Second Avenue,Walla Walla,46.101064,-118.313624,1
 annual-point-6796,Ascension All Saints,3801 Spring Street,Racine,WI,SITE_59d1153e1c5120f7,Ascension All Saints Hospital,"3801 Spring St.,Racine",WI 53405,42.73165045,-87.82650281,2
@@ -3419,20 +3276,16 @@ annual-171c715ef2bda1f9,Aurora Medical Center - Kenosha,10400 75th Street,Kenosh
 annual-0dcc7e1d0d98325e,Aurora Medical Center - Sheboygan County,3400 Union Avenue,Sheboygan,WI,SITE_4721013c95c09215,Aurora Sheboygan Memorial Medical Center,3400 Union Ave,Sheboygan,43.7330079,-87.7542811,3
 annual-point-7433,Aurora Medical Center - Summit,36500 Aurora Drive,Summit,WI,annual-point-7433,Aurora Medical Center - Summit,36500 Aurora Drive,Summit,43.06591206,-88.46757865,2
 SITE_1e906b815aa2285b,Aurora Sheboygan Memorial Medical Center,2629 N 7th St,Sheboygan,WI,SITE_4721013c95c09215,Aurora Sheboygan Memorial Medical Center,3400 Union Ave,Sheboygan,43.7330079,-87.7542811,3
-annual-point-7443,Aurora St. Luke's Medical Center,2900 West Oklahoma Avenue,Milwaukee,WI,annual-point-7443,Aurora St. Luke's Medical Center,2900 West Oklahoma Avenue,Milwaukee,42.98962623,-87.95021077,1
 annual-77e4838d206f46fb,Children's Wisconsin,8915 West Connell Avenue,Milwaukee,WI,SITE_5e029685c8569132,Children's Hospital of Wisconsin - Medical College of Wisconsin,"9000 W. Wisconsin Ave., Ste. C410, CCC",Milwaukee,43.042354,-88.024153,3
 annual-c97af9150a37aa87,Children's Wisconsin - Fox Valley Hospital,130 Second Street,Neenah,WI,SITE_8e20d5b05d9bf7c5,Children's Hospital of Wisconsin-Fox Valley,130 Second St.,Neenah,44.18713506,-88.45444023,2
 annual-point-7467,Froedtert Pleasant Prairie Hospital,6308 Eighth Avenue,Kenosha,WI,annual-point-7467,Froedtert South – Kenosha Hospital,6308 EIGHTH AVE,KENOSHA,42.57813792,-87.81978146,1
 annual-point-7469,Froedtert West Bend Hospital,3200 Pleasant Valley Road,West Bend,WI,annual-point-7469,Froedtert West Bend Hospital,3200 Pleasant Valley Road,West Bend,43.35575884,-88.19509696,1
 annual-point-8057,Froedtert and the Medical College of Wisconsin Froedtert Hospital,9200 West Wisconsin Avenue,Milwaukee,WI,annual-point-8057,Froedtert and the Medical College of Wisconsin Froedtert Hospital,9200 West Wisconsin Avenue,Milwaukee,43.040733491,-88.024580078,1
-annual-point-7472,Gundersen Boscobel Area Hospital and Clinics,205 Parker Street,Boscobel,WI,annual-point-7472,Gundersen Boscobel Area Hospital and Clinics,205 Parker Street,Boscobel,43.13318413,-90.70863516,1
 annual-b4d301032d8ffef2,Gundersen Lutheran Medical Center,1900 South Avenue,La Crosse,WI,SITE_4f34867130558570,Gundersen Health System,1900 South Ave.,LaCrosse,43.795155163737,-91.246977572472,3
 annual-point-7529,HSHS Sacred Heart Hospital,900 West Clairemont Avenue,Eau Claire,WI,annual-point-7529,HSHS Sacred Heart Hospital,900 West Clairemont Avenue,Eau Claire,44.79446577,-91.51066676,1
 annual-cf6501a268b96deb,Marshfield Medical Center - Ladysmith,1200 Port Arthur Road,Ladysmith,WI,annual-cf6501a268b96deb,Marshfield Medical Center - Ladysmith,1200 Port Arthur Road,Ladysmith,45.516039,-91.103822,1
 annual-point-7494,Marshfield Medical Center - Weston,3400 Ministry Parkway,Weston,WI,annual-point-7494,Marshfield Medical Center - Weston,3400 Ministry Parkway,Weston,44.89018231,-89.58014599,1
 annual-point-7497,Mayo Clinic Health System - La Crosse,700 West Avenue South,La Crosse,WI,SITE_7068e85d3cf2ce39,Mayo Clinic – Franciscan Healthcare,700 West Ave. S.,La Crosse,43.80394793,-91.24030403,3
-annual-point-8065,University Hospital,600 Highland Avenue,Madison,WI,annual-point-8065,University Hospital,600 Highland Avenue,Madison,43.07615095,-89.431824531,1
-annual-point-8056,Wheaton Franciscan Healthcare - The Wisconsin Heart Hospital,10000 West Bluemound Road,Wauwatosa,WI,annual-point-8056,Wheaton Franciscan Healthcare - The Wisconsin Heart Hospital,10000 West Bluemound Road,Wauwatosa,43.0360726,-88.0372891,1
 annual-point-6740,Charleston Area Medical Center,501 Morris Street,Charleston,WV,annual-point-6740,Charleston Area Medical Center,501 Morris Street,Charleston,38.34792179,-81.62719975,1
 annual-1f812608a3c8864b,St. Mary's Medical Center,2900 First Avenue,Huntington,WV,annual-1f812608a3c8864b,St. Mary's Medical Center,2900 First Avenue,Huntington,38.43191388,-82.40076965,1
 annual-point-6790,WVU Medicine Wheeling Hospital,1 Medical Park,Wheeling,WV,annual-point-6790,WVU Medicine Wheeling Hospital,1 Medical Park,Wheeling,40.05911861,-80.68500734,2

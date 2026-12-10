@@ -66,6 +66,7 @@ globalThis.NICUAnnual = (() => {
     const status=y=>profile&&globalThis.NICUInventory?NICUInventory.statusAt(profile,String(y)):null;
     const yearLabel=r=>{
       const access=profile&&globalThis.NICUInventory?.studyAccessAt(profile,String(r.year));
+      if(access?.nurseryReference || (profile?.markerKind==='nursery' && !access?.excluded && !access?.uncertain))return 'Level I nursery';
       if(access)return (access.uncertain?'NICU access unresolved':access.excluded?'Excluded from NICU access':'Included in NICU access')+ (access.date.length===4?' during the year':' at year end');
       const state=status(r.year);return state&&state.state!=='unknown'?state.label:change(r.event==='Established'?'No new event':r.event,r.direction);};
     function syncYears(prefer){
@@ -81,13 +82,16 @@ globalThis.NICUAnnual = (() => {
       const operating=status(r.year);
       summary.append(node('strong',r.year+' · '+yearLabel(r)));
       const access=profile&&globalThis.NICUInventory?.studyAccessAt(profile,String(r.year));
-      if(access)summary.append(node('p',(access.date.length===4?'Study access during the year: ':'Study access on December 31: ')+(access.uncertain?'unresolved':access.excluded?'excluded':'included')+(access.level?' · Level '+access.level:'')+(access.beds?' · '+access.beds+' NICU beds':'')+'.'));
+      if(access)summary.append(node('p',(access.date.length===4?'Study access during the year: ':'Study access on December 31: ')+(access.nurseryReference?'Level I nursery':access.uncertain?'unresolved':access.excluded?'excluded':'included')+(access.level?' · Level '+access.level:'')+(access.beds?' · '+access.beds+' NICU beds':'')+'.'));
       if(operating){
         summary.append(node('p','NICU operating status at year end: '+operating.label));
         summary.append(node('p',operating.note));
         if(operating.event){summary.append(node('p','Status evidence: '+operating.event.date+' · '+operating.event.title+' · '+(operating.event.precision||'Source date')));citations(summary,operating.event.links.map(l=>l.url));}
         const level=NICUInventory.levelAt(profile,String(r.year));summary.append(node('p','Reported NICU level: '+level.text));citations(summary,level.urls);
         if(operating.state==='closed'||operating.state==='admissions_suspended')summary.append(node('p','Source measurements remain below as history; they do not establish reopening.'));
+      }
+      if(r.year===2024 && r.aha2024){
+        summary.append(node('p','AHA highest neonatal level: '+(r.aha2024.level||'unreported')+'. '+(r.aha2024.staffing===1?'Only intensivists authorized to care for NICU patients.':'Closed staffing model unchecked or unavailable.')));
       }
       if(r.panelSummary){
         const [status,basis,privateFields]=r.panelSummary;

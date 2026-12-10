@@ -2,9 +2,56 @@
 
 [Open the U.S. NICU inventory and events map](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/).
 
+## Hospital locations, neonatal levels and events
+
+The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,990 hospital-years for 2,285 reporting IDs. The map shows 1,874 distinct locations, including 1,786 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 87 are Level I nursery references.
+
+The table counts each panel-linked location once. Level I nursery references have their own row. Tiers are numeric neonatal levels reported or coded in any panel year from 2011 through 2024. This includes directory estimates and study-assigned levels. Several levels can reflect a change over time or a disagreement between sources. Level I denotes routine nursery care.
+
+| Panel classification | Locations |
+| --- | --- |
+| Level I nursery references | 87 |
+| I only, other panel locations | 9 |
+| II only | 650 |
+| III only | 574 |
+| IV only | 117 |
+| Multiple numeric levels | 288 |
+| No attributable numeric level | 61 |
+| Total panel-linked locations | 1,786 |
+
+Among the 1,699 panel-linked locations outside the nursery reference group, 847 ever have Level II, 850 Level III and 243 Level IV in the directory or Other source columns. Counts overlap across levels. The historical worklist contains 5 locations and retains the original campus numbers.
+
+Counts exclude nursery references and give distinct locations with at least one event of that type in the principal hospital-year event field. A location can appear in multiple rows and evidence columns. AHA signals use the later survey year. “Documented” includes source-bounded dates and temporary NICU service suspensions.
+
+| Event | Any evidence | Documented | AHA inference |
+| --- | --- | --- | --- |
+| Opening / reopening | 295 | 84 | 230 |
+| NICU closure / interruption | 258 | 60 | 209 |
+| Capacity or level change | 710 | 67 | 672 |
+|    Increase / upgrade | 617 | 63 | 578 |
+|    Decrease / downgrade | 416 | 5 | 413 |
+
+6 locations have a hospital-closure or study-cutoff code without a new verified NICU closure. At 687 locations, every linked panel row is coded Established. A nursery or obstetric service change appears in the source history even when there is no NICU event.
+
+National counts use the staged map’s campus crosswalk. Levels from three reporting IDs shared between two locations each are left unallocated. All three have only Established event rows. Non-numeric regional designations, uncertain tier ranges and utilization categories are preserved in the profiles. A numeric Level II–IV listing from an undated or later source remains a panel estimate.
+
+A white marker identifies a Level I nursery. Athens-Limestone contributes Level I access under the study classification. Its profile also links the conflicting April 2024 state roster.
+
+### Duplicate reporting IDs
+
+A review of 100 reporting IDs found 71 that describe an existing location, nine that report care provided by another unit at the same location, and 11 that require a date-specific address. Two proposed matches involve distinct facilities or units. Seven have insufficient evidence for a merge. Campus profiles link the available evidence. The underlying reporting IDs remain available for longitudinal analysis.
+
+### Campus review
+
+The original AHA inventory retains all 238 case numbers. Select **Historical level worklist** on the map or use the numbered rows in the Excel Eligibility review sheet to see the same 5 locations.
+
+The historical worklist follows campus IDs. Geographic exclusions apply to every year and do not generate clinical closure events.
+
+## Using the map
+
 The map shows eligible hospital campuses continuously. Light green identifies listings without a recorded event, dark green an opening, red a closure, and orange a capacity change. The most recent independently documented event determines the marker color; dashed markers identify survey signals only. Select a hospital for its event history, dates, references and qualifications. Search and state are the only filters. Capacity cards show reported bed totals, increments and care-level changes with sources. Rooms, bays and licensed beds retain their stated meaning; unknown before/after values remain explicit. Marker colors describe historical records, not current operating status.
 
-## Current eligibility review, 7 December 2026
+## Historical eligibility review, 7 December 2026
 
 The map displays 1,993 hospital campuses. The evidence review hides 283 profiles without qualifying campus-specific neonatal intensive or intermediate care evidence from the previous 2,276-profile inventory. All 241 AHA-positive campuses under level review remain visible, including 81 with positive neonatal intensive-care beds. A verified care level is optional for display when there is other qualifying evidence.
 
@@ -14,7 +61,7 @@ The review uses raw AHA neonatal intensive-care service and bed data, NICU Data,
 
 The combined release contains 3,439 source listings: 3,439 mapped and zero without a map point. It includes 2,186 listings without a recorded event. These are source listings, not a deduplicated national facility census. Existing campus identity links combine records; unresolved source identities remain separate. All 403 previously unmapped listings now have sourced locations: 383 campus coordinates and 20 Census street estimates. Two composite records retain both named campuses. The [coordinate review](facility-access/reviewed-coordinates.csv) provides 405 point rows for the 403 listings, with sources, precision and original fields. Unique street matches and state-checked Census ZCTA points supply supplementary display locations, labeled by precision and linked to their reference. Corrected source fields and multi-campus records are explained in the hospital details.
 
-The underlying annual panel covers 2,712 reporting records and 37,968 hospital-years (2011–2024), alongside the directory and dated monthly service evidence. Annual survey signals do not establish clinical event dates. Source details preserve closure bounds, temporary interruptions, source milestones and reviews that supersede a survey year. The inventory is a research compilation with ongoing national coverage and identity review. Raw survey responses remain in the research workbook.
+The current annual panel covers 2,285 reporting records and 31,990 hospital-years (2011–2024), alongside the directory and dated monthly service evidence. Annual survey signals do not establish clinical event dates. Source details preserve closure bounds, temporary interruptions, source milestones and reviews that supersede a survey year. The inventory is a research compilation with ongoing national coverage and identity review. Raw survey responses remain in the research workbook.
 
 The hospital profiles include reviews of 406 original AHA closure signals and 465 opening signals across 558 reporting hospitals. The reviews link clinical findings, administrative observations and search leads. The initial review added 17 clinical milestones across 16 hospital-years. A second search covered the remaining 804 hospital-year signals at 518 reporting hospitals, beginning with 373 closure signals. It added 13 service events at 12 reporting hospitals and sourced findings for 43 signals. Four had a documented campus event of the same type in the AHA year, including the two sides of one Texas transfer. Open a hospital’s AHA review for its clinical sources and historical archive search. A dated Level II service or campus transfer describes the service named in the source. Its AHA intensive-care reporting classification can differ.
 
