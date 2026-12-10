@@ -1781,7 +1781,6 @@ CA|CA_7.13.41|WESTCOVINA,Citrus Valley Medical Center (Queen of the Valley Campu
 CA|CA_7.13.59|THOUSANDOAKS,Columbia Los Robles Regional Medical Center,215 W JANSS RD,THOUSAND OAKS,CA,SITE_1bff8ff2f8059757,Los Robles Regional Medical Center,215 West Janss Rd,Thousand Oaks,34.20678,-118.88309,4
 CA|CA_7.14.62|SALINAS,County of Monterey,1441 CONSTITUTION BLVD,SALINAS,CA,SITE_5af1231d21e7d6f9,Natividad Medical Center,1441 Constitution Blvd,Salinas,36.696669,-121.633089,4
 CA|CA_7.13.38|STOCKTON,Dameron Hospital,525 W ACACIA STREET,STOCKTON,CA,SITE_1e004f741882b7bd,DAMERON HOSPITAL,525 WEST ACACIA ST,STOCKTON,37.961861,-121.300774,2
-CA|CA_7.13.48|INGLEWOOD,Daniel Freeman Memorial Hospital,333 North Prairie Avenue,Inglewood,CA,annual-6b5a1da4b538a511,Daniel Freeman Memorial Hospital,333 North Prairie Avenue,Inglewood,33.966790647525,-118.344001510607,2
 CA|CA_7.14.38|ELCENTRO,El Centro Community Hospital,1415 ROSS AVE,EL CENTRO,CA,SITE_e06953e5b2f5e1ca,El Centro Regional Medical Center,1415 Ross Ave,El Centro,32.781103,-115.567669,3
 CA|CA_7.13.33|TARZANA,Encino-Tarzana Regional Medical Center,18321 CLARK ST,TARZANA,CA,SITE_085711802632beb6,Providence Tarzana Regional Medical Center,18321 Clark St,Tarzana,34.17095,-118.533288,3
 CA|CA_7.13.16|FOUNTAINVALLEY,Fountain Valley Regional Hospital,17100 EUCLID ST,FOUNTAIN VALLEY,CA,SITE_96b7df0e6adac2c4,Fountain Valley Regional Hospital & Medical Center,17100 Euclid St.,Fountain Valley,33.715107,-117.935992,5
@@ -1791,7 +1790,6 @@ CA|CA_7.13.03|LOSANGELES,Hospital of the Good Samaritan,1225 WILSHIRE BLVD,LOS A
 CA|CA_7.13.09|WALNUTCREEK,John Muir Medical Center,1601 YGNACIO VALLEY ROAD,WALNUT CREEK,CA,SITE_9f7de7b046ef90f1,JOHN MUIR MEDICAL CENTER-WALNUT CREEK CAMPUS,1601 YGNACIO VALLEY ROAD,WALNUT CREEK,37.912877,-122.04095,6
 CA|CA_7.13.25|FONTANA,Kaiser Foundation Hospital,9961 SIERRA AVE,FONTANA,CA,SITE_b06c9182a10677e2,Kaiser Permanente Medical Center - Fontana,9961 Sierra Ave.,Fontana,34.072642,-117.432471,3
 CA|CA_7.13.36|SANDIEGO,Kaiser Foundation Hospital,4647 ZION AVE,SAN DIEGO,CA,SITE_b72ce0ccd8628e6e,KAISER FND HOSP - SAN DIEGO,4647 ZION AVENUE,SAN DIEGO,32.791613,-117.095405,4
-CA|CA_7.13.74|SACRAMENTO,Kaiser Foundation Hospital,2025 MORSE AVENUE,SACRAMENTO,CA,SITE_9575aaabce5c1bc4,KAISER FND HOSP - SACRAMENTO/ROSEVILLE-MORSE,2025 MORSE AVENUE,SACRAMENTO,38.601905,-121.392464,3
 CA|CA_7.13.78|BELLFLOWER,Kaiser Foundation Hospital,9400 East Rosecrans Avenue,Bellflower,CA,SITE_00529e32431870fe,Kaiser Downey Medical Center,9333 Imperial Hwy,Downey,33.919153,-118.128818,6
 CA|CA_7.13.80|WALNUTCREEK,Kaiser Foundation Hospital,1425 S MAIN STREET,WALNUT CREEK,CA,SITE_48804dd94563a2df,Kaiser Permanente Medical Center - Walnut Creek,1425 S. Main St.,Walnut Creek,37.891545,-122.058247,3
 CA|CA_7.13.84|SANFRANCISCO,Kaiser Foundation Hospital,2425 GEARY BLVD,SAN FRANCISCO,CA,SITE_7864c034f808941c,Kaiser San Francisco Medical Center,2425 Geary Blvd,San Francisco,37.782459,-122.443097,8
@@ -2052,7 +2050,6 @@ SITE_7420510c7277c77f,WESTERN MEDICAL CENTER HOSPITAL - ANAHEIM,1025 SOUTH ANAHE
 annual-c57b16f4ce423744,Anderson Lucchetti Women's and Children's Center,2825 Capitol Ave,Sacramento,CA,SITE_153eef2ba5692571,"Anderson Lucchetti Women's and Children's Center, Sutter medical center Sacramento",2825 Capitol Ave,Sacramento,38.570902,-121.46945,4
 annual-point-299,Banner Lassen Medical Center,1800 Spring Ridge Drive,Susanville,CA,annual-point-299,Banner Lassen Medical Center,1800 Spring Ridge Drive,Susanville,40.43688328,-120.62772848,1
 annual-5288a1b0f05a1321,Barstow Community Hospital,820 East Mountain View Street,Barstow,CA,annual-5288a1b0f05a1321,Barstow Community Hospital,820 East Mountain View Street,Barstow,34.89252953,-117.01719353,1
-annual-d1fd44ae747219ea,CALIFORNIA PACIFIC MED CTR-PACIFIC CAMPUS,2333 BUCHANAN STREET,SAN FRANCISCO,CA,annual-d1fd44ae747219ea,CALIFORNIA PACIFIC MED CTR-PACIFIC CAMPUS,2333 BUCHANAN STREET,SAN FRANCISCO,37.785969,-122.437253,1
 SITE_09b1106a3bdb9287,CHILDRENS HOSPITAL AT MISSION,"27700 MEDICAL CTR. RD., 5TH FL",MISSION VIEJO,CA,SITE_09b1106a3bdb9287,CHILDRENS HOSPITAL AT MISSION,"27700 MEDICAL CTR. RD., 5TH FL",MISSION VIEJO,33.560996,-117.665455,5
 SITE_bec08a95f25ee4c1,CHILDRENS HOSPITAL OF ORANGE COUNTY,455 SO. MAIN STREET,ORANGE,CA,SITE_886d8e3bca2673c6,Children’s Hospital of Orange County,1201 W La Veta Ave,Orange,33.780988,-117.865758,6
 annual-7db18ec67c790f86,CHOC Children's Main Campus - Orange,1201 W LA VETA AVE,ORANGE,CA,SITE_886d8e3bca2673c6,Children’s Hospital of Orange County,1201 W La Veta Ave,Orange,33.780988,-117.865758,6
@@ -2078,7 +2075,6 @@ annual-0c2ff2e63b68bdf6,Community Regional,2823 FRESNO ST,FRESNO,CA,SITE_66d86d5
 annual-point-351,Corona Regional Medical Center,800 South Main Street,Corona,CA,annual-point-351,Corona Regional Medical Center,800 South Main Street,Corona,33.8730377,-117.56832093,1
 annual-4424c5ccf5fcf7db,County of Monterey,1441 CONSTITUTION BLVD,SALINAS,CA,SITE_5af1231d21e7d6f9,Natividad Medical Center,1441 Constitution Blvd,Salinas,36.696669,-121.633089,4
 SITE_1e004f741882b7bd,DAMERON HOSPITAL,525 WEST ACACIA ST,STOCKTON,CA,SITE_1e004f741882b7bd,DAMERON HOSPITAL,525 WEST ACACIA ST,STOCKTON,37.961861,-121.300774,2
-annual-6b5a1da4b538a511,Daniel Freeman Memorial Hospital,333 North Prairie Avenue,Inglewood,CA,annual-6b5a1da4b538a511,Daniel Freeman Memorial Hospital,333 North Prairie Avenue,Inglewood,33.966790647525,-118.344001510607,2
 annual-12f13290127b7ccc,Desert Regional Medical Center (Tenet Health System),1150 N INDIAN CANYON DR,PALM SPRINGS,CA,SITE_1cb273463c659390,Desert Regional Medical Center,1150 N. Indian Canyon Dr.,Palm Springs,33.838572,-116.543484,5
 annual-fa7a0201f2247eac,Desert Regional Medical Center Inc.,1150 N INDIAN CANYON DR,PALM SPRINGS,CA,SITE_1cb273463c659390,Desert Regional Medical Center,1150 N. Indian Canyon Dr.,Palm Springs,33.838572,-116.543484,5
 SITE_9adac8a87768bdf5,Eden Medical Center,20103 Lake Chabot Rd,Castro Valley,CA,SITE_9adac8a87768bdf5,Eden Medical Center,20103 Lake Chabot Rd,Castro Valley,37.698268,-122.090313,1
@@ -2121,7 +2117,6 @@ annual-3ef04674adf03a44,Kaiser Foundation Hospital,6041 CADILLAC AVE,LOS ANGELES
 annual-ba952a3a65644a0f,Kaiser Foundation Hospital,9961 SIERRA AVE,FONTANA,CA,SITE_b06c9182a10677e2,Kaiser Permanente Medical Center - Fontana,9961 Sierra Ave.,Fontana,34.072642,-117.432471,3
 annual-f34bb867aef3f210,Kaiser Foundation Hospital,10800 MAGNOLIA AVE,RIVERSIDE,CA,SITE_340f65c1e5a74c77,Kaiser Riverside Medical Center,10800 Magnolia Ave,Riverside,33.904942,-117.469316,4
 annual-43174af49499cfa8,Kaiser Foundation Hospital,1425 S MAIN STREET,WALNUT CREEK,CA,SITE_48804dd94563a2df,Kaiser Permanente Medical Center - Walnut Creek,1425 S. Main St.,Walnut Creek,37.891545,-122.058247,3
-annual-4a3923112f68de63,Kaiser Foundation Hospital,2025 MORSE AVENUE,SACRAMENTO,CA,SITE_9575aaabce5c1bc4,KAISER FND HOSP - SACRAMENTO/ROSEVILLE-MORSE,2025 MORSE AVENUE,SACRAMENTO,38.601905,-121.392464,3
 annual-f8e6ed0e0cd629f0,Kaiser Foundation Hospital,27400 HESPERIAN BOULEVARD,HAYWARD,CA,SITE_a0fb1e1915ebc34a,Kaiser San Leandro Medical Center,2500 Merced Street,San Leandro,37.706487,-122.164705,7
 annual-3c38cbd10dd2435e,Kaiser Foundation Hospital,9333 IMPERIAL HWY,DOWNEY,CA,SITE_00529e32431870fe,Kaiser Downey Medical Center,9333 Imperial Hwy,Downey,33.919153,-118.128818,6
 annual-61b1a7ab70b940cb,Kaiser Foundation Hospital,2425 GEARY BLVD,SAN FRANCISCO,CA,SITE_7864c034f808941c,Kaiser San Francisco Medical Center,2425 Geary Blvd,San Francisco,37.782459,-122.443097,8
@@ -2142,7 +2137,6 @@ annual-a8bb35e8f65ffe2e,Kaiser Permanente Oakland Medical Center,3600 Broadway,O
 annual-ea5730541c9b25eb,Kaiser Permanente Orange County - Anaheim Medical Center,3440 East La Palma Avenue,Anaheim,CA,SITE_11c04eb673d30f6a,Kaiser Anaheim Medical Center,3440 E La Palma Ave,Anaheim,33.851833,-117.843719,6
 annual-92da8b23203b40a9,Kaiser Permanente Panorama City Medical Center,13651 Willard Street,Panorama City,CA,SITE_8a5a072c54e63986,Kaiser Permanente Medical Center - Panorama City,13652 Cantara St.,Panorama City- LA,34.21856419,-118.43021929,6
 annual-bed9eeee679599ad,Kaiser Permanente Redwood City Medical Center,1100 Veterans Boulevard,Redwood City,CA,SITE_10cabed37a9e5f18,KAISER FND HOSP - REDWOOD CITY,1150 VETERANS BOULEVARD,REDWOOD CITY,37.48948,-122.223184,3
-SITE_9575aaabce5c1bc4,KAISER FND HOSP - SACRAMENTO/ROSEVILLE-MORSE,2025 MORSE AVENUE,SACRAMENTO,CA,SITE_9575aaabce5c1bc4,KAISER FND HOSP - SACRAMENTO/ROSEVILLE-MORSE,2025 MORSE AVENUE,SACRAMENTO,38.601905,-121.392464,3
 annual-5b8e23de7683d5ac,Kaiser Permanente San Francisco Medical Center,2425 Geary Boulevard,San Francisco,CA,SITE_7864c034f808941c,Kaiser San Francisco Medical Center,2425 Geary Blvd,San Francisco,37.782459,-122.443097,8
 SITE_83331758804d4671,KAISER FND HOSP - SAN JOSE,250 HOSPITAL PARKWAY,SAN JOSE,CA,SITE_83331758804d4671,KAISER FND HOSP - SAN JOSE,250 HOSPITAL PARKWAY,SAN JOSE,37.239804,-121.800251,1
 annual-3c2b38629399723b,Kaiser Permanente San Marcos Medical Center,360 Rush Drive Florida Regulatory,San Marcos,CA,SITE_765d823c935292b3,Kaiser Permanente San Marcos Medical Center,360 Rush Dr,San Marcos,33.129816,-117.170233,2
