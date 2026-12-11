@@ -66,9 +66,9 @@ globalThis.NICUSourceEvidence=(()=>{
       if(r.intermediate_beds)add(id,r,r.source,r.date,r.end,'Beds',r.intermediate_beds,'Historical Level II intermediate nursery beds; undated clinical manual',r.note,urls);
     }
     for(const r of data.hospital_year_source_review||[]){
-      const h=annualRecords.get(r.record);if(!h)continue;
-      const id=identityReviews.annual_assignments?.[h.id]||(h.campus?canonical(h.campus):'annual-'+h.id);
-      const hospitalName=annual.locations[h.years.at(-1)[0]][0];
+      const h=annualRecords.get(r.record);if(!h&&!r.site_id)continue;
+      const id=r.site_id||identityReviews.annual_assignments?.[h.id]||(h.campus?canonical(h.campus):'annual-'+h.id);
+      const hospitalName=h?annual.locations[h.years.at(-1)[0]][0]:'';
       const urls=Object.entries(r).filter(([k,v])=>k.startsWith('source_url_')&&v).map(([,v])=>v);
       const args=[id,{...r,hospital_name:hospitalName},r.source,r.date,r.end];
       // Qualifiers describe utilization, affiliated sites, or administrative designations.
@@ -78,7 +78,7 @@ globalThis.NICUSourceEvidence=(()=>{
         const own=/^(?:I|II|III|IV|3S|II-?E|II\+)$/.test(r.level)||basic||/\(state perinatal\)$/.test(r.level);
         add(...args,basic?'Newborn nursery level':own?'Care level':'Source classification',r.level,'',r.note,urls);
       }
-      if(r.beds)add(...args,'Beds',r.beds,'',r.note,urls);
+      if(r.beds)add(...args,r.site_id&&/\b(?:certified|authorized)\b/i.test(r.beds)?'Authorized beds':'Beds',r.beds,'',r.note,urls);
       if(!r.level&&!r.beds)add(...args,'Campus evidence',r.note,'',r.source,urls);
     }
     for(const r of data.reviewed_timeline_observations||[]){
