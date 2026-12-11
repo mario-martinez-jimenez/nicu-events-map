@@ -535,8 +535,8 @@
         if(n.npi_campus_id) group.append(node('p','NPI campus '+n.npi_campus_id+(n.npi_hospital_id?' · building '+n.npi_hospital_id:'')));
         if(n.reference_years) group.append(node('p','Address corroborated in '+n.reference_years));
         if(n.candidate_ids) group.append(node('p','Candidate campus IDs for review: '+n.candidate_ids));
-        if(n.link_review) group.append(node('p','Dual-identifier review · '+n.link_review));
-        if(n.reference_address) group.append(node('p','Candidate reference address: '+n.reference_address));
+        if(n.link_review) group.append(node('p','Campus review · '+n.link_review));
+        if(n.reference_address) group.append(node('p','NPI reference address: '+n.reference_address));
         group.append(node('p',n.reason));
         if(n.link_source) link(group,{url:n.link_source,label:'Address evidence'});
         if(n.additional_source) link(group,{url:n.additional_source,label:'Additional campus evidence'});
