@@ -556,6 +556,8 @@
         if(n.link_review) group.append(node('p','Campus review · '+n.link_review));
         if(n.reference_address) group.append(node('p','NPI reference address: '+n.reference_address));
         group.append(node('p',n.reason));
+        if(n.federal_npi_years) group.append(node('p','Federal billing organization NPI by year: '+n.federal_npi_years.replaceAll('=', ' · ').replaceAll(' | ', ', ')));
+        for(const url of (n.federal_source||'').split(/\s+/).filter(Boolean)) link(group,{url,label:url.includes('texas.gov')?'Texas inpatient records':url.includes('npiregistry')?'CMS organization registry':url.toLowerCase().includes('additional_address')?'CMS additional practice addresses':'CMS dated hospital enrollment'});
         if(n.link_source) link(group,{url:n.link_source,label:'Address evidence'});
         if(n.additional_source) link(group,{url:n.additional_source,label:'Additional campus evidence'});
         detail.append(group);
