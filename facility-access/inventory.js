@@ -336,8 +336,8 @@
       site.npiLink=link;
       const position=identityReviews.npi_address_corrections?.[siteId];
       if(position){
-        site.location={...site.location,...position,matched_city:site.city};
-        site.address=position.matched_address;site.zip=position.matched_zip;
+        site.location={...site.location,...position,matched_city:position.matched_city||site.city};
+        site.address=position.matched_address;site.zip=position.matched_zip;site.city=position.matched_city||site.city;
         site.search+=' '+normal([site.address,site.zip].join(' '));
       }
       site.search+=' '+normal([link.campus_id,link.npi_hospital_id].join(' '));
