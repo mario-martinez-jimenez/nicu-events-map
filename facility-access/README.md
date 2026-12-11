@@ -4,7 +4,7 @@
 
 ## Hospital locations, neonatal levels and events
 
-The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,920 hospital-years for 2,280 reporting IDs. The map shows 1,870 distinct locations, including 1,782 linked to the panel and 88 with map evidence only. Of the panel-linked locations, 89 are Level I nursery references.
+The 2011–2024 panel covers the 50 states and the District of Columbia. It contains 31,920 hospital-years for 2,280 reporting IDs. The earlier clinical inventory below counted 1,870 locations, including 1,782 linked to the panel and 88 with map evidence only. The updated address crosswalk identifies 1,770 distinct panel-linked locations. Of the panel-linked locations, 89 are Level I nursery references.
 
 The table counts each panel-linked location once. Level I nursery references have their own row. Tiers are numeric neonatal levels reported or coded in any panel year from 2011 through 2024. This includes directory estimates and study-assigned levels. Several levels can reflect a change over time or a disagreement between sources. Level I denotes routine nursery care.
 
@@ -21,7 +21,7 @@ The table counts each panel-linked location once. Level I nursery references hav
 
 Among the 1,693 panel-linked locations outside the nursery reference group, 850 ever have Level II, 853 Level III and 246 Level IV in the directory or Other source columns. Counts overlap across levels. The historical worklist contains 5 locations and retains the original campus numbers.
 
-Across all four sources, all 1,782 retained panel-linked locations have a numbered level in at least one year during 2011–2024. This includes Level I nursery references and study-assigned tiers. The public directory and Other sources alone leave 47 locations without an attributable numbered level.
+Across all four sources, all 1,782 panel-linked locations counted before address consolidation have a numbered level in at least one year during 2011–2024. This includes Level I nursery references and study-assigned tiers. The public directory and Other sources alone leave 47 locations without an attributable numbered level.
 
 Counts exclude nursery references and give distinct locations with at least one event of that type in the principal hospital-year event field. A location can appear in multiple rows and evidence columns. AHA signals use the later survey year. “Documented” includes source-bounded dates and temporary NICU service suspensions.
 
@@ -41,11 +41,13 @@ A white marker identifies a Level I nursery. Athens-Limestone contributes Level 
 
 ### NPI campus linkage
 
-Of 1,782 panel-linked locations, 1,521 have a verified NPI campus ID. The other 261 retain a provisional location ID. [View the 261 locations awaiting an NPI campus ID](?npi=review).
+Of 1,770 panel-linked locations, 1,533 have a verified NPI study campus ID. [View the 237 locations still awaiting a campus ID](?npi=review).
 
 Of the [207 locations reviewed using hospital identifiers and dated addresses](?npi=207), 182 matched, 13 candidates identified a former campus, and 12 identified a different campus. The six final matches in that review cover North Oaks, Prisma Richland, Chippenham, MultiCare Good Samaritan, Parkland Health and South Texas Health System in Edinburg. Their profiles link the address evidence. Parkland moved in August 2015. Its replacement-campus ID starts in 2015 and the earlier site retains a provisional ID. Edinburg's match applies to the acute hospital at 1102 West Trenton Road. Its maternity service identifies the Level III NICU at McAllen.
 
-On 11 December 2026, a further review of 312 panel-linked locations verified 38 location-to-campus matches. Evidence includes dated hospital filings, state records and federal provider addresses. The 38 listings identify 37 NPI campus IDs. Two listings describe the same AtlantiCare Mainland hospital. The subsequent review of all 72 candidate locations verified 13 more. Of the 261 still open, 36 candidates led to different locations, 18 to former sites, and five lacked evidence tying the reporting address to the inpatient campus. The other 202 had no candidate. Earlier hospital-year rows can carry a former site’s ID even while its replacement is under review. The map and workbook distinguish a verified campus from a verified reporting year.
+On 11 December 2026, a further review of 312 panel-linked locations verified 38 location-to-campus matches. Evidence includes dated hospital filings, state records and federal provider addresses. The 38 listings identify 37 NPI campus IDs. Two listings describe the same AtlantiCare Mainland hospital. The subsequent review of all 72 candidate locations verified 13 more. Of the 261 open at that point, 36 candidates led to different locations, 18 to former sites, and five lacked evidence tying the reporting address to the inpatient campus. The other 202 had no candidate. Earlier hospital-year rows can carry a former site’s ID even while its replacement is under review. The map and workbook distinguish a verified campus from a verified reporting year.
+
+Consolidating duplicate listings reduced the pending count from 261 to 250 physical locations. Hospital campus plans, dated hospital or state records and federal addresses supported 13 additional matches. A shared campus can have more than one hospital building. The panel assigns a campus ID to individual years when the address and dates agree.
 
 A C identifier belongs to the NPI study campus and an H identifier to the building. LOC is a project location awaiting an NPI match. The original source IDs are preserved in the private panel. The Excel **Campus linkage** sheet lists every physical location once. **Location and IDs** and the Stata panel distinguish a dated annual match from a campus association whose year is unconfirmed. The reference years come from the CMS inpatient address files for 2015–2019, the June 2019 CMS Provider of Services file and the April 2019 NPPES practice address snapshot. A campus link identifies a place and supplies no evidence about whether it offered NICU care in a given year.
 
