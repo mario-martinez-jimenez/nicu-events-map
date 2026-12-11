@@ -41,9 +41,9 @@ A white marker identifies a Level I nursery. Athens-Limestone contributes Level 
 
 ### NPI campus linkage
 
-Of 1,782 panel-linked physical locations, 1,288 match a campus in the project's NPI crosswalk by physical address and at least one overlapping reference year. [View the 494 locations requiring review](https://mario-martinez-jimenez.github.io/nicu-events-map/facility-access/?npi=review). Choose a state to narrow the list and open a profile for the reason and any candidate IDs.
+Of 1,782 panel-linked locations, 1,470 have a verified NPI campus ID. The other 312 retain a provisional location ID. [View the 312 locations awaiting an NPI campus ID](?npi=review).
 
-Four locations map to two explicitly grouped NPI campuses in El Paso and Flowood. They keep their own building IDs and map locations. The 1,288 matches represent 1,286 distinct NPI campus IDs.
+Of the [207 locations reviewed using hospital identifiers and dated addresses](?npi=207), 182 matched, 13 candidates identified a former campus, and 12 identified a different campus. The six most recent matches cover North Oaks, Prisma Richland, Chippenham, MultiCare Good Samaritan, Parkland Health and South Texas Health System in Edinburg. Their profiles link the address evidence. Parkland moved in August 2015. Its replacement-campus ID starts in 2015 and the earlier site retains a provisional ID. Edinburg's match applies to the acute hospital at 1102 West Trenton Road. Its maternity service identifies the Level III NICU at McAllen.
 
 A C identifier belongs to the NPI study campus and an H identifier to the building. LOC is a project location awaiting an NPI match. The original source IDs are preserved in the private panel. The Excel **Campus linkage** sheet lists every physical location once. **Location and IDs** and the Stata panel distinguish a dated annual match from a campus association whose year is unconfirmed. The reference years come from the CMS inpatient address files for 2015–2019, the June 2019 CMS Provider of Services file and the April 2019 NPPES practice address snapshot. A campus link identifies a place and supplies no evidence about whether it offered NICU care in a given year.
 

@@ -140,7 +140,7 @@
     }
     for(const h of annual?.hospitals || []){
       const latest=h.years.at(-1),[name,state,address,zip,county,city]=annual.locations[latest[0]];
-      const id=identityReviews.annual_assignments?.[h.id] || (h.campus?canonical(h.campus):'annual-'+h.id),s=ensure(id,{name,state,address,zip,county,city});
+      const id=identityReviews.annual_assignments?.[h.id] || (h.campus?canonical(h.campus):'annual-'+h.id),reported=identityReviews.npi_address_corrections?.[id],s=ensure(id,{name,state,address:reported?.reporting_street||address,zip:reported?.reporting_zip||zip,county,city});
       s.records.add(h.id);
       for(const [i,row] of h.years.entries()){
         const [loc,event,basis,direction,date,precision,signals,milestones,urls,note]=row;
@@ -334,6 +334,12 @@
       const site=result.get(siteId);
       if (!site) continue;
       site.npiLink=link;
+      const position=identityReviews.npi_address_corrections?.[siteId];
+      if(position){
+        site.location={...site.location,...position,matched_city:site.city};
+        site.address=position.matched_address;site.zip=position.matched_zip;
+        site.search+=' '+normal([site.address,site.zip].join(' '));
+      }
       site.search+=' '+normal([link.campus_id,link.npi_hospital_id].join(' '));
     }
     return result;
@@ -350,8 +356,10 @@
   }
   function filter(sites,state='',query='',levels=[]){
     const npiReview=query.trim().toLowerCase()==='npi review';
-    const terms=normal(npiReview?'':query).trim().split(/\s+/).filter(Boolean);
-    return [...sites.values()].filter(s=>(!npiReview || s.npiLink?.decision==='Review') && (!state || s.state===state) &&
+    const batch=query.trim().toLowerCase()==='campus review 207';
+    const pending=query.trim().toLowerCase()==='pending campus candidates';
+    const terms=normal(npiReview||batch||pending?'':query).trim().split(/\s+/).filter(Boolean);
+    return [...sites.values()].filter(s=>(!pending || ['Address unresolved','Dated evidence unresolved','Competing locations'].includes(s.npiLink?.link_review)) && (!batch || s.npiLink?.link_review) && (!npiReview || s.npiLink?.decision==='Review') && (!state || s.state===state) &&
       terms.every(t=>s.search.split(/\s+/).some(word=>word.startsWith(t))) &&
       (!levels.length || matchesLevel(s,levels)))
       .sort((a,b)=>a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
@@ -360,6 +368,8 @@
   if(typeof document==='undefined')return;
   const el=id=>document.getElementById(id);
   if(new URLSearchParams(location.search).get('npi')==='review')el('search').value='NPI review';
+  if(new URLSearchParams(location.search).get('npi')==='207')el('search').value='Campus review 207';
+  if(new URLSearchParams(location.search).get('npi')==='207pending')el('search').value='Pending campus candidates';
   const release=document.currentScript?.src?new URL(document.currentScript.src).searchParams.get('v'):'';
   const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const link=(parent,r)=>{if(!urlOK(r.url))return;const a=node('a',r.label);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';parent.append(a);};
@@ -522,10 +532,15 @@
       if(s.npiLink){
         const n=s.npiLink, group=node('details');
         group.append(node('summary','NPI campus linkage · '+n.decision),node('p','Study campus ID '+n.campus_id));
-        if(n.npi_campus_id) group.append(node('p','NPI campus '+n.npi_campus_id+' · building '+n.npi_hospital_id));
+        if(n.npi_campus_id) group.append(node('p','NPI campus '+n.npi_campus_id+(n.npi_hospital_id?' · building '+n.npi_hospital_id:'')));
         if(n.reference_years) group.append(node('p','Address corroborated in '+n.reference_years));
         if(n.candidate_ids) group.append(node('p','Candidate campus IDs for review: '+n.candidate_ids));
-        group.append(node('p',n.reason));detail.append(group);
+        if(n.link_review) group.append(node('p','Dual-identifier review · '+n.link_review));
+        if(n.reference_address) group.append(node('p','Candidate reference address: '+n.reference_address));
+        group.append(node('p',n.reason));
+        if(n.link_source) link(group,{url:n.link_source,label:'Address evidence'});
+        if(n.additional_source) link(group,{url:n.additional_source,label:'Additional campus evidence'});
+        detail.append(group);
       }
       if(s.sourceNotes?.length){const identity=node('details');identity.append(node('summary','Hospital identity and source matching'));for(const note of s.sourceNotes){identity.append(node('p',note,'meta'));if(/system-level values|not allocated to either campus/i.test(note))detail.append(node('p',note,'meta'));}detail.append(identity);}
       if(s.studyAccess.length){
