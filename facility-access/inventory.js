@@ -11,7 +11,7 @@
     /opening|opened|resumption|reopening|transfer into|patient return/i.test(s) ? 'opening' : '';
   // These are proposals, unrelated service changes or unreviewed claims, not NICU events.
   const excluded = /announcement|under review|proposed|scheduled|obstetric|hospital reopening|campus opening|announced effective/i;
-  const asOf='2026-12-09';
+  const asOf='2026-12-11';
   function period(date){
     const value=String(date||'');if(!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(value))return null;
     const start=value.length===4?value+'-01-01':value.length===7?value+'-01':value;
@@ -341,6 +341,24 @@
         site.search+=' '+normal([site.address,site.zip].join(' '));
       }
       site.search+=' '+normal([link.campus_id,link.npi_hospital_id].join(' '));
+    }
+    for (const [id, review] of Object.entries(identityReviews.verified_campus_locations || {})) {
+      const site=result.get(id);
+      if(!site)continue;
+      if(review.note)site.sourceNotes=[...new Set([...(site.sourceNotes||[]),review.note])];
+      for(const url of review.sources)reference(site,url,'Campus coordinate evidence');
+      if(!review.location){
+        site.location=undefined;
+        continue;
+      }
+      site.originalLocation||=[site.address,site.city,site.state,site.zip].filter(Boolean).join(', ');
+      reference(site,site.location?.source,'Previous location reference');
+      site.location=review.location;
+      site.name=review.name||site.name;
+      site.address=site.location.matched_address;
+      site.city=site.location.matched_city;
+      site.zip=site.location.matched_zip;
+      site.search+=' '+normal([site.name,site.address,site.city,site.zip].join(' '));
     }
     return result;
   }
